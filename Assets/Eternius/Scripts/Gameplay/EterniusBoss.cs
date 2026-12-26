@@ -621,8 +621,8 @@ namespace Eternius.Gameplay
             base.OnDied();
             StopSignature();
             if (_agent != null) _agent.enabled = false;
-            if (_fight != null) { var p = transform.position; p.y = _fight.Floor(p); transform.position = p; } // killed in mid-air, it falls
             _anim?.PlayDeath();
+            EterniusLanding.Begin(transform); // killed in mid-air or hovering, it comes down
             EterniusVFX.SpawnDeathPuff(transform.position, _dark);
             EterniusVFX.SpawnNovaBurst(transform.position + Vector3.up * 1.2f, 7.5f, _accent);
             EterniusAudio.Instance?.SetMusicIntensity(0.45f);

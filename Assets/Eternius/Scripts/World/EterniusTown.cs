@@ -685,6 +685,8 @@ namespace Eternius.World
             bool dwarf = model.StartsWith("et_");
             var prefab = (dwarf ? _catalog.GetPrefab($"Models/Tripo/{model}_anim.glb") : null) // the moving one, once it is in
                 ?? _catalog.GetPrefab($"Models/{(dwarf ? "Tripo" : "Characters")}/{model}.glb");
+            bool stand = prefab == null; // the shared project leaves some townsfolk out: our own heroes fill in
+            if (stand) prefab = _catalog.GetPrefab($"Models/Heroes/et_hero_class_{(model == "maria" ? "mage_female" : model == "paladin" ? "warrior_male" : "cleric_male")}.glb");
             if (prefab == null) return;
             var body = new GameObject(name);
             body.transform.SetParent(_town.transform, false);
@@ -699,6 +701,7 @@ namespace Eternius.World
                 Lift(visual, 0.3f);
             }
             else EterniusBodies.Tint(visual, tint, 0.8f);
+            if (stand) visual.transform.localScale = Vector3.one * 1.85f; // these files are a metre tall
             var anim = body.AddComponent<EterniusMixamoAnim>();
             anim.Init(visual);
             _folk.Add(new Townsfolk

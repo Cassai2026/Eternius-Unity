@@ -164,6 +164,7 @@ namespace Eternius.Gameplay
 
         /// <summary>This hero hovers rather than walks.</summary>
         public bool Floats { get; private set; }
+        private bool _down; // beaten, and has gone down
 
         // Changes body, attack and abilities on the spot; health, mana and place stay as they are.
         private void Become(HeroData who)
@@ -368,7 +369,11 @@ namespace Eternius.Gameplay
 
             if (gameLoop != null && gameLoop.State != RunState.Running)
             {
+                // no steering any more, but still fall: nobody hangs in the air when it is over
+                _velY = _cc.isGrounded && _velY < 0f ? -1.5f : _velY + Gravity * Time.deltaTime;
+                if (_cc.enabled) _cc.Move(Vector3.up * _velY * Time.deltaTime);
                 AnimController?.SetMoving(0f, _cc.isGrounded);
+                if (gameLoop.State == RunState.Lost && !_down && _cc.isGrounded) { _down = true; AnimController?.PlayDeath(); }
                 if (kb != null && (kb.enterKey.wasPressedThisFrame || kb.numpadEnterKey.wasPressedThisFrame))
                     gameLoop.RestartRun();
                 return;

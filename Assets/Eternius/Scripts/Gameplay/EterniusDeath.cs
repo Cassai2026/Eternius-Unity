@@ -21,6 +21,8 @@ namespace Eternius.Gameplay
         private MaterialPropertyBlock _block;
         private ParticleSystem _sparks;
         private bool _slammed, _settled;
+        private float _floor, _speed; // killed in mid-air: it drops to here first
+        private bool _drops;
 
         /// <param name="ownFall">How long the model's own falling clip lasts; 0 when it has none and needs one made.</param>
         public void Begin(Color ember, float ownFall = 0f)
@@ -37,14 +39,17 @@ namespace Eternius.Gameplay
 
             _rests = Mathf.Clamp(ownFall, 1f, 4f);
             _lands = _rests * 0.64f;
+            _floor = EterniusLanding.Floor(_pos, transform);
+            _drops = _pos.y - _floor > 0.25f;
+            float wait = _drops ? Mathf.Sqrt(2f * (_pos.y - _floor) / 20f) : 0f;
             if (ownFall <= 0f)
             {
                 foreach (var a in GetComponentsInChildren<Animation>()) a.Stop(); // or its own clip picks it up again
-                _falling = new EterniusFall(transform, _high);
+                _falling = new EterniusFall(transform, _high, _floor);
                 _lands = _falling.Lands;
                 _rests = _falling.Rests;
             }
-            Length = _rests + Burn;
+            Length = _rests + Burn + wait;
 
             var go = new GameObject("Embers");
             go.transform.position = _pos + Vector3.up * _high * 0.3f;
@@ -68,6 +73,16 @@ namespace Eternius.Gameplay
 
         private void LateUpdate()
         {
+            if (_drops)
+            {
+                _speed += 20f * Time.deltaTime;
+                _pos.y = Mathf.Max(_floor, _pos.y - _speed * Time.deltaTime);
+                transform.position = _pos;
+                _born = Time.time;
+                if (_pos.y > _floor) return;
+                _drops = false;
+                if (_falling != null) _falling = new EterniusFall(transform, _high, _floor); // from where it came down
+            }
             float t = Time.time - _born;
             float burn = Mathf.Clamp01((t - _rests) / Burn);
             if (burn <= 0f) _falling?.Pose(t);

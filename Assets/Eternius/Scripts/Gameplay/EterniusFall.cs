@@ -11,7 +11,7 @@ namespace Eternius.Gameplay
     public class EterniusFall
     {
         // ---- the recorded fall, read once from a character that has one ----
-        private const string Source = "Models/Characters/warrok.glb";
+        private static readonly string[] Sources = { "Models/Characters/warrok.glb", "Models/Heroes/et_hero_class_warrior_male.glb" }; // the first is not in the shared project
         private const float Rate = 30f;
         private static readonly string[] Names =
         {
@@ -35,7 +35,7 @@ namespace Eternius.Gameplay
         {
             if (_tried || catalog == null) return;
             _tried = true;
-            var prefab = catalog.GetPrefab(Source);
+            var prefab = catalog.GetPrefab(Sources[0]) ?? catalog.GetPrefab(Sources[1]);
             if (prefab == null) return;
             var go = Object.Instantiate(prefab);
             go.hideFlags = HideFlags.HideAndDontSave;
@@ -137,11 +137,11 @@ namespace Eternius.Gameplay
         public float Lands { get; private set; }
         public float Rests { get; private set; }
 
-        public EterniusFall(Transform root, float high)
+        public EterniusFall(Transform root, float high, float? floor = null)
         {
             _root = root;
             _high = high;
-            _ground = root.position.y;
+            _ground = floor ?? root.position.y;
             _face = Quaternion.Euler(0f, root.eulerAngles.y, 0f);
             _side = Random.value < 0.5f ? -1f : 1f;
             _pace = Random.Range(0.92f, 1.1f); // so a pack does not go down in step
