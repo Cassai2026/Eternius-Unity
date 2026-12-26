@@ -1,0 +1,9 @@
+dragon.glb and its textures: "Animated Dragon Three Motion Loops" by LasquetiSpice
+https://sketchfab.com/3d-models/animated-dragon-three-motion-loops-eca98cf6cd084c1596cecf716e110c29
+Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changed: converted to another file format for the game, with one of its movements kept.
+
+spider.glb and its textures: "Animated Spider" by shadocks
+https://sketchfab.com/3d-models/animated-spider-af87017501fc44e39a33c220f2435100
+Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changed: converted to another file format for the game.

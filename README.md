@@ -4,7 +4,7 @@ A fantasy action game made in Unity. You fight through gates on broken platforms
 
 ## Play it (Windows)
 
-There is no public download yet. When there is, the link will go here.
+There is no ready-to-play download yet, so for now you need Unity: see [Open the project](#open-the-project). When there is one, it will be on the [Releases page](https://github.com/Cassai2026/Eternius-Unity/releases), and this is how to use it:
 
 1. Download the zip and unzip the whole folder. Do not run the game from inside the zip.
 2. Open the folder and double-click the game's `.exe` file.
@@ -29,16 +29,21 @@ You can change the action keys in the game: press **K**.
 | Chain lightning, Frost ring, Meteor, Mend | 1, 2, 3, 4 |
 | Health potion / Mana potion | 5 / 6 |
 | Character and gear | C |
+| Map | M |
+| Town | H |
+| Talk | X |
+| Leave a dungeon | B |
+| Damage meter | F8 |
 | Menu | Esc |
 
 ## Open the project
 
-1. Install [Unity Hub](https://unity.com/download), then use it to install Unity **6000.7.1f1**. Another version may change the project's files.
-2. Clone this repository. It is well over 1 GB, so the first copy takes a while.
+1. Install [Unity Hub](https://unity.com/download) and sign in. A free Unity account and its free Personal licence are enough for most people. Then use the Hub to install Unity **6000.7.1f1**. Another version may change the project's files.
+2. Clone this repository, or choose **Code > Download ZIP** and unzip it. It is about 1.7 GB, and Unity needs several GB more for its own copy.
 3. In Unity Hub choose **Add**, pick the folder, and open it. The first opening is slow while Unity imports everything.
 4. Open `Assets/Scenes/StartMenu.unity` and press **Play**.
 
-**Seven characters are not in the repository.** Maria, Paladin, Maw, Warrok, Ganfaul, the demon and the skeleton are left out of `Assets/Eternius/Models/Characters` and `Assets/Eternius/Textures/Characters` on purpose, because their files may not be shared.
+**Seven characters are not in the repository.** Maria, Paladin, Maw, Warrok, Ganfaul, the demon and the skeleton are left out of `Assets/Eternius/Models/Characters` and `Assets/Eternius/Textures/Characters` on purpose, because their files may not be shared. Other characters stand in for them.
 
 ### Where things are
 
@@ -53,11 +58,17 @@ After adding a model, run **Eternius > Rebuild Asset Catalog** in Unity, or the 
 
 ## Credits and licences
 
+Creative Commons Attribution 4.0 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), both converted for this game:
+
+- ["Animated Dragon Three Motion Loops"](https://sketchfab.com/3d-models/animated-dragon-three-motion-loops-eca98cf6cd084c1596cecf716e110c29) by LasquetiSpice
+- ["Animated Spider"](https://sketchfab.com/3d-models/animated-spider-af87017501fc44e39a33c220f2435100) by shadocks
+
 Free to use, CC0 1.0 (licence or source note kept with the files):
 
 - Dungeon Remastered and Skeletons packs by Kay Lousberg, [kaylousberg.com](https://www.kaylousberg.com)
-- Stylized Nature MegaKit and the wolf by [Quaternius](https://quaternius.com)
+- Stylized Nature MegaKit, the nature, props and village packs in `Packs/World`, and the wolf by [Quaternius](https://quaternius.com)
 - UI Pack Adventure by [Kenney](https://www.kenney.nl)
+- Scanned rocks and props in `Models/Props`: file names match [Poly Haven](https://polyhaven.com) models, and the project's notes give that as the source
 - Music and sounds: see `Assets/Eternius/Resources/Audio/LICENSES.txt`
 
 Made for this game:
@@ -70,8 +81,8 @@ Adobe Mixamo:
 
 Still to be checked:
 
-- `Assets/Eternius/Packs/World` has no licence file in the folder.
-- Scanned rocks and props: the project's notes say Poly Haven (CC0), but there is no licence file with them.
+- Ground and wall textures, skies, portraits, item icons and the start menu art: where they came from has not been written down yet.
+- The source pages for the music and one sound pack, which the project's notes list as CC0.
 - Where some of the animation clips on other models came from.
 
 No licence is given for the game's own code, story or art.
