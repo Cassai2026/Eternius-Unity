@@ -38,7 +38,7 @@ You can change the action keys in the game: press **K**.
 3. In Unity Hub choose **Add**, pick the folder, and open it. The first opening is slow while Unity imports everything.
 4. Open `Assets/Scenes/StartMenu.unity` and press **Play**.
 
-**Some models are not in the repository.** `Assets/Eternius/Models/Characters` and `Assets/Eternius/Textures/Characters` are left out on purpose, because their files may not be shared. Without them some older characters will be missing.
+**Seven characters are not in the repository.** Maria, Paladin, Maw, Warrok, Ganfaul, the demon and the skeleton are left out of `Assets/Eternius/Models/Characters` and `Assets/Eternius/Textures/Characters` on purpose, because their files may not be shared.
 
 ### Where things are
 

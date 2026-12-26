@@ -44,8 +44,13 @@ crashreports/
 *.app
 
 # Private Mixamo assets — NEVER commit or publish
-Assets/Eternius/Models/Characters/
-Assets/Eternius/Models/Characters.meta
+Assets/Eternius/Models/Characters/*
+!Assets/Eternius/Models/Characters/lilieth.glb
+!Assets/Eternius/Models/Characters/lilieth.glb.meta
+!Assets/Eternius/Models/Characters/odin.glb
+!Assets/Eternius/Models/Characters/odin.glb.meta
+!Assets/Eternius/Models/Characters/summit_goddess.glb
+!Assets/Eternius/Models/Characters/summit_goddess.glb.meta
 Assets/Eternius/Textures/Characters/
 Assets/Eternius/Textures/Characters.meta
 
