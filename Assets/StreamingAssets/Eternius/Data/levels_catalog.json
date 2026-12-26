@@ -1,0 +1,5970 @@
+{
+  "unitsPerMeter": 74,
+  "worldRadiusWebUnits": 4500,
+  "worldSizeMeters": 121.622,
+  "difficultyTiers": [
+    {
+      "name": "Awakening",
+      "health": 1,
+      "speed": 1,
+      "foes": 1,
+      "extra": 0,
+      "lives": 0,
+      "twists": []
+    },
+    {
+      "name": "Ascended",
+      "health": 1.35,
+      "speed": 1.12,
+      "foes": 1.3,
+      "extra": 1,
+      "lives": 0,
+      "twists": [],
+      "text": "Tougher bosses. More shadows."
+    },
+    {
+      "name": "Eternium",
+      "health": 1.7,
+      "speed": 1.22,
+      "foes": 1.7,
+      "extra": 2,
+      "lives": -1,
+      "twists": [],
+      "text": "Faster still. One less life."
+    }
+  ],
+  "voidDepthTwists": {
+    "fury": "Fury: below half health, the boss speeds up",
+    "sky": "Falling sky: keep moving",
+    "burst": "Last breath: shadows explode when they die",
+    "swarm": "Swarm: three more shadows",
+    "tyrant": "Tyrant: the boss has far more health"
+  },
+  "choices": [
+    {
+      "path": "consume",
+      "text": "Draw {shadow} into yourself. Transform its energy. Let {light} emerge from what you devour.",
+      "outcome": "You drew {shadow} into yourself. It burned — then transformed. The shadow became fuel. The first light stirs.",
+      "lilieth": "You begin to remember what you are.",
+      "xp": 25
+    },
+    {
+      "path": "whisper",
+      "text": "Do not act. Let {shadow} reveal its shape. Understand it before you name it.",
+      "outcome": "You watched {shadow} without moving. It circled you, tested you, then revealed its true shape. You understand it now.",
+      "lilieth": "Patience. The void rewards those who listen.",
+      "xp": 18
+    },
+    {
+      "path": "devour",
+      "text": "Unmake {shadow} entirely. Break the structure. Leave nothing. Start clean.",
+      "outcome": "You unmade {shadow}. It shattered into fragments. The void is clean — but emptier. Something was lost.",
+      "lilieth": "Destruction is easy. Creation is the test.",
+      "xp": 10
+    }
+  ],
+  "mentors": {
+    "KONG": {
+      "title": "The Alpha",
+      "guidance": {
+        "core": [
+          "Start moving. Thinking without doing is standing still.",
+          "Strength is built, not born. Get to work.",
+          "Your first step doesn't need to be perfect. It needs to exist."
+        ],
+        "developed": [
+          "You've got the basics. Now sharpen them into weapons.",
+          "Discipline is what separates potential from power.",
+          "Others talk about what they'll do. You're doing it. Keep going."
+        ],
+        "ascended": [
+          "You've earned this level. Now protect those coming up behind you.",
+          "Mastery isn't the end. It's the beginning of responsibility.",
+          "Your strength is a shield for others now. Carry it well."
+        ]
+      },
+      "forms": {
+        "omega": "You've awakened. The real fight starts now.",
+        "ultima": "Full power unlocked. Don't waste it on small things.",
+        "eternium": "You've transcended. Lead by example — the world is watching."
+      },
+      "shadow": [
+        "Face it. Running from your shadow makes it stronger.",
+        "This is the test. What you do next defines you.",
+        "Your shadow isn't your enemy — it's your mirror. Look at it."
+      ]
+    },
+    "ODIN": {
+      "title": "The Allfather",
+      "guidance": {
+        "core": [
+          "Before you act, ask: what are you trying to build?",
+          "Knowledge without purpose is noise. Find your signal.",
+          "The first lesson is patience. The second is observation."
+        ],
+        "developed": [
+          "You see patterns now. Use them — but question them too.",
+          "Strategy is not control. It is preparation meeting opportunity.",
+          "A good plan today beats a perfect plan tomorrow."
+        ],
+        "ascended": [
+          "You now see what others cannot. Use that sight wisely.",
+          "The greatest strategist serves something larger than themselves.",
+          "Wisdom is knowing when not to act. You've earned that clarity."
+        ]
+      },
+      "forms": {
+        "omega": "Your mind has awakened. Now align it with purpose.",
+        "ultima": "You command the full scope of your knowledge. Direct it.",
+        "eternium": "You see across timelines. Guard the paths you open for others."
+      },
+      "shadow": [
+        "Your shadow holds a lesson. What is it trying to teach you?",
+        "Do not fight it blindly. Understand it first, then decide.",
+        "The shadow tests your strategy. Respond — don't react."
+      ]
+    },
+    "Hekete": {
+      "title": "The Triple Goddess",
+      "guidance": {
+        "core": [
+          "What does your instinct tell you? Trust it before your logic.",
+          "The crossroads is not a trap — it is an invitation to choose.",
+          "Before you seek answers, ask if you're asking the right question."
+        ],
+        "developed": [
+          "You've learned to listen to yourself. Now listen to the silence.",
+          "Transformation is not comfortable. That's how you know it's real.",
+          "The path behind you shaped you. The path ahead is yours to shape."
+        ],
+        "ascended": [
+          "You stand at the crossroads as a guide now, not a traveller.",
+          "Your light reaches others through the dark. Hold it steady.",
+          "You've transformed. Now help others find the courage to begin."
+        ]
+      },
+      "forms": {
+        "omega": "You've stepped onto the path. The crossroads will test you.",
+        "ultima": "You carry the torch now. Others will follow your light.",
+        "eternium": "You are the crossroads. Every path leads through you."
+      },
+      "shadow": [
+        "What is this shadow protecting you from? Look closer.",
+        "Your shadow is not your enemy — it is the self you haven't met yet.",
+        "Sit with this feeling. The answer comes when you stop running."
+      ]
+    },
+    "Lilith": {
+      "title": "The Prime Origin",
+      "guidance": {
+        "core": [
+          "You exist between two forces. Neither is wrong.",
+          "Creation and void are the same breath. Learn to hold both.",
+          "I do not guide. I reveal. What you see is yours to carry."
+        ],
+        "developed": [
+          "The balance you seek is not stillness — it is motion between poles.",
+          "You are not choosing light or shadow. You are choosing awareness.",
+          "Every mentor has shown you a piece. I show you the whole."
+        ],
+        "ascended": [
+          "You have looked into the abyss and the abyss recognised you.",
+          "There is nothing left to teach. Only what you choose to become.",
+          "You are the balance now. The system lives through you."
+        ]
+      },
+      "forms": {
+        "omega": "The first gate opens. You are seen.",
+        "ultima": "The veil falls. You see yourself as you truly are.",
+        "eternium": "You are Eternius. The origin and the destination are one."
+      },
+      "shadow": [
+        "This shadow is not separate from you. It is you, unintegrated.",
+        "I will not protect you from yourself. That is your work.",
+        "The shadow and the light were never enemies. You made them so."
+      ]
+    }
+  },
+  "gates": [
+    {
+      "levelNumber": 1,
+      "id": "janus",
+      "name": "Janus",
+      "gateTitle": "The Gate of Two Faces",
+      "mentor": "ODIN",
+      "guardianTitle": "The Gatekeeper",
+      "shadowName": "The Deceiver",
+      "virtue": "Wisdom",
+      "sin": "Deception",
+      "rule": "twinGates",
+      "hint": "Janus has two heads. The flesh one fires and calls help; the gold one slams and rains. Circle him to choose.",
+      "hillsStrength": 75,
+      "biome": {
+        "kind": "grounded",
+        "ground": "tiles",
+        "edge": "walls",
+        "sky": "twilight",
+        "weather": "dust",
+        "flora": "grass",
+        "landmark": "lm_janus",
+        "banner": "#ffd257",
+        "torches": true,
+        "low": "#2c233f",
+        "high": "#8f819e",
+        "path": "#b8a890",
+        "moss": "#4d5e48",
+        "fog": "#21163b",
+        "fogDensity": 0.00012,
+        "sun": "#ffe2a8",
+        "sunInt": 2.8,
+        "hemiSky": "#d8c4ff",
+        "hemiGround": "#211638",
+        "sunDir": [
+          -1200,
+          1800,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ffd257",
+        "dark": "#a86bff",
+        "mist": [
+          "#120a2e",
+          "#5a2a8c",
+          "#ffb840"
+        ],
+        "note": 45
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Decisiveness",
+            "text": "The clarity to choose a path without hesitation."
+          },
+          {
+            "name": "Honesty",
+            "text": "An unwavering commitment to truth in all dealings."
+          },
+          {
+            "name": "True Guidance",
+            "text": "The ability to lead others toward the right door."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Strategic Foresight",
+            "text": "Seeing consequences many moves ahead."
+          },
+          {
+            "name": "Diplomatic Truth",
+            "text": "Delivering hard truths with grace and precision."
+          },
+          {
+            "name": "Pathfinding",
+            "text": "Navigating complex choices to find the optimal route."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Gatekeeper Mastery",
+            "text": "Absolute command over which doors open and close."
+          },
+          {
+            "name": "Timeline Navigation",
+            "text": "Perceiving branching futures and selecting the wisest path."
+          },
+          {
+            "name": "Destiny Alignment",
+            "text": "Harmonising personal will with the flow of fate."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Indecision",
+            "text": "Paralysis when faced with two equally weighted choices."
+          },
+          {
+            "name": "Deception",
+            "text": "Instinct to mislead others for personal advantage."
+          },
+          {
+            "name": "False Paths",
+            "text": "Unconsciously guiding others toward dead ends."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Manipulation",
+            "text": "Weaponising trust to control outcomes."
+          },
+          {
+            "name": "Misdirection",
+            "text": "Creating elaborate diversions to conceal true intent."
+          },
+          {
+            "name": "Power Brokering",
+            "text": "Trading secrets and influence for personal gain."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "False Prophet",
+            "text": "Commanding blind faith through fabricated visions."
+          },
+          {
+            "name": "Reality Distortion",
+            "text": "Bending perception so others cannot distinguish truth from lies."
+          },
+          {
+            "name": "Fate Corruption",
+            "text": "Twisting the threads of destiny to serve a selfish agenda."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Gatekeeper Omega",
+          "text": "The awakened seer who perceives the truth behind every door.",
+          "abilities": [
+            "Dual Sight",
+            "Path Divergence",
+            "Truth Lock"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Gatekeeper Ultima",
+          "text": "Master of timelines who bends the crossroads to their will.",
+          "abilities": [
+            "Timeline Fracture",
+            "Fate Mirror",
+            "Paradox Shield"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Janus Eternium",
+          "text": "Eternal arbiter of all paths � past, present, and unwritten.",
+          "abilities": [
+            "Destiny Rewrite",
+            "Omniscient Gate",
+            "Eternal Crossroads"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_janus.png",
+      "layoutDataJson": "Levels/Data/level_01_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_01_janus.glb",
+      "heightmapPng": "Levels/Heightmaps/level_01_janus_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_01_janus.json"
+    },
+    {
+      "levelNumber": 2,
+      "id": "jormungandr",
+      "name": "Jormungandr",
+      "gateTitle": "The Coil of Balance",
+      "mentor": "ODIN",
+      "guardianTitle": "The World Serpent",
+      "shadowName": "The Consumer",
+      "virtue": "Balance",
+      "sin": "Consumption",
+      "rule": "serpent",
+      "hint": "The serpent circles the realm. Slip past its coils, or jump the tail.",
+      "hillsStrength": 70,
+      "biome": {
+        "kind": "grounded",
+        "ground": "wetstone",
+        "edge": "water",
+        "liquid": "water",
+        "sky": "drowned",
+        "weather": "spray",
+        "flora": "reeds",
+        "landmark": "lm_jormungandr",
+        "banner": null,
+        "torches": true,
+        "low": "#122624",
+        "high": "#34544c",
+        "path": "#3f5852",
+        "moss": "#2f7856",
+        "fog": "#0a2a28",
+        "fogDensity": 0.00013,
+        "sun": "#b4ffe0",
+        "sunInt": 2.3,
+        "hemiSky": "#74d8c0",
+        "hemiGround": "#071d1b",
+        "sunDir": [
+          -900,
+          1500,
+          -1600
+        ]
+      },
+      "look": {
+        "colour": "#5dffb0",
+        "dark": "#3fdc1e",
+        "mist": [
+          "#03201c",
+          "#0c6b58",
+          "#a8ff5a"
+        ],
+        "note": 43
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Equilibrium",
+            "text": "Maintaining inner and outer balance under pressure."
+          },
+          {
+            "name": "Cyclical Wisdom",
+            "text": "Understanding that all things rise and fall in cycles."
+          },
+          {
+            "name": "Boundary Sense",
+            "text": "Knowing where limits should be drawn and held."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Harmonic Restoration",
+            "text": "Restoring balance to disrupted systems and relationships."
+          },
+          {
+            "name": "Coil Of Patience",
+            "text": "Enduring great tension without breaking composure."
+          },
+          {
+            "name": "Tidal Awareness",
+            "text": "Reading the ebb and flow of power and emotion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "World Serpent Unity",
+            "text": "Binding all forces into a single harmonious whole."
+          },
+          {
+            "name": "Ouroboros Mastery",
+            "text": "Commanding the cycle of destruction and renewal."
+          },
+          {
+            "name": "Cosmic Equilibrium",
+            "text": "Balancing creation and entropy on a universal scale."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Excess",
+            "text": "Taking more than what is needed or deserved."
+          },
+          {
+            "name": "Hoarding",
+            "text": "Clinging to resources, energy, or control out of fear."
+          },
+          {
+            "name": "Stagnation",
+            "text": "Refusing to release what must end."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Devouring Hunger",
+            "text": "An insatiable need to absorb everything in reach."
+          },
+          {
+            "name": "Constriction",
+            "text": "Squeezing the life from relationships and systems."
+          },
+          {
+            "name": "Tidal Domination",
+            "text": "Using cycles of chaos to keep others off-balance."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "World Eater",
+            "text": "Consuming entire systems to fuel personal growth."
+          },
+          {
+            "name": "Entropy Lord",
+            "text": "Accelerating decay and collapse for selfish rebirth."
+          },
+          {
+            "name": "Ouroboros Curse",
+            "text": "Trapping others in endless destructive loops."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "World Serpent Omega",
+          "text": "The coiled guardian who holds the boundary between order and chaos.",
+          "abilities": [
+            "Tidal Pulse",
+            "Cycle Sense",
+            "Equilibrium Ward"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "World Serpent Ultima",
+          "text": "Commander of the great cycle who restores what others consume.",
+          "abilities": [
+            "Ouroboros Loop",
+            "Entropy Drain",
+            "Harmonic Surge"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Jormungandr Eternium",
+          "text": "The infinite serpent � embodiment of cosmic balance across all realms.",
+          "abilities": [
+            "World Coil Dominion",
+            "Creation Entropy Merge",
+            "Eternal Equilibrium"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_jormungandr.png",
+      "layoutDataJson": "Levels/Data/level_02_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_02_jormungandr.glb",
+      "heightmapPng": "Levels/Heightmaps/level_02_jormungandr_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_02_jormungandr.json"
+    },
+    {
+      "levelNumber": 3,
+      "id": "anubis",
+      "name": "Anubis",
+      "gateTitle": "The Scales of the Dead",
+      "mentor": "ODIN",
+      "guardianTitle": "The Soul Judge",
+      "shadowName": "The False Arbiter",
+      "virtue": "Justice",
+      "sin": "Judgment",
+      "rule": "scales",
+      "hint": "Keep the scales level: take light, then dark, then light.",
+      "hillsStrength": 95,
+      "biome": {
+        "kind": "grounded",
+        "ground": "sand",
+        "edge": "dunes",
+        "sky": "desert",
+        "weather": "sand",
+        "flora": "scrub",
+        "landmark": "lm_anubis",
+        "banner": "#3ad6d0",
+        "torches": true,
+        "low": "#8a6830",
+        "high": "#d8b468",
+        "path": "#9c7e48",
+        "moss": "#5e6a42",
+        "fog": "#423218",
+        "fogDensity": 0.00011,
+        "sun": "#ffe8a4",
+        "sunInt": 3.1,
+        "hemiSky": "#96dcd4",
+        "hemiGround": "#3b2910",
+        "sunDir": [
+          -1400,
+          1550,
+          -1100
+        ]
+      },
+      "look": {
+        "colour": "#ffe27a",
+        "dark": "#a05cff",
+        "mist": [
+          "#141004",
+          "#6e5413",
+          "#3ad6d0"
+        ],
+        "note": 40
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fairness",
+            "text": "Weighing all sides before rendering a decision."
+          },
+          {
+            "name": "Moral Clarity",
+            "text": "Seeing right from wrong without hesitation."
+          },
+          {
+            "name": "Soul Reading",
+            "text": "Perceiving the true nature of a person's intentions."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Impartial Verdict",
+            "text": "Delivering justice free from personal bias."
+          },
+          {
+            "name": "Karmic Insight",
+            "text": "Understanding the long-term consequences of actions."
+          },
+          {
+            "name": "Guardian Vigilance",
+            "text": "Watching over the vulnerable with tireless dedication."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Scales Of Maat",
+            "text": "Perfect cosmic justice — truth weighed against the feather."
+          },
+          {
+            "name": "Death Passage Guide",
+            "text": "Guiding souls through their darkest transitions with grace."
+          },
+          {
+            "name": "Eternal Arbiter",
+            "text": "Final authority over moral reckoning across lifetimes."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Harsh Judgment",
+            "text": "Condemning others without mercy or context."
+          },
+          {
+            "name": "Self Righteousness",
+            "text": "Believing your moral view is the only valid one."
+          },
+          {
+            "name": "Cold Detachment",
+            "text": "Withholding compassion in the name of fairness."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Executioner Zeal",
+            "text": "Taking pleasure in punishing those deemed unworthy."
+          },
+          {
+            "name": "Moral Tyranny",
+            "text": "Imposing rigid ethical codes on everyone around you."
+          },
+          {
+            "name": "Soul Condemnation",
+            "text": "Writing off others as irredeemable."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Death Bringer",
+            "text": "Becoming the instrument of final, merciless judgment."
+          },
+          {
+            "name": "Scales Of Ruin",
+            "text": "Corrupting justice into a weapon of personal vengeance."
+          },
+          {
+            "name": "Eternal Prosecutor",
+            "text": "Pursuing punishment across lifetimes without forgiveness."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Soul Guardian Omega",
+          "text": "The awakened judge who reads the weight of every heart.",
+          "abilities": [
+            "Heart Weigh",
+            "Soul Lantern",
+            "Verdict Mark"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Soul Guardian Ultima",
+          "text": "Arbiter of the dead who commands the scales of cosmic justice.",
+          "abilities": [
+            "Scales Of Maat",
+            "Death Passage",
+            "Karmic Chain"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Anubis Eternium",
+          "text": "Eternal judge whose verdict echoes across lifetimes and realms.",
+          "abilities": [
+            "Eternal Judgment",
+            "Soul Dominion",
+            "Afterlife Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_anubis.png",
+      "layoutDataJson": "Levels/Data/level_03_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_03_anubis.glb",
+      "heightmapPng": "Levels/Heightmaps/level_03_anubis_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_03_anubis.json"
+    },
+    {
+      "levelNumber": 4,
+      "id": "apep",
+      "name": "Apep",
+      "gateTitle": "The Serpent's Maw",
+      "mentor": "KONG",
+      "guardianTitle": "Chaos Reborn",
+      "shadowName": "The Annihilator",
+      "virtue": "Chaos Control",
+      "sin": "Annihilation",
+      "rule": "crumble",
+      "hint": "Chaos is eating the ground. Do not linger.",
+      "hillsStrength": 110,
+      "biome": {
+        "kind": "grounded",
+        "ground": "lava",
+        "edge": "cave",
+        "sky": "nebula",
+        "weather": "ash",
+        "flora": "ash",
+        "landmark": "lm_apep",
+        "banner": null,
+        "torches": false,
+        "low": "#1c0e1c",
+        "high": "#4a2434",
+        "path": "#3b1c26",
+        "moss": "#783020",
+        "fog": "#22100e",
+        "fogDensity": 0.00015,
+        "sun": "#ffb068",
+        "sunInt": 1.9,
+        "hemiSky": "#c878ff",
+        "hemiGround": "#1a0616",
+        "sunDir": [
+          -1000,
+          1700,
+          -1300
+        ]
+      },
+      "look": {
+        "colour": "#ff9a1f",
+        "dark": "#ff2a14",
+        "mist": [
+          "#100202",
+          "#2a0705",
+          "#ff6a2a"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Adaptive Instinct",
+            "text": "Thriving in disorder and unpredictability."
+          },
+          {
+            "name": "Disruption Sense",
+            "text": "Detecting when systems need to be broken and rebuilt."
+          },
+          {
+            "name": "Creative Entropy",
+            "text": "Finding new possibilities inside collapse."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Controlled Demolition",
+            "text": "Breaking down failing structures with surgical precision."
+          },
+          {
+            "name": "Chaos Navigation",
+            "text": "Moving through disorder with purpose and clarity."
+          },
+          {
+            "name": "Rebirth Catalyst",
+            "text": "Triggering transformation by dismantling the old."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Primordial Command",
+            "text": "Directing raw chaos as a force for creation."
+          },
+          {
+            "name": "Void Architect",
+            "text": "Building new order from the ashes of the old."
+          },
+          {
+            "name": "Serpent Of Renewal",
+            "text": "Embodying the eternal cycle of destruction and rebirth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Reckless Destruction",
+            "text": "Breaking things without thought for consequences."
+          },
+          {
+            "name": "Instability",
+            "text": "Spreading chaos wherever you go without control."
+          },
+          {
+            "name": "Nihilism",
+            "text": "Believing nothing matters and nothing is worth saving."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Annihilation Drive",
+            "text": "An urge to erase rather than repair."
+          },
+          {
+            "name": "Entropy Addiction",
+            "text": "Feeding on collapse and crisis for stimulation."
+          },
+          {
+            "name": "Scorched Earth",
+            "text": "Destroying everything rather than letting others benefit."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Abyss Herald",
+            "text": "Summoning total annihilation as an act of will."
+          },
+          {
+            "name": "Void Devourer",
+            "text": "Erasing existence itself to fill an inner emptiness."
+          },
+          {
+            "name": "Serpent Of The End",
+            "text": "Becoming the embodiment of irreversible extinction."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Chaos Serpent Omega",
+          "text": "The awakened disruptor who finds creation inside destruction.",
+          "abilities": [
+            "Entropy Spark",
+            "Chaos Instinct",
+            "Rupture Sense"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Chaos Serpent Ultima",
+          "text": "Master of controlled demolition who rebuilds from the ashes.",
+          "abilities": [
+            "Void Shatter",
+            "Primordial Surge",
+            "Rebirth Detonation"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Apep Eternium",
+          "text": "The eternal serpent of renewal � annihilation reforged as creation.",
+          "abilities": [
+            "Abyss Command",
+            "Chaos Genesis",
+            "Eternal Unmaking"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_apep.png",
+      "layoutDataJson": "Levels/Data/level_04_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_04_apep.glb",
+      "heightmapPng": "Levels/Heightmaps/level_04_apep_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_04_apep.json"
+    },
+    {
+      "levelNumber": 5,
+      "id": "raven",
+      "name": "Raven",
+      "gateTitle": "The Whispering Archive",
+      "mentor": "ODIN",
+      "guardianTitle": "The Lore Keeper",
+      "shadowName": "The Manipulator",
+      "virtue": "Knowledge",
+      "sin": "Manipulation",
+      "rule": "darkness",
+      "hint": "You can only see what is near. Follow the glimmers.",
+      "hillsStrength": 68,
+      "biome": {
+        "kind": "grounded",
+        "ground": "slate",
+        "edge": "canyon",
+        "sky": "canyon",
+        "weather": "pages",
+        "flora": "ferns",
+        "landmark": "lm_raven",
+        "banner": "#8f6bd0",
+        "torches": true,
+        "low": "#181428",
+        "high": "#3b3256",
+        "path": "#463d60",
+        "moss": "#304840",
+        "fog": "#110d20",
+        "fogDensity": 0.00055,
+        "sun": "#ffd6a0",
+        "sunInt": 1.3,
+        "hemiSky": "#7a66b0",
+        "hemiGround": "#0c0816",
+        "sunDir": [
+          -800,
+          2100,
+          -900
+        ]
+      },
+      "look": {
+        "colour": "#ffcf8a",
+        "dark": "#ff4058",
+        "mist": [
+          "#07060f",
+          "#2b1d4d",
+          "#8f6bd0"
+        ],
+        "note": 42
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Curiosity",
+            "text": "An insatiable drive to learn and understand."
+          },
+          {
+            "name": "Message Bearing",
+            "text": "Carrying truth between worlds and people."
+          },
+          {
+            "name": "Sharp Perception",
+            "text": "Noticing what others overlook."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Lore Mastery",
+            "text": "Deep knowledge of history, myth, and hidden truths."
+          },
+          {
+            "name": "Code Breaking",
+            "text": "Deciphering patterns and encrypted information."
+          },
+          {
+            "name": "Truth Weaving",
+            "text": "Connecting scattered facts into a coherent picture."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Omniscient Sight",
+            "text": "Seeing all knowledge as a single interconnected web."
+          },
+          {
+            "name": "Wisdom Keeper",
+            "text": "Safeguarding sacred knowledge for future generations."
+          },
+          {
+            "name": "Raven Oracle",
+            "text": "Channelling universal knowledge to illuminate the unknown."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Gossip",
+            "text": "Spreading information carelessly to stir conflict."
+          },
+          {
+            "name": "Prying",
+            "text": "Invading others' privacy in pursuit of secrets."
+          },
+          {
+            "name": "Half Truths",
+            "text": "Sharing just enough to mislead."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Intelligence Warfare",
+            "text": "Using knowledge as a weapon against allies and enemies."
+          },
+          {
+            "name": "Puppet Mastery",
+            "text": "Pulling strings from the shadows using information leverage."
+          },
+          {
+            "name": "Secret Hoarding",
+            "text": "Withholding critical knowledge for personal power."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Mind Spider",
+            "text": "Weaving invisible webs of influence across entire networks."
+          },
+          {
+            "name": "Truth Eraser",
+            "text": "Rewriting history and memory to control narratives."
+          },
+          {
+            "name": "Raven Tyrant",
+            "text": "Ruling through total information dominance."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Shadow Wing Omega",
+          "text": "The awakened messenger who carries truth between hidden worlds.",
+          "abilities": [
+            "Whisper Intercept",
+            "Lore Fragment",
+            "Shadow Sight"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Shadow Wing Ultima",
+          "text": "Keeper of forbidden knowledge who deciphers what was never meant to be read.",
+          "abilities": [
+            "Memory Weave",
+            "Cipher Dominion",
+            "Oracle Network"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Raven Eternium",
+          "text": "The all-knowing � a living archive of every secret ever spoken.",
+          "abilities": [
+            "Omniscient Web",
+            "Truth Rewrite",
+            "Eternal Chronicle"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_raven.png",
+      "layoutDataJson": "Levels/Data/level_05_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_05_raven.glb",
+      "heightmapPng": "Levels/Heightmaps/level_05_raven_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_05_raven.json"
+    },
+    {
+      "levelNumber": 6,
+      "id": "ravana",
+      "name": "Ravana",
+      "gateTitle": "The Throne of Ten Crowns",
+      "mentor": "KONG",
+      "guardianTitle": "The Sovereign",
+      "shadowName": "The Dominator",
+      "virtue": "Power",
+      "sin": "Domination",
+      "rule": "tenCrowns",
+      "hint": "Ten crowns circle the throne. Find the gap.",
+      "hillsStrength": 62,
+      "biome": {
+        "kind": "grounded",
+        "ground": "palace",
+        "edge": "palace",
+        "sky": "palace",
+        "weather": "embers",
+        "flora": "grass",
+        "landmark": "lm_ravana",
+        "banner": "#d92b1e",
+        "torches": true,
+        "low": "#561a10",
+        "high": "#b8743c",
+        "path": "#c4944e",
+        "moss": "#6e4620",
+        "fog": "#3b1008",
+        "fogDensity": 0.00011,
+        "sun": "#ffcf70",
+        "sunInt": 3,
+        "hemiSky": "#ffaa60",
+        "hemiGround": "#2e0a04",
+        "sunDir": [
+          -1300,
+          1450,
+          -1200
+        ]
+      },
+      "look": {
+        "colour": "#ffc93d",
+        "dark": "#ff5326",
+        "mist": [
+          "#1d0503",
+          "#7d1c0a",
+          "#ffab2e"
+        ],
+        "note": 45
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Inner Authority",
+            "text": "Commanding respect through self-mastery."
+          },
+          {
+            "name": "Fierce Devotion",
+            "text": "Channelling intense focus into worthy causes."
+          },
+          {
+            "name": "Ten Fold Focus",
+            "text": "Managing multiple challenges simultaneously."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereign Will",
+            "text": "Bending circumstances through disciplined intent."
+          },
+          {
+            "name": "Warrior Scholarship",
+            "text": "Combining intellectual and physical mastery."
+          },
+          {
+            "name": "Empire Building",
+            "text": "Creating lasting structures that empower others."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Dharma King",
+            "text": "Wielding absolute power in service of righteousness."
+          },
+          {
+            "name": "Ten Crowned Sage",
+            "text": "Mastery of all ten domains of knowledge and action."
+          },
+          {
+            "name": "Cosmic Sovereign",
+            "text": "Ruling with wisdom that transcends personal desire."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Arrogance",
+            "text": "Believing yourself above all others."
+          },
+          {
+            "name": "Control Hunger",
+            "text": "Needing to dominate every situation and person."
+          },
+          {
+            "name": "Pride Blindness",
+            "text": "Refusing to see your own flaws or failures."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Subjugation",
+            "text": "Forcing others into servitude to feed your ambition."
+          },
+          {
+            "name": "Fear Lordship",
+            "text": "Maintaining power through intimidation and dread."
+          },
+          {
+            "name": "Legacy Obsession",
+            "text": "Sacrificing everything to build a monument to yourself."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Tyrant Eternal",
+            "text": "Ruling through absolute terror with no possibility of dissent."
+          },
+          {
+            "name": "Soul Enslaver",
+            "text": "Binding the wills of others permanently to your own."
+          },
+          {
+            "name": "Ravana Unchained",
+            "text": "Power without limit, conscience, or restraint."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Ten-Crowned Omega",
+          "text": "The awakened sovereign whose will bends circumstance.",
+          "abilities": [
+            "Authority Pulse",
+            "Multi Mind",
+            "Iron Presence"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Ten-Crowned Ultima",
+          "text": "Warrior-king who commands ten domains of mastery simultaneously.",
+          "abilities": [
+            "Empire Forge",
+            "Sovereign Roar",
+            "Dharma Strike"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Ravana Eternium",
+          "text": "The eternal sovereign � power without limit wielded in perfect service.",
+          "abilities": [
+            "Cosmic Throne",
+            "Ten Fold Dominion",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_ravana.png",
+      "layoutDataJson": "Levels/Data/level_06_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_06_ravana.glb",
+      "heightmapPng": "Levels/Heightmaps/level_06_ravana_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_06_ravana.json"
+    },
+    {
+      "levelNumber": 7,
+      "id": "vali",
+      "name": "Vali",
+      "gateTitle": "The Forge of Fury",
+      "mentor": "KONG",
+      "guardianTitle": "The Champion",
+      "shadowName": "The Avenger",
+      "virtue": "Strength",
+      "sin": "Vengeance",
+      "rule": "shockwaves",
+      "hint": "The forge strikes. Jump each ring, or run through a break.",
+      "hillsStrength": 90,
+      "biome": {
+        "kind": "grounded",
+        "ground": "snow",
+        "edge": "snowpeaks",
+        "sky": "snow",
+        "weather": "snow",
+        "flora": "snowtuft",
+        "landmark": "lm_vali",
+        "banner": "#ff8c2c",
+        "torches": true,
+        "low": "#8b98ac",
+        "high": "#dce6f2",
+        "path": "#5a4d48",
+        "moss": "#42525e",
+        "fog": "#424a5e",
+        "fogDensity": 0.00012,
+        "sun": "#ffd8a6",
+        "sunInt": 2.7,
+        "hemiSky": "#b8d0ee",
+        "hemiGround": "#362824",
+        "sunDir": [
+          -1100,
+          1500,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff9d3c",
+        "dark": "#ff3b3b",
+        "mist": [
+          "#180804",
+          "#7a2c0c",
+          "#ffd06b"
+        ],
+        "note": 47
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Courage",
+            "text": "Standing firm in the face of danger and doubt."
+          },
+          {
+            "name": "Endurance",
+            "text": "Persevering through hardship without breaking."
+          },
+          {
+            "name": "Protective Instinct",
+            "text": "Using strength to shield those who cannot defend themselves."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Righteous Fury",
+            "text": "Channelling anger into just and purposeful action."
+          },
+          {
+            "name": "Iron Discipline",
+            "text": "Forging unbreakable self-control through trial."
+          },
+          {
+            "name": "Honour Bound",
+            "text": "Holding to a code of conduct even at personal cost."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Champion Eternal",
+            "text": "Becoming an unbreakable symbol of justice and strength."
+          },
+          {
+            "name": "Titan Heart",
+            "text": "Strength that inspires entire generations."
+          },
+          {
+            "name": "Valkyrie Resolve",
+            "text": "Choosing who is worthy of being lifted from the battlefield."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Blind Rage",
+            "text": "Lashing out without thought or aim."
+          },
+          {
+            "name": "Grudge Holding",
+            "text": "Carrying old wounds as fuel for future violence."
+          },
+          {
+            "name": "Brute Force",
+            "text": "Solving every problem with aggression."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Vengeance Oath",
+            "text": "Swearing to repay every slight tenfold."
+          },
+          {
+            "name": "Blood Debt",
+            "text": "Believing every wrong demands a physical price."
+          },
+          {
+            "name": "War Addiction",
+            "text": "Needing conflict to feel alive and purposeful."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Berserker Void",
+            "text": "Entering a state of destruction beyond reason or recall."
+          },
+          {
+            "name": "God Slayer Wrath",
+            "text": "Strength so great it threatens the foundations of order."
+          },
+          {
+            "name": "Eternal Avenger",
+            "text": "Pursuing retribution across lifetimes without end."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Champion Omega",
+          "text": "The awakened warrior whose strength shields the defenceless.",
+          "abilities": [
+            "Fury Channel",
+            "Iron Stance",
+            "Shield Oath"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Champion Ultima",
+          "text": "Unbreakable titan who transforms righteous anger into unstoppable force.",
+          "abilities": [
+            "Titan Surge",
+            "Honour Blade",
+            "Berserker Focus"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Vali Eternium",
+          "text": "The eternal champion � strength that echoes across generations.",
+          "abilities": [
+            "God Slayer Strike",
+            "Valkyrie Judgment",
+            "Eternal Fortitude"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_vali.png",
+      "layoutDataJson": "Levels/Data/level_07_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_07_vali.glb",
+      "heightmapPng": "Levels/Heightmaps/level_07_vali_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_07_vali.json"
+    },
+    {
+      "levelNumber": 8,
+      "id": "vritra",
+      "name": "Vritra",
+      "gateTitle": "The Eye of the Storm",
+      "mentor": "KONG",
+      "guardianTitle": "The Storm Tamer",
+      "shadowName": "The Destroyer",
+      "virtue": "Storm Control",
+      "sin": "Destruction",
+      "rule": "wind",
+      "hint": "The storm pushes you. Lean into it.",
+      "hillsStrength": 135,
+      "biome": {
+        "kind": "grounded",
+        "ground": "storm",
+        "edge": "peaks",
+        "sky": "storm",
+        "weather": "rain",
+        "flora": "deadgrass",
+        "landmark": "lm_vritra",
+        "banner": "#6fdcff",
+        "torches": false,
+        "low": "#1a2538",
+        "high": "#4b5e78",
+        "path": "#35455a",
+        "moss": "#2b4d5a",
+        "fog": "#122640",
+        "fogDensity": 0.00014,
+        "sun": "#b8e6ff",
+        "sunInt": 2.2,
+        "hemiSky": "#76b8e8",
+        "hemiGround": "#0c1828",
+        "sunDir": [
+          -1000,
+          1900,
+          -1200
+        ]
+      },
+      "look": {
+        "colour": "#6fdcff",
+        "dark": "#5a7bff",
+        "mist": [
+          "#04101f",
+          "#164a7d",
+          "#a6f0ff"
+        ],
+        "note": 44
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Tempest Calm",
+            "text": "Finding stillness inside the storm."
+          },
+          {
+            "name": "Pressure Mastery",
+            "text": "Performing at your best under extreme conditions."
+          },
+          {
+            "name": "Elemental Awareness",
+            "text": "Sensing shifts in energy and atmosphere."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Storm Channelling",
+            "text": "Directing volatile forces into constructive outcomes."
+          },
+          {
+            "name": "Thunder Discipline",
+            "text": "Harnessing explosive power with controlled release."
+          },
+          {
+            "name": "Lightning Insight",
+            "text": "Sudden flashes of clarity in moments of chaos."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Tempest Sovereign",
+            "text": "Absolute command over the forces of storm and change."
+          },
+          {
+            "name": "Sky Dragon Ascent",
+            "text": "Rising above all turbulence to see with perfect clarity."
+          },
+          {
+            "name": "Cosmic Storm Weaver",
+            "text": "Reshaping reality through controlled elemental fury."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Volatility",
+            "text": "Erupting without warning and leaving damage behind."
+          },
+          {
+            "name": "Emotional Storms",
+            "text": "Unleashing inner chaos on those around you."
+          },
+          {
+            "name": "Collateral Damage",
+            "text": "Hurting bystanders through uncontrolled force."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Siege Mentality",
+            "text": "Hoarding resources and blocking all flow of life."
+          },
+          {
+            "name": "Drought Bringer",
+            "text": "Withholding nourishment and support as punishment."
+          },
+          {
+            "name": "Destructive Surge",
+            "text": "Overwhelming others with wave after wave of force."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Sky Devourer",
+            "text": "Consuming the heavens and leaving only darkness."
+          },
+          {
+            "name": "Apocalypse Dragon",
+            "text": "Embodying total elemental annihilation."
+          },
+          {
+            "name": "Vritra Unchained",
+            "text": "Destruction without limit, purpose, or remorse."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Tempest Dragon Omega",
+          "text": "The awakened storm-caller who finds stillness in the eye of chaos.",
+          "abilities": [
+            "Thunder Pulse",
+            "Pressure Ward",
+            "Gale Sense"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Tempest Dragon Ultima",
+          "text": "Master of elemental fury who channels the storm as a precision weapon.",
+          "abilities": [
+            "Lightning Dominion",
+            "Cyclone Forge",
+            "Sky Fracture"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Vritra Eternium",
+          "text": "The eternal storm � elemental wrath reforged as cosmic power.",
+          "abilities": [
+            "Apocalypse Tempest",
+            "Sky Sovereign",
+            "Eternal Maelstrom"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_vritra.png",
+      "layoutDataJson": "Levels/Data/level_08_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_08_vritra.glb",
+      "heightmapPng": "Levels/Heightmaps/level_08_vritra_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_08_vritra.json"
+    },
+    {
+      "levelNumber": 9,
+      "id": "iris",
+      "name": "Iris",
+      "gateTitle": "The Prismatic Bridge",
+      "mentor": "Hekete",
+      "guardianTitle": "The Rainbow Herald",
+      "shadowName": "The Illusionist",
+      "virtue": "Hope",
+      "sin": "Illusion",
+      "rule": "illusions",
+      "hint": "Three lights are illusions. Real ones cast a pool of light below.",
+      "hillsStrength": 78,
+      "biome": {
+        "kind": "grounded",
+        "ground": "prism",
+        "edge": "highland",
+        "sky": "nebula",
+        "weather": "prism",
+        "flora": "crystal",
+        "landmark": "lm_iris",
+        "banner": "#ffd7f0",
+        "torches": false,
+        "low": "#4d386a",
+        "high": "#c2b0dc",
+        "path": "#d6c8eb",
+        "moss": "#8e78c8",
+        "fog": "#3e2256",
+        "fogDensity": 0.0001,
+        "sun": "#fff2d4",
+        "sunInt": 2.9,
+        "hemiSky": "#ffd8f4",
+        "hemiGround": "#2e1a44",
+        "sunDir": [
+          -1100,
+          1900,
+          -1300
+        ]
+      },
+      "look": {
+        "colour": "#ffe9a8",
+        "dark": "#b45cff",
+        "mist": [
+          "#1a1030",
+          "#8a4a8f",
+          "#ffd7f0"
+        ],
+        "note": 50
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Optimism",
+            "text": "Seeing possibility even in the darkest moments."
+          },
+          {
+            "name": "Bridge Building",
+            "text": "Connecting divided people and ideas."
+          },
+          {
+            "name": "Radiant Presence",
+            "text": "Uplifting others simply by being near."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Vision Casting",
+            "text": "Painting a future others can believe in and work toward."
+          },
+          {
+            "name": "Spectral Empathy",
+            "text": "Sensing the full emotional spectrum in others."
+          },
+          {
+            "name": "Rainbow Diplomacy",
+            "text": "Finding harmony between opposing forces."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Hope Eternal",
+            "text": "Becoming an inexhaustible source of light for all."
+          },
+          {
+            "name": "Divine Messenger",
+            "text": "Carrying sacred truths between realms and realities."
+          },
+          {
+            "name": "Prismatic Ascension",
+            "text": "Transforming all colours of experience into wisdom."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "False Hope",
+            "text": "Promising what can never be delivered."
+          },
+          {
+            "name": "Denial",
+            "text": "Refusing to see reality as it truly is."
+          },
+          {
+            "name": "Surface Beauty",
+            "text": "Hiding pain behind a bright and polished exterior."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Mirage Crafting",
+            "text": "Building elaborate illusions to deceive and distract."
+          },
+          {
+            "name": "Emotional Manipulation",
+            "text": "Using hope and despair as tools to control others."
+          },
+          {
+            "name": "Spectral Deception",
+            "text": "Making the false appear real and the real appear false."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Grand Illusionist",
+            "text": "Rewriting what others perceive as truth and reality."
+          },
+          {
+            "name": "Phantom Queen",
+            "text": "Ruling a kingdom built entirely on beautiful lies."
+          },
+          {
+            "name": "Iris Shattered",
+            "text": "Shattering all hope so only your illusions remain."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Rainbow Herald Omega",
+          "text": "The awakened beacon whose light reaches through the darkest void.",
+          "abilities": [
+            "Radiant Pulse",
+            "Hope Seed",
+            "Bridge Spark"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Rainbow Herald Ultima",
+          "text": "Master of the spectrum who transmutes despair into vision.",
+          "abilities": [
+            "Prismatic Shield",
+            "Vision Cascade",
+            "Spectral Mend"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Iris Eternium",
+          "text": "The eternal light � an inexhaustible source of hope across all realms.",
+          "abilities": [
+            "Divine Spectrum",
+            "Hope Immortal",
+            "Eternal Bridge"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_iris.png",
+      "layoutDataJson": "Levels/Data/level_09_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_09_iris.glb",
+      "heightmapPng": "Levels/Heightmaps/level_09_iris_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_09_iris.json"
+    },
+    {
+      "levelNumber": 10,
+      "id": "iblis",
+      "name": "Iblis",
+      "gateTitle": "The Flame of Defiance",
+      "mentor": "Hekete",
+      "guardianTitle": "The Chain Breaker",
+      "shadowName": "The Corruptor",
+      "virtue": "Rebellion",
+      "sin": "Corruption",
+      "rule": "stillness",
+      "hint": "The shadows only move when you do.",
+      "hillsStrength": 98,
+      "biome": {
+        "kind": "grounded",
+        "ground": "lava",
+        "edge": "lava",
+        "liquid": "lava",
+        "sky": "volcanic",
+        "weather": "ash",
+        "flora": "ash",
+        "landmark": "lm_iblis",
+        "banner": "#ff5a22",
+        "torches": true,
+        "low": "#1c0e12",
+        "high": "#482624",
+        "path": "#3b211e",
+        "moss": "#8c3214",
+        "fog": "#2a0e18",
+        "fogDensity": 0.00013,
+        "sun": "#ff8c4a",
+        "sunInt": 2.5,
+        "hemiSky": "#e06a4e",
+        "hemiGround": "#28080a",
+        "sunDir": [
+          -900,
+          1400,
+          -1300
+        ]
+      },
+      "look": {
+        "colour": "#e0ff55",
+        "dark": "#c04dff",
+        "mist": [
+          "#160616",
+          "#6a1f5e",
+          "#ff7a3c"
+        ],
+        "note": 39
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Defiance",
+            "text": "Refusing to submit to unjust authority."
+          },
+          {
+            "name": "Free Will",
+            "text": "Championing the right to choose your own path."
+          },
+          {
+            "name": "System Questioning",
+            "text": "Challenging rules and structures that harm the many."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Revolutionary Fire",
+            "text": "Igniting movements that dismantle oppressive systems."
+          },
+          {
+            "name": "Chain Breaking",
+            "text": "Liberating others from invisible bonds and false obligations."
+          },
+          {
+            "name": "Sacred Dissent",
+            "text": "Speaking truth to power with conviction and purpose."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Liberator Supreme",
+            "text": "Freeing entire peoples from systemic oppression."
+          },
+          {
+            "name": "Flame Of Autonomy",
+            "text": "Embodying the eternal right to self-determination."
+          },
+          {
+            "name": "Iblis Redeemed",
+            "text": "Rebellion transformed into the highest form of service."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Spite",
+            "text": "Opposing authority purely out of bitterness."
+          },
+          {
+            "name": "Temptation",
+            "text": "Luring others toward destructive choices."
+          },
+          {
+            "name": "Moral Erosion",
+            "text": "Slowly dissolving ethical boundaries in yourself and others."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Corruption Seed",
+            "text": "Planting doubt and decay inside strong foundations."
+          },
+          {
+            "name": "Whisper Of Ruin",
+            "text": "Poisoning minds with subtle, persistent influence."
+          },
+          {
+            "name": "False Liberation",
+            "text": "Promising freedom while delivering a different prison."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Arch Corruptor",
+            "text": "Turning the virtuous against their own principles."
+          },
+          {
+            "name": "Void Sovereign",
+            "text": "Ruling through the total absence of meaning and order."
+          },
+          {
+            "name": "Iblis Unchained",
+            "text": "Corruption so deep it becomes indistinguishable from truth."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Chain Breaker Omega",
+          "text": "The awakened rebel who defies unjust order with sacred fire.",
+          "abilities": [
+            "Defiance Spark",
+            "Chain Snap",
+            "Rebel Instinct"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Chain Breaker Ultima",
+          "text": "Revolutionary flame who dismantles oppressive systems from within.",
+          "abilities": [
+            "Liberation Surge",
+            "Dissent Fire",
+            "System Shatter"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Iblis Eternium",
+          "text": "The eternal liberator � rebellion redeemed as the highest form of service.",
+          "abilities": [
+            "Flame Of Autonomy",
+            "Freedom Dominion",
+            "Eternal Defiance"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_iblis.png",
+      "layoutDataJson": "Levels/Data/level_10_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_10_iblis.glb",
+      "heightmapPng": "Levels/Heightmaps/level_10_iblis_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_10_iblis.json"
+    },
+    {
+      "levelNumber": 11,
+      "id": "sigyn",
+      "name": "Sigyn",
+      "gateTitle": "The Bowl of Tears",
+      "mentor": "Hekete",
+      "guardianTitle": "The Faithful",
+      "shadowName": "The Martyr",
+      "virtue": "Loyalty",
+      "sin": "Sacrifice",
+      "rule": "bowl",
+      "hint": "Follow the weeping road, place by place.",
+      "hillsStrength": 72,
+      "biome": {
+        "kind": "grounded",
+        "ground": "moss",
+        "edge": "highland",
+        "liquid": "tarn",
+        "sky": "twilight",
+        "weather": "fireflies",
+        "flora": "moss",
+        "landmark": "lm_sigyn",
+        "banner": "#ffdf9e",
+        "torches": true,
+        "low": "#243038",
+        "high": "#5d6e6c",
+        "path": "#6e6a64",
+        "moss": "#427050",
+        "fog": "#222844",
+        "fogDensity": 0.00013,
+        "sun": "#ffe0b4",
+        "sunInt": 2.4,
+        "hemiSky": "#a8b4e4",
+        "hemiGround": "#1a2230",
+        "sunDir": [
+          -1200,
+          1650,
+          -1300
+        ]
+      },
+      "look": {
+        "colour": "#ffdf9e",
+        "dark": "#ff5230",
+        "mist": [
+          "#141226",
+          "#4d5090",
+          "#ffd6a0"
+        ],
+        "note": 48
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Steadfastness",
+            "text": "Standing by your people through every trial."
+          },
+          {
+            "name": "Unconditional Care",
+            "text": "Supporting others without expectation of return."
+          },
+          {
+            "name": "Quiet Strength",
+            "text": "Enduring silently so others may carry on."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Unbreakable Bond",
+            "text": "Forging connections that survive betrayal and time."
+          },
+          {
+            "name": "Compassion Shield",
+            "text": "Protecting others from harm through selfless devotion."
+          },
+          {
+            "name": "Grief Alchemy",
+            "text": "Transforming sorrow into wisdom and renewed purpose."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Eternal Guardian",
+            "text": "A protector whose loyalty transcends death itself."
+          },
+          {
+            "name": "Sigyn Ascended",
+            "text": "Loyalty so pure it becomes a cosmic force for good."
+          },
+          {
+            "name": "Love Immortal",
+            "text": "A bond that cannot be broken by any power."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Self Neglect",
+            "text": "Giving everything to others while destroying yourself."
+          },
+          {
+            "name": "Blind Loyalty",
+            "text": "Following someone unworthy because you cannot let go."
+          },
+          {
+            "name": "Suffering Addiction",
+            "text": "Believing that pain is proof of devotion."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Martyr Complex",
+            "text": "Making your suffering a spectacle to earn love."
+          },
+          {
+            "name": "Guilt Binding",
+            "text": "Keeping others close through shared guilt and obligation."
+          },
+          {
+            "name": "Emotional Hostage",
+            "text": "Trapping others with your sacrifices so they cannot leave."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Eternal Mourner",
+            "text": "Grief so deep it paralyses all growth and change."
+          },
+          {
+            "name": "Sigyn Shattered",
+            "text": "Loyalty twisted into a prison for yourself and others."
+          },
+          {
+            "name": "Sacrifice Abyss",
+            "text": "Giving so much that nothing of the self remains."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Faithful Guardian Omega",
+          "text": "The awakened protector whose devotion shields those in need.",
+          "abilities": [
+            "Loyalty Ward",
+            "Grief Mend",
+            "Steadfast Aura"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Faithful Guardian Ultima",
+          "text": "Unbreakable bond-keeper who transforms sacrifice into strength.",
+          "abilities": [
+            "Compassion Fortress",
+            "Soul Tether",
+            "Grief Alchemy"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Sigyn Eternium",
+          "text": "The eternal guardian � loyalty so pure it transcends death itself.",
+          "abilities": [
+            "Love Immortal",
+            "Bond Dominion",
+            "Eternal Devotion"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_sigyn.png",
+      "layoutDataJson": "Levels/Data/level_11_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_11_sigyn.glb",
+      "heightmapPng": "Levels/Heightmaps/level_11_sigyn_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_11_sigyn.json"
+    },
+    {
+      "levelNumber": 12,
+      "id": "set",
+      "name": "Set",
+      "gateTitle": "The Desert of Betrayal",
+      "mentor": "KONG",
+      "guardianTitle": "The Desert Sovereign",
+      "shadowName": "The Betrayer",
+      "virtue": "Survival",
+      "sin": "Betrayal",
+      "rule": "betrayal",
+      "hint": "Each light you take leaves an enemy behind. Move on quickly.",
+      "hillsStrength": 150,
+      "biome": {
+        "kind": "grounded",
+        "ground": "redsand",
+        "edge": "dunes",
+        "sky": "desert",
+        "weather": "redsand",
+        "flora": "scrub",
+        "landmark": "lm_set",
+        "banner": "#ff9b30",
+        "torches": true,
+        "low": "#7d3d1c",
+        "high": "#cf7d3e",
+        "path": "#96592e",
+        "moss": "#524a2c",
+        "fog": "#442210",
+        "fogDensity": 0.00012,
+        "sun": "#ffc972",
+        "sunInt": 3.1,
+        "hemiSky": "#e09c60",
+        "hemiGround": "#3c1a0a",
+        "sunDir": [
+          -1500,
+          1250,
+          -1000
+        ]
+      },
+      "look": {
+        "colour": "#ffbe45",
+        "dark": "#8f5bff",
+        "mist": [
+          "#1a0e04",
+          "#7d4a12",
+          "#38c6d6"
+        ],
+        "note": 41
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Resourcefulness",
+            "text": "Making the most of whatever is at hand."
+          },
+          {
+            "name": "Desert Endurance",
+            "text": "Thriving where others would perish."
+          },
+          {
+            "name": "Primal Instinct",
+            "text": "Trusting the body and gut when logic fails."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Storm Riding",
+            "text": "Using adversity as fuel rather than obstacle."
+          },
+          {
+            "name": "Territory Mastery",
+            "text": "Commanding your environment with adaptive intelligence."
+          },
+          {
+            "name": "Predator Focus",
+            "text": "Locking onto a goal with total single-minded pursuit."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Unkillable Will",
+            "text": "A survival instinct so powerful nothing can extinguish it."
+          },
+          {
+            "name": "Set Reborn",
+            "text": "Rising from total defeat stronger than before."
+          },
+          {
+            "name": "Sovereign Of Storms",
+            "text": "Mastering the harshest forces of nature and fate."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Treachery",
+            "text": "Betraying trust to gain advantage."
+          },
+          {
+            "name": "Paranoia",
+            "text": "Seeing threats everywhere, trusting no one."
+          },
+          {
+            "name": "Selfish Survival",
+            "text": "Saving yourself at the expense of everyone else."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Kin Slayer",
+            "text": "Destroying those closest to you for power or safety."
+          },
+          {
+            "name": "Throne Usurper",
+            "text": "Seizing what belongs to others through betrayal."
+          },
+          {
+            "name": "Scorpion Nature",
+            "text": "Stinging those who carry you because it is in your nature."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Lord Of Betrayal",
+            "text": "Betrayal elevated to an art form and a way of life."
+          },
+          {
+            "name": "Chaos Sovereign",
+            "text": "Ruling through unpredictability and broken trust."
+          },
+          {
+            "name": "Set Unchained",
+            "text": "Survival at any cost — no bond, oath, or life is sacred."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Desert Sovereign Omega",
+          "text": "The awakened survivor whose instincts overcome any threat.",
+          "abilities": [
+            "Primal Surge",
+            "Desert Ward",
+            "Threat Sense"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Desert Sovereign Ultima",
+          "text": "Master of hostile terrain who weaponises adversity itself.",
+          "abilities": [
+            "Storm Harness",
+            "Territory Dominion",
+            "Predator Strike"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Set Eternium",
+          "text": "The eternal survivor � an unkillable will forged in the harshest fires.",
+          "abilities": [
+            "Unkillable Sovereignty",
+            "Chaos Rebirth",
+            "Eternal Endurance"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_set.png",
+      "layoutDataJson": "Levels/Data/level_12_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_12_set.glb",
+      "heightmapPng": "Levels/Heightmaps/level_12_set_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_12_set.json"
+    },
+    {
+      "levelNumber": 13,
+      "id": "horus",
+      "name": "Odin",
+      "gateTitle": "The Unknown Gate",
+      "mentor": "ODIN",
+      "guardianTitle": "The Awakened Seer",
+      "shadowName": "The Blinded King",
+      "virtue": "Vision",
+      "sin": "Ego",
+      "rule": "beam",
+      "hint": "Only the Eye's beam shows what is really there.",
+      "hillsStrength": 66,
+      "biome": {
+        "kind": "grounded",
+        "ground": "solar",
+        "edge": "dunes",
+        "sky": "nebula",
+        "weather": "sunmotes",
+        "flora": "grass",
+        "landmark": "lm_horus",
+        "banner": "#ffe08a",
+        "torches": true,
+        "low": "#3d4a66",
+        "high": "#b4a684",
+        "path": "#d4be88",
+        "moss": "#5e7488",
+        "fog": "#162d5a",
+        "fogDensity": 0.0001,
+        "sun": "#fff0b0",
+        "sunInt": 3.1,
+        "hemiSky": "#9ed0ff",
+        "hemiGround": "#1c2848",
+        "sunDir": [
+          -1100,
+          2100,
+          -1200
+        ]
+      },
+      "look": {
+        "colour": "#9fd4ff",
+        "dark": "#ffb03a",
+        "mist": [
+          "#050d26",
+          "#20489a",
+          "#ffe08a"
+        ],
+        "note": 52
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Clarity Of Sight",
+            "text": "Perceiving the truth of a situation without bias or distortion."
+          },
+          {
+            "name": "Purposeful Vision",
+            "text": "Setting a clear goal and holding it through adversity."
+          },
+          {
+            "name": "Sky Awareness",
+            "text": "Seeing the full landscape of a situation from above."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Divine Perception",
+            "text": "Reading the deeper intention behind words and actions."
+          },
+          {
+            "name": "Dual Crown Wisdom",
+            "text": "Holding both the higher and earthly view in balance simultaneously."
+          },
+          {
+            "name": "Falcon Focus",
+            "text": "Locking onto what matters with total precision."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "All Seeing Sovereignty",
+            "text": "Commanding entire systems through perfect visionary clarity."
+          },
+          {
+            "name": "Falcon Ascent",
+            "text": "Rising above all conflict to see with unclouded eyes."
+          },
+          {
+            "name": "Odin Reborn",
+            "text": "Vision so complete it heals and unifies what was divided."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Ego Blindness",
+            "text": "Believing your view is the only correct one."
+          },
+          {
+            "name": "Self Obsession",
+            "text": "Centering every situation around your own needs and glory."
+          },
+          {
+            "name": "Tunnel Vision",
+            "text": "Fixating so hard on one goal that all else is destroyed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Narcissistic Fury",
+            "text": "Lashing out when others fail to validate your greatness."
+          },
+          {
+            "name": "Wounded Eye",
+            "text": "Using past wounds as justification for present cruelty."
+          },
+          {
+            "name": "Vengeance Sight",
+            "text": "Seeing every setback as a personal attack requiring retaliation."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Ego Eclipse",
+            "text": "Your need for supremacy blotting out all other light."
+          },
+          {
+            "name": "Tyrant Vision",
+            "text": "Ruling through the imposition of your personal worldview on all others."
+          },
+          {
+            "name": "Odin Corrupted",
+            "text": "Divine sight turned inward, consuming its host with pride."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Eye of Odin Omega",
+          "text": "The awakened seer whose perception pierces every veil and illusion.",
+          "abilities": [
+            "Falcon Sight",
+            "Sky Scan",
+            "Purpose Lock"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Eye of Odin Ultima",
+          "text": "Sky sovereign who commands divine sight across all domains.",
+          "abilities": [
+            "Dual Crown Dominion",
+            "Celestial Gaze",
+            "Throne Of Clarity"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Odin Eternium",
+          "text": "The eternal sky god — vision so absolute it reshapes the world below.",
+          "abilities": [
+            "All Seeing Sovereignty",
+            "Falcon Ascension",
+            "Eternal Horizon"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_horus.png",
+      "layoutDataJson": "Levels/Data/level_13_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_13_horus.glb",
+      "heightmapPng": "Levels/Heightmaps/level_13_horus_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_13_horus.json"
+    },
+    {
+      "levelNumber": 14,
+      "id": "morrigan",
+      "name": "Hecate",
+      "gateTitle": "The Final Gate",
+      "mentor": "Hekete",
+      "guardianTitle": "The Fate Weaver",
+      "shadowName": "The Doom Caller",
+      "virtue": "Fate",
+      "sin": "Despair",
+      "rule": "crows",
+      "hint": "Crows sweep across in lines. Find the gap.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_14_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "classicLayoutDataJson": "Levels/Data/level_14_morrigan.json"
+    },
+    {
+      "levelNumber": 15,
+      "id": "summit",
+      "name": "Vritra Unbound",
+      "gateTitle": "The Molten Summit",
+      "mentor": "Hekete",
+      "guardianTitle": "The Mountain Heart",
+      "shadowName": "The Devourer",
+      "virtue": "Courage",
+      "sin": "Despair",
+      "rule": "lava",
+      "hint": "Climb. Do not look down.",
+      "hillsStrength": 98,
+      "biome": {
+        "kind": "grounded",
+        "ground": "lava",
+        "edge": "lava",
+        "liquid": "lava",
+        "sky": "volcanic",
+        "weather": "ash",
+        "flora": "ash",
+        "landmark": "lm_iblis",
+        "banner": "#ff5a22",
+        "torches": true,
+        "low": "#1c0e12",
+        "high": "#482624",
+        "path": "#3b211e",
+        "moss": "#8c3214",
+        "fog": "#2a0e18",
+        "fogDensity": 0.00013,
+        "sun": "#ff8c4a",
+        "sunInt": 2.5,
+        "hemiSky": "#e06a4e",
+        "hemiGround": "#28080a",
+        "sunDir": [
+          -900,
+          1400,
+          -1300
+        ]
+      },
+      "look": {
+        "colour": "#e0ff55",
+        "dark": "#c04dff",
+        "mist": [
+          "#160616",
+          "#6a1f5e",
+          "#ff7a3c"
+        ],
+        "note": 39
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Defiance",
+            "text": "Refusing to submit to unjust authority."
+          },
+          {
+            "name": "Free Will",
+            "text": "Championing the right to choose your own path."
+          },
+          {
+            "name": "System Questioning",
+            "text": "Challenging rules and structures that harm the many."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Revolutionary Fire",
+            "text": "Igniting movements that dismantle oppressive systems."
+          },
+          {
+            "name": "Chain Breaking",
+            "text": "Liberating others from invisible bonds and false obligations."
+          },
+          {
+            "name": "Sacred Dissent",
+            "text": "Speaking truth to power with conviction and purpose."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Liberator Supreme",
+            "text": "Freeing entire peoples from systemic oppression."
+          },
+          {
+            "name": "Flame Of Autonomy",
+            "text": "Embodying the eternal right to self-determination."
+          },
+          {
+            "name": "Iblis Redeemed",
+            "text": "Rebellion transformed into the highest form of service."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Spite",
+            "text": "Opposing authority purely out of bitterness."
+          },
+          {
+            "name": "Temptation",
+            "text": "Luring others toward destructive choices."
+          },
+          {
+            "name": "Moral Erosion",
+            "text": "Slowly dissolving ethical boundaries in yourself and others."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Corruption Seed",
+            "text": "Planting doubt and decay inside strong foundations."
+          },
+          {
+            "name": "Whisper Of Ruin",
+            "text": "Poisoning minds with subtle, persistent influence."
+          },
+          {
+            "name": "False Liberation",
+            "text": "Promising freedom while delivering a different prison."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Arch Corruptor",
+            "text": "Turning the virtuous against their own principles."
+          },
+          {
+            "name": "Void Sovereign",
+            "text": "Ruling through the total absence of meaning and order."
+          },
+          {
+            "name": "Iblis Unchained",
+            "text": "Corruption so deep it becomes indistinguishable from truth."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Chain Breaker Omega",
+          "text": "The awakened rebel who defies unjust order with sacred fire.",
+          "abilities": [
+            "Defiance Spark",
+            "Chain Snap",
+            "Rebel Instinct"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Chain Breaker Ultima",
+          "text": "Revolutionary flame who dismantles oppressive systems from within.",
+          "abilities": [
+            "Liberation Surge",
+            "Dissent Fire",
+            "System Shatter"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Iblis Eternium",
+          "text": "The eternal liberator � rebellion redeemed as the highest form of service.",
+          "abilities": [
+            "Flame Of Autonomy",
+            "Freedom Dominion",
+            "Eternal Defiance"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_iblis.png",
+      "layoutDataJson": "Levels/Data/level_15_summit.json",
+      "layoutMeshGlb": "Levels/Meshes/level_10_iblis.glb",
+      "heightmapPng": "Levels/Heightmaps/level_10_iblis_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 16,
+      "id": "grove",
+      "name": "The Sundered Grove",
+      "gateTitle": "Where the Land Broke",
+      "mentor": "Hekete",
+      "guardianTitle": "The Fate Weaver",
+      "shadowName": "The Doom Caller",
+      "virtue": "Fate",
+      "sin": "Despair",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_16_grove.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 17,
+      "id": "hollow",
+      "name": "Jormungandr's Hollow",
+      "gateTitle": "The Drowned Coil",
+      "mentor": "ODIN",
+      "guardianTitle": "The World Serpent",
+      "shadowName": "The Consumer",
+      "virtue": "Balance",
+      "sin": "Consumption",
+      "rule": "serpent",
+      "hint": "Two keep watch. The third sleeps.",
+      "hillsStrength": 70,
+      "biome": {
+        "kind": "grounded",
+        "ground": "wetstone",
+        "edge": "water",
+        "liquid": "water",
+        "sky": "drowned",
+        "weather": "spray",
+        "flora": "reeds",
+        "landmark": "lm_jormungandr",
+        "banner": null,
+        "torches": true,
+        "low": "#122624",
+        "high": "#34544c",
+        "path": "#3f5852",
+        "moss": "#2f7856",
+        "fog": "#0a2a28",
+        "fogDensity": 0.00013,
+        "sun": "#b4ffe0",
+        "sunInt": 2.3,
+        "hemiSky": "#74d8c0",
+        "hemiGround": "#071d1b",
+        "sunDir": [
+          -900,
+          1500,
+          -1600
+        ]
+      },
+      "look": {
+        "colour": "#5dffb0",
+        "dark": "#3fdc1e",
+        "mist": [
+          "#03201c",
+          "#0c6b58",
+          "#a8ff5a"
+        ],
+        "note": 43
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Equilibrium",
+            "text": "Maintaining inner and outer balance under pressure."
+          },
+          {
+            "name": "Cyclical Wisdom",
+            "text": "Understanding that all things rise and fall in cycles."
+          },
+          {
+            "name": "Boundary Sense",
+            "text": "Knowing where limits should be drawn and held."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Harmonic Restoration",
+            "text": "Restoring balance to disrupted systems and relationships."
+          },
+          {
+            "name": "Coil Of Patience",
+            "text": "Enduring great tension without breaking composure."
+          },
+          {
+            "name": "Tidal Awareness",
+            "text": "Reading the ebb and flow of power and emotion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "World Serpent Unity",
+            "text": "Binding all forces into a single harmonious whole."
+          },
+          {
+            "name": "Ouroboros Mastery",
+            "text": "Commanding the cycle of destruction and renewal."
+          },
+          {
+            "name": "Cosmic Equilibrium",
+            "text": "Balancing creation and entropy on a universal scale."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Excess",
+            "text": "Taking more than what is needed or deserved."
+          },
+          {
+            "name": "Hoarding",
+            "text": "Clinging to resources, energy, or control out of fear."
+          },
+          {
+            "name": "Stagnation",
+            "text": "Refusing to release what must end."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Devouring Hunger",
+            "text": "An insatiable need to absorb everything in reach."
+          },
+          {
+            "name": "Constriction",
+            "text": "Squeezing the life from relationships and systems."
+          },
+          {
+            "name": "Tidal Domination",
+            "text": "Using cycles of chaos to keep others off-balance."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "World Eater",
+            "text": "Consuming entire systems to fuel personal growth."
+          },
+          {
+            "name": "Entropy Lord",
+            "text": "Accelerating decay and collapse for selfish rebirth."
+          },
+          {
+            "name": "Ouroboros Curse",
+            "text": "Trapping others in endless destructive loops."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "World Serpent Omega",
+          "text": "The coiled guardian who holds the boundary between order and chaos.",
+          "abilities": [
+            "Tidal Pulse",
+            "Cycle Sense",
+            "Equilibrium Ward"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "World Serpent Ultima",
+          "text": "Commander of the great cycle who restores what others consume.",
+          "abilities": [
+            "Ouroboros Loop",
+            "Entropy Drain",
+            "Harmonic Surge"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Jormungandr Eternium",
+          "text": "The infinite serpent � embodiment of cosmic balance across all realms.",
+          "abilities": [
+            "World Coil Dominion",
+            "Creation Entropy Merge",
+            "Eternal Equilibrium"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_jormungandr.png",
+      "layoutDataJson": "Levels/Data/level_17_hollow.json",
+      "layoutMeshGlb": "Levels/Meshes/level_02_jormungandr.glb",
+      "heightmapPng": "Levels/Heightmaps/level_02_jormungandr_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 18,
+      "id": "scales",
+      "name": "Hall of the Last Weighing",
+      "gateTitle": "The Scales Fall",
+      "mentor": "ODIN",
+      "guardianTitle": "The False Arbiter",
+      "shadowName": "The False Arbiter",
+      "virtue": "Justice",
+      "sin": "Judgment",
+      "rule": "scales",
+      "hint": "Watch the scales tip. Cross the line before the pan falls.",
+      "hillsStrength": 95,
+      "biome": {
+        "kind": "grounded",
+        "ground": "sand",
+        "edge": "dunes",
+        "sky": "desert",
+        "weather": "sand",
+        "flora": "scrub",
+        "landmark": "lm_anubis",
+        "banner": "#3ad6d0",
+        "torches": true,
+        "low": "#8a6830",
+        "high": "#d8b468",
+        "path": "#9c7e48",
+        "moss": "#5e6a42",
+        "fog": "#423218",
+        "fogDensity": 0.00011,
+        "sun": "#ffe8a4",
+        "sunInt": 3.1,
+        "hemiSky": "#96dcd4",
+        "hemiGround": "#3b2910",
+        "sunDir": [
+          -1400,
+          1550,
+          -1100
+        ]
+      },
+      "look": {
+        "colour": "#ffe27a",
+        "dark": "#a05cff",
+        "mist": [
+          "#141004",
+          "#6e5413",
+          "#3ad6d0"
+        ],
+        "note": 40
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fairness",
+            "text": "Weighing all sides before rendering a decision."
+          },
+          {
+            "name": "Moral Clarity",
+            "text": "Seeing right from wrong without hesitation."
+          },
+          {
+            "name": "Soul Reading",
+            "text": "Perceiving the true nature of a person's intentions."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Impartial Verdict",
+            "text": "Delivering justice free from personal bias."
+          },
+          {
+            "name": "Karmic Insight",
+            "text": "Understanding the long-term consequences of actions."
+          },
+          {
+            "name": "Guardian Vigilance",
+            "text": "Watching over the vulnerable with tireless dedication."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Scales Of Maat",
+            "text": "Perfect cosmic justice — truth weighed against the feather."
+          },
+          {
+            "name": "Death Passage Guide",
+            "text": "Guiding souls through their darkest transitions with grace."
+          },
+          {
+            "name": "Eternal Arbiter",
+            "text": "Final authority over moral reckoning across lifetimes."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Harsh Judgment",
+            "text": "Condemning others without mercy or context."
+          },
+          {
+            "name": "Self Righteousness",
+            "text": "Believing your moral view is the only valid one."
+          },
+          {
+            "name": "Cold Detachment",
+            "text": "Withholding compassion in the name of fairness."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Executioner Zeal",
+            "text": "Taking pleasure in punishing those deemed unworthy."
+          },
+          {
+            "name": "Moral Tyranny",
+            "text": "Imposing rigid ethical codes on everyone around you."
+          },
+          {
+            "name": "Soul Condemnation",
+            "text": "Writing off others as irredeemable."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Death Bringer",
+            "text": "Becoming the instrument of final, merciless judgment."
+          },
+          {
+            "name": "Scales Of Ruin",
+            "text": "Corrupting justice into a weapon of personal vengeance."
+          },
+          {
+            "name": "Eternal Prosecutor",
+            "text": "Pursuing punishment across lifetimes without forgiveness."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Soul Guardian Omega",
+          "text": "The awakened judge who reads the weight of every heart.",
+          "abilities": [
+            "Heart Weigh",
+            "Soul Lantern",
+            "Verdict Mark"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Soul Guardian Ultima",
+          "text": "Arbiter of the dead who commands the scales of cosmic justice.",
+          "abilities": [
+            "Scales Of Maat",
+            "Death Passage",
+            "Karmic Chain"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Anubis Eternium",
+          "text": "Eternal judge whose verdict echoes across lifetimes and realms.",
+          "abilities": [
+            "Eternal Judgment",
+            "Soul Dominion",
+            "Afterlife Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_anubis.png",
+      "layoutDataJson": "Levels/Data/level_18_scales.json",
+      "layoutMeshGlb": "Levels/Meshes/level_03_anubis.glb",
+      "heightmapPng": "Levels/Heightmaps/level_03_anubis_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 19,
+      "id": "forge",
+      "name": "The Frozen Forge",
+      "gateTitle": "The Hammer Comes Down",
+      "mentor": "KONG",
+      "guardianTitle": "The Avenger",
+      "shadowName": "The Avenger",
+      "virtue": "Strength",
+      "sin": "Vengeance",
+      "rule": "shockwaves",
+      "hint": "Clear the red ring, then slip through the gap in the ice wave.",
+      "hillsStrength": 90,
+      "biome": {
+        "kind": "grounded",
+        "ground": "snow",
+        "edge": "snowpeaks",
+        "sky": "snow",
+        "weather": "snow",
+        "flora": "snowtuft",
+        "landmark": "lm_vali",
+        "banner": "#ff8c2c",
+        "torches": true,
+        "low": "#8b98ac",
+        "high": "#dce6f2",
+        "path": "#5a4d48",
+        "moss": "#42525e",
+        "fog": "#424a5e",
+        "fogDensity": 0.00012,
+        "sun": "#ffd8a6",
+        "sunInt": 2.7,
+        "hemiSky": "#b8d0ee",
+        "hemiGround": "#362824",
+        "sunDir": [
+          -1100,
+          1500,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff9d3c",
+        "dark": "#ff3b3b",
+        "mist": [
+          "#180804",
+          "#7a2c0c",
+          "#ffd06b"
+        ],
+        "note": 47
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Courage",
+            "text": "Standing firm in the face of danger and doubt."
+          },
+          {
+            "name": "Endurance",
+            "text": "Persevering through hardship without breaking."
+          },
+          {
+            "name": "Protective Instinct",
+            "text": "Using strength to shield those who cannot defend themselves."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Righteous Fury",
+            "text": "Channelling anger into just and purposeful action."
+          },
+          {
+            "name": "Iron Discipline",
+            "text": "Forging unbreakable self-control through trial."
+          },
+          {
+            "name": "Honour Bound",
+            "text": "Holding to a code of conduct even at personal cost."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Champion Eternal",
+            "text": "Becoming an unbreakable symbol of justice and strength."
+          },
+          {
+            "name": "Titan Heart",
+            "text": "Strength that inspires entire generations."
+          },
+          {
+            "name": "Valkyrie Resolve",
+            "text": "Choosing who is worthy of being lifted from the battlefield."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Blind Rage",
+            "text": "Lashing out without thought or aim."
+          },
+          {
+            "name": "Grudge Holding",
+            "text": "Carrying old wounds as fuel for future violence."
+          },
+          {
+            "name": "Brute Force",
+            "text": "Solving every problem with aggression."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Vengeance Oath",
+            "text": "Swearing to repay every slight tenfold."
+          },
+          {
+            "name": "Blood Debt",
+            "text": "Believing every wrong demands a physical price."
+          },
+          {
+            "name": "War Addiction",
+            "text": "Needing conflict to feel alive and purposeful."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Berserker Void",
+            "text": "Entering a state of destruction beyond reason or recall."
+          },
+          {
+            "name": "God Slayer Wrath",
+            "text": "Strength so great it threatens the foundations of order."
+          },
+          {
+            "name": "Eternal Avenger",
+            "text": "Pursuing retribution across lifetimes without end."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Champion Omega",
+          "text": "The awakened warrior whose strength shields the defenceless.",
+          "abilities": [
+            "Fury Channel",
+            "Iron Stance",
+            "Shield Oath"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Champion Ultima",
+          "text": "Unbreakable titan who transforms righteous anger into unstoppable force.",
+          "abilities": [
+            "Titan Surge",
+            "Honour Blade",
+            "Berserker Focus"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Vali Eternium",
+          "text": "The eternal champion � strength that echoes across generations.",
+          "abilities": [
+            "God Slayer Strike",
+            "Valkyrie Judgment",
+            "Eternal Fortitude"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_vali.png",
+      "layoutDataJson": "Levels/Data/level_19_forge.json",
+      "layoutMeshGlb": "Levels/Meshes/level_07_vali.glb",
+      "heightmapPng": "Levels/Heightmaps/level_07_vali_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 20,
+      "id": "archive",
+      "name": "The Archive of Whispers",
+      "gateTitle": "Feathers Wait",
+      "mentor": "ODIN",
+      "guardianTitle": "The Manipulator",
+      "shadowName": "The Manipulator",
+      "virtue": "Knowledge",
+      "sin": "Manipulation",
+      "rule": "darkness",
+      "hint": "Find the gap in the hanging ring before the feathers fly inward.",
+      "hillsStrength": 68,
+      "biome": {
+        "kind": "grounded",
+        "ground": "slate",
+        "edge": "canyon",
+        "sky": "canyon",
+        "weather": "pages",
+        "flora": "ferns",
+        "landmark": "lm_raven",
+        "banner": "#8f6bd0",
+        "torches": true,
+        "low": "#181428",
+        "high": "#3b3256",
+        "path": "#463d60",
+        "moss": "#304840",
+        "fog": "#110d20",
+        "fogDensity": 0.00055,
+        "sun": "#ffd6a0",
+        "sunInt": 1.3,
+        "hemiSky": "#7a66b0",
+        "hemiGround": "#0c0816",
+        "sunDir": [
+          -800,
+          2100,
+          -900
+        ]
+      },
+      "look": {
+        "colour": "#ffcf8a",
+        "dark": "#ff4058",
+        "mist": [
+          "#07060f",
+          "#2b1d4d",
+          "#8f6bd0"
+        ],
+        "note": 42
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Curiosity",
+            "text": "An insatiable drive to learn and understand."
+          },
+          {
+            "name": "Message Bearing",
+            "text": "Carrying truth between worlds and people."
+          },
+          {
+            "name": "Sharp Perception",
+            "text": "Noticing what others overlook."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Lore Mastery",
+            "text": "Deep knowledge of history, myth, and hidden truths."
+          },
+          {
+            "name": "Code Breaking",
+            "text": "Deciphering patterns and encrypted information."
+          },
+          {
+            "name": "Truth Weaving",
+            "text": "Connecting scattered facts into a coherent picture."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Omniscient Sight",
+            "text": "Seeing all knowledge as a single interconnected web."
+          },
+          {
+            "name": "Wisdom Keeper",
+            "text": "Safeguarding sacred knowledge for future generations."
+          },
+          {
+            "name": "Raven Oracle",
+            "text": "Channelling universal knowledge to illuminate the unknown."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Gossip",
+            "text": "Spreading information carelessly to stir conflict."
+          },
+          {
+            "name": "Prying",
+            "text": "Invading others' privacy in pursuit of secrets."
+          },
+          {
+            "name": "Half Truths",
+            "text": "Sharing just enough to mislead."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Intelligence Warfare",
+            "text": "Using knowledge as a weapon against allies and enemies."
+          },
+          {
+            "name": "Puppet Mastery",
+            "text": "Pulling strings from the shadows using information leverage."
+          },
+          {
+            "name": "Secret Hoarding",
+            "text": "Withholding critical knowledge for personal power."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Mind Spider",
+            "text": "Weaving invisible webs of influence across entire networks."
+          },
+          {
+            "name": "Truth Eraser",
+            "text": "Rewriting history and memory to control narratives."
+          },
+          {
+            "name": "Raven Tyrant",
+            "text": "Ruling through total information dominance."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Shadow Wing Omega",
+          "text": "The awakened messenger who carries truth between hidden worlds.",
+          "abilities": [
+            "Whisper Intercept",
+            "Lore Fragment",
+            "Shadow Sight"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Shadow Wing Ultima",
+          "text": "Keeper of forbidden knowledge who deciphers what was never meant to be read.",
+          "abilities": [
+            "Memory Weave",
+            "Cipher Dominion",
+            "Oracle Network"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Raven Eternium",
+          "text": "The all-knowing � a living archive of every secret ever spoken.",
+          "abilities": [
+            "Omniscient Web",
+            "Truth Rewrite",
+            "Eternal Chronicle"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_raven.png",
+      "layoutDataJson": "Levels/Data/level_20_archive.json",
+      "layoutMeshGlb": "Levels/Meshes/level_05_raven.glb",
+      "heightmapPng": "Levels/Heightmaps/level_05_raven_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 21,
+      "id": "reaches",
+      "name": "The Wild Reaches",
+      "gateTitle": "Where the Paths End",
+      "mentor": "Hekete",
+      "guardianTitle": "The Fate Weaver",
+      "shadowName": "The Doom Caller",
+      "virtue": "Fate",
+      "sin": "Despair",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_21_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 22,
+      "id": "arena22",
+      "name": "The Frozen Storm",
+      "gateTitle": "Where Lightning Froze",
+      "mentor": "Hekete",
+      "guardianTitle": "The Storm Tamer",
+      "shadowName": "The Destroyer",
+      "virtue": "Rebellion",
+      "sin": "Corruption",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_vritra.png",
+      "layoutDataJson": "Levels/Data/level_22_frozen_storm.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 23,
+      "id": "arena23",
+      "name": "The Frozen Throne",
+      "gateTitle": "Where Breath Turns to Glass",
+      "mentor": "KONG",
+      "guardianTitle": "The Champion",
+      "shadowName": "The Avenger",
+      "virtue": "Strength",
+      "sin": "Vengeance",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_23_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 24,
+      "id": "arena24",
+      "name": "The Void Gate",
+      "gateTitle": "Where Nothing Looks Back",
+      "mentor": "KONG",
+      "guardianTitle": "Chaos Reborn",
+      "shadowName": "The Annihilator",
+      "virtue": "Chaos Control",
+      "sin": "Annihilation",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_24_arena.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 25,
+      "id": "arena25",
+      "name": "The Drowned Cove",
+      "gateTitle": "Where the Tide Keeps Secrets",
+      "mentor": "ODIN",
+      "guardianTitle": "The World Serpent",
+      "shadowName": "The Consumer",
+      "virtue": "Balance",
+      "sin": "Consumption",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_25_arena.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 26,
+      "id": "arena26",
+      "name": "The Clockwork Moon",
+      "gateTitle": "Where the Ground Lets Go",
+      "mentor": "ODIN",
+      "guardianTitle": "The Awakened Seer",
+      "shadowName": "The Blinded King",
+      "virtue": "Vision",
+      "sin": "Ego",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_26_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 27,
+      "id": "arena27",
+      "name": "The Burning Sands",
+      "gateTitle": "Where the Desert Bites",
+      "mentor": "KONG",
+      "guardianTitle": "The Desert Sovereign",
+      "shadowName": "The Betrayer",
+      "virtue": "Survival",
+      "sin": "Betrayal",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_27_arena.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 28,
+      "id": "arena28",
+      "name": "The Deep Delve",
+      "gateTitle": "Where No Lamp Reaches",
+      "mentor": "ODIN",
+      "guardianTitle": "The Soul Judge",
+      "shadowName": "The False Arbiter",
+      "virtue": "Justice",
+      "sin": "Judgment",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_28_journey.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 29,
+      "id": "arena29",
+      "name": "The Raven Roost",
+      "gateTitle": "Where Memory Nests",
+      "mentor": "ODIN",
+      "guardianTitle": "The Lore Keeper",
+      "shadowName": "The Manipulator",
+      "virtue": "Knowledge",
+      "sin": "Manipulation",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_29_arena.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 30,
+      "id": "arena30",
+      "name": "The Storm Coil",
+      "gateTitle": "Where the Rivers Are Held",
+      "mentor": "KONG",
+      "guardianTitle": "The Storm Tamer",
+      "shadowName": "The Destroyer",
+      "virtue": "Storm Control",
+      "sin": "Destruction",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_30_arena.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 31,
+      "id": "arena31",
+      "name": "The Pit of Ten Crowns",
+      "gateTitle": "Where Pride Sits Alone",
+      "mentor": "KONG",
+      "guardianTitle": "The Sovereign",
+      "shadowName": "The Dominator",
+      "virtue": "Power",
+      "sin": "Domination",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_31_arena.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 32,
+      "id": "rootdeep",
+      "name": "The Rootdeep",
+      "gateTitle": "Under the Great Tree",
+      "mentor": "Hekete",
+      "guardianTitle": "The Fate Weaver",
+      "shadowName": "The Doom Caller",
+      "virtue": "Fate",
+      "sin": "Despair",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_32_rootdeep.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    },
+    {
+      "levelNumber": 33,
+      "id": "arena33",
+      "name": "The Thousand Falls",
+      "gateTitle": "Where the World Pours Down",
+      "mentor": "ODIN",
+      "guardianTitle": "The World Serpent",
+      "shadowName": "The Consumer",
+      "virtue": "Balance",
+      "sin": "Consumption",
+      "rule": "portals",
+      "hint": "Clear each shelf and step through the light.",
+      "hillsStrength": 96,
+      "biome": {
+        "kind": "grounded",
+        "ground": "forest",
+        "edge": "forest",
+        "sky": "forest",
+        "weather": "leaves",
+        "flora": "ferns",
+        "landmark": "lm_morrigan",
+        "banner": "#b81d48",
+        "torches": true,
+        "low": "#1c131c",
+        "high": "#462c3c",
+        "path": "#3b2b2c",
+        "moss": "#384a32",
+        "fog": "#220c18",
+        "fogDensity": 0.00015,
+        "sun": "#e8a8c8",
+        "sunInt": 2.1,
+        "hemiSky": "#a870a0",
+        "hemiGround": "#140810",
+        "sunDir": [
+          -1100,
+          1400,
+          -1400
+        ]
+      },
+      "look": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "lightTraits": {
+        "core": [
+          {
+            "name": "Fate Acceptance",
+            "text": "Embracing what cannot be changed without losing yourself."
+          },
+          {
+            "name": "Prophetic Sight",
+            "text": "Reading the currents of what is coming before it arrives."
+          },
+          {
+            "name": "Death Unafraid",
+            "text": "Facing endings with courage rather than avoidance."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Sovereignty Of Self",
+            "text": "Claiming complete ownership of your path and destiny."
+          },
+          {
+            "name": "Battle Clarity",
+            "text": "Finding sharp focus in the midst of chaos and loss."
+          },
+          {
+            "name": "Crow Wisdom",
+            "text": "Understanding that transformation lives inside every ending."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Fate Weaver",
+            "text": "Shaping the threads of destiny with conscious intent."
+          },
+          {
+            "name": "Rebirth Herald",
+            "text": "Announcing the end of one age and the beginning of another."
+          },
+          {
+            "name": "Hecate Ascended",
+            "text": "Fate fully integrated — death and life held as one truth."
+          }
+        ]
+      },
+      "shadowTraits": {
+        "core": [
+          {
+            "name": "Doom Fixation",
+            "text": "Obsessing over worst-case outcomes until they feel inevitable."
+          },
+          {
+            "name": "Despair Paralysis",
+            "text": "Unable to act because defeat already feels certain."
+          },
+          {
+            "name": "Prophecy Obsession",
+            "text": "Treating feared futures as fixed truths that cannot be changed."
+          }
+        ],
+        "developed": [
+          {
+            "name": "Grief Spiral",
+            "text": "Drowning in loss so completely that nothing can pull you out."
+          },
+          {
+            "name": "Fate Denial",
+            "text": "Refusing to accept necessary endings until they become catastrophic."
+          },
+          {
+            "name": "Crow Curse",
+            "text": "Spreading hopelessness to others like a contagion."
+          }
+        ],
+        "ascended": [
+          {
+            "name": "Despair Sovereign",
+            "text": "Ruling through the weaponisation of inevitability and dread."
+          },
+          {
+            "name": "Hecate Unchained",
+            "text": "Despair so absolute that possibility itself ceases to exist."
+          },
+          {
+            "name": "Fate Destroyer",
+            "text": "Tearing apart the threads of destiny out of grief or spite."
+          }
+        ]
+      },
+      "forms": [
+        {
+          "tier": "Omega",
+          "name": "Phantom Queen Omega",
+          "text": "The awakened fate-seer who faces endings without flinching.",
+          "abilities": [
+            "Crow Flight",
+            "Death Unafraid",
+            "Battle Prophecy"
+          ]
+        },
+        {
+          "tier": "Ultima",
+          "name": "Phantom Queen Ultima",
+          "text": "Walker between worlds who reads and speaks the threads of destiny.",
+          "abilities": [
+            "Sovereignty Of Self",
+            "Prophecy Weave",
+            "Crow Storm"
+          ]
+        },
+        {
+          "tier": "Eternium",
+          "name": "Hecate Eternium",
+          "text": "The eternal Phantom Queen — fate made manifest through living will.",
+          "abilities": [
+            "Fate Dominion",
+            "Rebirth Herald",
+            "Eternal Sovereignty"
+          ]
+        }
+      ],
+      "skyboxTexture": "Textures/Skies/sky_morrigan.png",
+      "layoutDataJson": "Levels/Data/level_33_falls.json",
+      "layoutMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "alwaysOpen": true
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+ "levelNumber": 22,
+ "id": "iblis",
+ "placeName": "The Ember Crown",
+ "gateTitle": "The Ember Crown",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "tiles",
+  "edge": "walls",
+  "sky": "twilight",
+  "weather": "dust",
+  "flora": "grass",
+  "landmark": "lm_janus",
+  "banner": "#ffd257",
+  "torches": true,
+  "low": "#2c233f",
+  "high": "#8f819e",
+  "path": "#b8a890",
+  "moss": "#4d5e48",
+  "fog": "#21163b",
+  "fogDensity": 0.00012,
+  "sun": "#ffe2a8",
+  "sunInt": 2.8,
+  "hemiSky": "#d8c4ff",
+  "hemiGround": "#211638",
+  "sunDir": [
+   -1200,
+   1800,
+   -1400
+  ]
+ },
+ "colors": {
+  "colour": "#ffd257",
+  "dark": "#a86bff",
+  "mist": [
+   "#120a2e",
+   "#5a2a8c",
+   "#ffb840"
+  ],
+  "note": 45
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_arena_volcano.glb",
+   "posMeters": [
+    0.0,
+    0,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.35,
+   "arena": true,
+   "tint": "",
+   "wall": "fire"
+  },
+  {
+   "model": "Models/Tripo/et_arena_volcano.glb",
+   "posMeters": [
+    -100.0,
+    6,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.35,
+   "arena": true,
+   "tint": "",
+   "wall": "fire"
+  },
+  {
+   "model": "Models/Tripo/et_arena_throne_hall.glb",
+   "posMeters": [
+    -200.0,
+    14,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.36,
+   "arena": true,
+   "tint": "",
+   "wall": "fire"
+  },
+  {
+   "model": "Models/Tripo/et_arena_volcano.glb",
+   "posMeters": [
+    -300.0,
+    24,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.35,
+   "arena": true,
+   "tint": "",
+   "wall": "fire"
+  },
+  {
+   "model": "Models/Tripo/et_arena_jungle_ruin.glb",
+   "posMeters": [
+    -500.0,
+    12,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.35,
+   "arena": true,
+   "wall": "stone"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    0.0,
+    0,
+    5.75
+   ],
+   "toPosMeters": [
+    -100.0,
+    6,
+    -5.0
+   ],
+   "afterStage": 0
+  },
+  {
+   "posMeters": [
+    -100.0,
+    6,
+    5.75
+   ],
+   "toPosMeters": [
+    -200.0,
+    14,
+    -5.0
+   ],
+   "afterStage": 1
+  },
+  {
+   "posMeters": [
+    -200.0,
+    14,
+    5.75
+   ],
+   "toPosMeters": [
+    -300.0,
+    24,
+    -5.0
+   ],
+   "afterStage": 2
+  },
+  {
+   "posMeters": [
+    -95.0,
+    6,
+    -1.5
+   ],
+   "toPosMeters": [
+    -500.0,
+    12,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Moonlit Garden"
+  },
+  {
+   "posMeters": [
+    -503.0,
+    12,
+    2.25
+   ],
+   "toPosMeters": [
+    -97.0,
+    6,
+    -1.5
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ],
+ "start": {
+  "posMeters": [
+   0.0,
+   0,
+   -5.0
+  ],
+  "yawDeg": 0
+ },
+ "bossCourt": {
+  "posMeters": [
+   -300.0,
+   24,
+   2.0
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    0.0,
+    0,
+    -5.0
+   ],
+   [
+    0.0,
+    0,
+    5.5
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_0_0",
+   "modelPath": "Models/Tripo/et_piece_fire_wall.glb",
+   "posMeters": [
+    9.5,
+    -3,
+    16.0
+   ],
+   "rotYDeg": 200,
+   "targetHeightMeters": 13
+  },
+  {
+   "name": "sight_0_1",
+   "modelPath": "Models/Tripo/et_lava_river.glb",
+   "posMeters": [
+    -10.5,
+    -7,
+    23.0
+   ],
+   "rotYDeg": 206,
+   "targetHeightMeters": 10.7
+  },
+  {
+   "name": "sight_1_0",
+   "modelPath": "Models/Tripo/et_piece_fire_wall.glb",
+   "posMeters": [
+    -90.5,
+    3,
+    16.0
+   ],
+   "rotYDeg": 200,
+   "targetHeightMeters": 13
+  },
+  {
+   "name": "sight_1_1",
+   "modelPath": "Models/Tripo/et_terrain_volcano.glb",
+   "posMeters": [
+    -110.5,
+    -1,
+    23.0
+   ],
+   "rotYDeg": 153,
+   "targetHeightMeters": 20.0
+  },
+  {
+   "name": "sight_2_0",
+   "modelPath": "Models/Tripo/et_piece_fire_wall.glb",
+   "posMeters": [
+    -190.5,
+    11,
+    16.0
+   ],
+   "rotYDeg": 200,
+   "targetHeightMeters": 13
+  },
+  {
+   "name": "sight_2_1",
+   "modelPath": "Models/Tripo/et_lava_river.glb",
+   "posMeters": [
+    -210.5,
+    7,
+    23.0
+   ],
+   "rotYDeg": 190,
+   "targetHeightMeters": 10.7
+  },
+  {
+   "name": "sight_3_0",
+   "modelPath": "Models/Tripo/et_piece_fire_wall.glb",
+   "posMeters": [
+    -290.5,
+    21,
+    16.0
+   ],
+   "rotYDeg": 200,
+   "targetHeightMeters": 13
+  },
+  {
+   "name": "sight_3_1",
+   "modelPath": "Models/Tripo/et_terrain_volcano.glb",
+   "posMeters": [
+    -310.5,
+    17,
+    23.0
+   ],
+   "rotYDeg": 137,
+   "targetHeightMeters": 20.0
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/pavilion_v0.glb",
+   "posMeters": [
+    -500.0,
+    12,
+    3.75
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 3.75
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Packs/QuaterniusNature/CommonTree_1.gltf",
+   "posMeters": [
+    -495.5,
+    12,
+    2.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 4.38
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Packs/QuaterniusNature/TwistedTree_1.gltf",
+   "posMeters": [
+    -504.75,
+    12,
+    4.0
+   ],
+   "rotYDeg": 90,
+   "targetHeightMeters": 4.38
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Packs/QuaterniusNature/Bush_Common.gltf",
+   "posMeters": [
+    -497.0,
+    12,
+    3.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 0.87
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Packs/QuaterniusNature/Bush_Common.gltf",
+   "posMeters": [
+    -504.5,
+    12,
+    0.0
+   ],
+   "rotYDeg": 60,
+   "targetHeightMeters": 0.75
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Packs/QuaterniusNature/Bush_Common.gltf",
+   "posMeters": [
+    -495.5,
+    12,
+    -1.5
+   ],
+   "rotYDeg": 120,
+   "targetHeightMeters": 0.81
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    4.5,
+    0,
+    -1.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -204.5,
+    14,
+    3.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -300.0,
+    24,
+    5.5
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -500.0,
+    12,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  },
+  {
+   "posMeters": [
+    -497.0,
+    12,
+    1.0
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -496.0,
+    12,
+    -0.5
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -496.0,
+    12,
+    -2.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -497.0,
+    12,
+    -3.25
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "The Ash Step",
+   "kind": "guardians",
+   "opensBarrierIndex": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Cinder Brute",
+     "kind": "brute",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      2.0,
+      0,
+      3.5
+     ]
+    },
+    {
+     "name": "Ash Howler",
+     "kind": "wolf",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -2.0,
+      0,
+      4.0
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      0.0,
+      0,
+      0.0
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The way opens."
+  },
+  {
+   "index": 1,
+   "name": "The Cinder Court",
+   "kind": "wells",
+   "opensBarrierIndex": 1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [
+    {
+     "posMeters": [
+      -96.5,
+      6,
+      1.5
+     ]
+    },
+    {
+     "posMeters": [
+      -103.5,
+      6,
+      1.5
+     ]
+    },
+    {
+     "posMeters": [
+      -100.0,
+      6,
+      4.0
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      -97.5,
+      6,
+      0.0
+     ],
+     "size": 3,
+     "kinds": null
+    },
+    {
+     "posMeters": [
+      -103.0,
+      6,
+      0.5
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The wells are broken. The way opens."
+  },
+  {
+   "index": 2,
+   "name": "The Flame Shelf",
+   "kind": "guardians",
+   "opensBarrierIndex": 2,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Magma Warden",
+     "kind": "golem",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -200.0,
+      14,
+      3.0
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      -197.0,
+      14,
+      0.0
+     ],
+     "size": 3,
+     "kinds": null
+    },
+    {
+     "posMeters": [
+      -203.0,
+      14,
+      0.5
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The last way opens."
+  },
+  {
+   "index": 3,
+   "name": "The Burning Crown",
+   "kind": "guardians",
+   "opensBarrierIndex": -1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Flame Keeper",
+     "kind": "brute",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -297.0,
+      24,
+      2.0
+     ]
+    },
+    {
+     "name": "Flame Seer",
+     "kind": "seer",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -303.0,
+      24,
+      2.0
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [],
+   "clearMessage": "Something vast steps into the ring."
+  }
+ ]
+}

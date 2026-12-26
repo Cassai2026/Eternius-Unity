@@ -1,0 +1,638 @@
+{
+ "levelNumber": 29,
+ "id": "raven",
+ "placeName": "The Raven Roost",
+ "gateTitle": "The Raven Roost",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "tiles",
+  "edge": "walls",
+  "sky": "twilight",
+  "weather": "dust",
+  "flora": "grass",
+  "landmark": "lm_janus",
+  "banner": "#ffd257",
+  "torches": true,
+  "low": "#2c233f",
+  "high": "#8f819e",
+  "path": "#b8a890",
+  "moss": "#4d5e48",
+  "fog": "#21163b",
+  "fogDensity": 0.00012,
+  "sun": "#ffe2a8",
+  "sunInt": 2.8,
+  "hemiSky": "#d8c4ff",
+  "hemiGround": "#211638",
+  "sunDir": [
+   -1200,
+   1800,
+   -1400
+  ]
+ },
+ "colors": {
+  "colour": "#ffd257",
+  "dark": "#a86bff",
+  "mist": [
+   "#120a2e",
+   "#5a2a8c",
+   "#ffb840"
+  ],
+  "note": 45
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_arena_jungle_ruin.glb",
+   "posMeters": [
+    0.0,
+    0,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.35,
+   "arena": true,
+   "tint": "",
+   "wall": "void"
+  },
+  {
+   "model": "Models/Tripo/et_arena_void.glb",
+   "posMeters": [
+    -100.0,
+    12,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.37,
+   "arena": true,
+   "tint": "",
+   "wall": "void"
+  },
+  {
+   "model": "Models/Tripo/et_arena_jungle_ruin.glb",
+   "posMeters": [
+    -200.0,
+    22,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.35,
+   "arena": true,
+   "tint": "",
+   "wall": "void"
+  },
+  {
+   "model": "Models/Tripo/et_arena_void.glb",
+   "posMeters": [
+    -300.0,
+    36,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.37,
+   "arena": true,
+   "tint": "",
+   "wall": "void"
+  },
+  {
+   "model": "Models/Tripo/et_arena_desert_temple.glb",
+   "posMeters": [
+    -500.0,
+    18,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.33,
+   "arena": true,
+   "wall": "stone",
+   "tint": "#bca690"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    0.0,
+    0,
+    5.75
+   ],
+   "toPosMeters": [
+    -100.0,
+    12,
+    -5.0
+   ],
+   "afterStage": 0
+  },
+  {
+   "posMeters": [
+    -100.0,
+    12,
+    5.75
+   ],
+   "toPosMeters": [
+    -200.0,
+    22,
+    -5.0
+   ],
+   "afterStage": 1
+  },
+  {
+   "posMeters": [
+    -200.0,
+    22,
+    5.75
+   ],
+   "toPosMeters": [
+    -300.0,
+    36,
+    -5.0
+   ],
+   "afterStage": 2
+  },
+  {
+   "posMeters": [
+    -95.0,
+    12,
+    -1.5
+   ],
+   "toPosMeters": [
+    -500.0,
+    18,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Buried Tomb"
+  },
+  {
+   "posMeters": [
+    -497.0,
+    18,
+    2.25
+   ],
+   "toPosMeters": [
+    -97.0,
+    12,
+    -1.5
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ],
+ "start": {
+  "posMeters": [
+   0.0,
+   0,
+   -5.0
+  ],
+  "yawDeg": 0
+ },
+ "bossCourt": {
+  "posMeters": [
+   -300.0,
+   36,
+   2.0
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    0.0,
+    0,
+    -5.0
+   ],
+   [
+    0.0,
+    0,
+    5.5
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_0_0",
+   "modelPath": "Models/Tripo/et_piece_void_wall.glb",
+   "posMeters": [
+    9.5,
+    -3,
+    16.0
+   ],
+   "rotYDeg": 200,
+   "targetHeightMeters": 13
+  },
+  {
+   "name": "sight_0_1",
+   "modelPath": "Models/Tripo/et_terrain_canyon.glb",
+   "posMeters": [
+    -10.5,
+    -7,
+    23.0
+   ],
+   "rotYDeg": 206,
+   "targetHeightMeters": 21.4
+  },
+  {
+   "name": "sight_1_0",
+   "modelPath": "Models/Tripo/et_piece_void_wall.glb",
+   "posMeters": [
+    -90.5,
+    9,
+    16.0
+   ],
+   "rotYDeg": 200,
+   "targetHeightMeters": 13
+  },
+  {
+   "name": "sight_1_1",
+   "modelPath": "Models/Tripo/et_dead_tree_cliff.glb",
+   "posMeters": [
+    -110.5,
+    5,
+    23.0
+   ],
+   "rotYDeg": 153,
+   "targetHeightMeters": 21.4
+  },
+  {
+   "name": "sight_2_0",
+   "modelPath": "Models/Tripo/et_piece_void_wall.glb",
+   "posMeters": [
+    -190.5,
+    19,
+    16.0
+   ],
+   "rotYDeg": 200,
+   "targetHeightMeters": 13
+  },
+  {
+   "name": "sight_2_1",
+   "modelPath": "Models/Tripo/et_terrain_canyon.glb",
+   "posMeters": [
+    -210.5,
+    15,
+    23.0
+   ],
+   "rotYDeg": 190,
+   "targetHeightMeters": 21.4
+  },
+  {
+   "name": "sight_3_0",
+   "modelPath": "Models/Tripo/et_piece_void_wall.glb",
+   "posMeters": [
+    -290.5,
+    33,
+    16.0
+   ],
+   "rotYDeg": 200,
+   "targetHeightMeters": 13
+  },
+  {
+   "name": "sight_3_1",
+   "modelPath": "Models/Tripo/et_dead_tree_cliff.glb",
+   "posMeters": [
+    -310.5,
+    29,
+    23.0
+   ],
+   "rotYDeg": 137,
+   "targetHeightMeters": 21.4
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/lm_anubis_v0.glb",
+   "posMeters": [
+    -500.0,
+    18,
+    3.75
+   ],
+   "rotYDeg": -180,
+   "targetHeightMeters": 4.38
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/obelisk_v0.glb",
+   "posMeters": [
+    -503.5,
+    18,
+    3.0
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 3.75
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/obelisk_v1.glb",
+   "posMeters": [
+    -496.0,
+    18,
+    4.25
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 3.75
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Scenery/torch_v0.glb",
+   "posMeters": [
+    -502.0,
+    18,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 1.25
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Scenery/brazier_v2.glb",
+   "posMeters": [
+    -496.0,
+    18,
+    -0.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 1.25
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    4.5,
+    0,
+    -1.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -204.5,
+    22,
+    3.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -300.0,
+    36,
+    5.5
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -500.0,
+    18,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  },
+  {
+   "posMeters": [
+    -504.5,
+    18,
+    -2.5
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -495.5,
+    18,
+    -2.5
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -501.5,
+    18,
+    -0.5
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -498.5,
+    18,
+    -0.5
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "The Dead Branch",
+   "kind": "guardians",
+   "opensBarrierIndex": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Roost Brute",
+     "kind": "brute",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      2.0,
+      0,
+      3.5
+     ]
+    },
+    {
+     "name": "Dusk Howler",
+     "kind": "wolf",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -2.0,
+      0,
+      4.0
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      0.0,
+      0,
+      0.0
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The way opens."
+  },
+  {
+   "index": 1,
+   "name": "The Black Perch",
+   "kind": "wells",
+   "opensBarrierIndex": 1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [
+    {
+     "posMeters": [
+      -96.5,
+      12,
+      1.5
+     ]
+    },
+    {
+     "posMeters": [
+      -103.5,
+      12,
+      1.5
+     ]
+    },
+    {
+     "posMeters": [
+      -100.0,
+      12,
+      4.0
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      -97.5,
+      12,
+      0.0
+     ],
+     "size": 3,
+     "kinds": null
+    },
+    {
+     "posMeters": [
+      -103.0,
+      12,
+      0.5
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The wells are broken. The way opens."
+  },
+  {
+   "index": 2,
+   "name": "The Whisper Court",
+   "kind": "guardians",
+   "opensBarrierIndex": 2,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Feather Warden",
+     "kind": "golem",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -200.0,
+      22,
+      3.0
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      -197.0,
+      22,
+      0.0
+     ],
+     "size": 3,
+     "kinds": null
+    },
+    {
+     "posMeters": [
+      -203.0,
+      22,
+      0.5
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The last way opens."
+  },
+  {
+   "index": 3,
+   "name": "The Raven's Nest",
+   "kind": "guardians",
+   "opensBarrierIndex": -1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Nest Keeper",
+     "kind": "brute",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -297.0,
+      36,
+      2.0
+     ]
+    },
+    {
+     "name": "Nest Seer",
+     "kind": "seer",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -303.0,
+      36,
+      2.0
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [],
+   "clearMessage": "Something vast steps into the ring."
+  }
+ ]
+}

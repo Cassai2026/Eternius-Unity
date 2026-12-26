@@ -1,0 +1,542 @@
+{
+ "levelNumber": 23,
+ "id": "vali",
+ "placeName": "The Frozen Throne",
+ "gateTitle": "The Frozen Throne",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "tiles",
+  "edge": "walls",
+  "sky": "twilight",
+  "weather": "snow",
+  "flora": "grass",
+  "landmark": "lm_janus",
+  "banner": "#ffd257",
+  "torches": true,
+  "low": "#2c233f",
+  "high": "#8f819e",
+  "path": "#b8a890",
+  "moss": "#4d5e48",
+  "fog": "#2c4664",
+  "fogDensity": 0.00012,
+  "sun": "#f0f6ff",
+  "sunInt": 2.8,
+  "hemiSky": "#d8c4ff",
+  "hemiGround": "#211638",
+  "sunDir": [
+   -1200,
+   1800,
+   -1400
+  ]
+ },
+ "colors": {
+  "colour": "#ffd257",
+  "dark": "#a86bff",
+  "mist": [
+   "#120a2e",
+   "#5a2a8c",
+   "#ffb840"
+  ],
+  "note": 45
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "start": {
+  "posMeters": [
+   -1.352,
+   0,
+   -3.715
+  ],
+  "yawDeg": 20.0
+ },
+ "bossCourt": {
+  "posMeters": [
+   21.996,
+   12.0,
+   118.254
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    -1.352,
+    0,
+    -3.715
+   ],
+   [
+    -0.0,
+    0,
+    0.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Tripo/et_forge.glb",
+   "posMeters": [
+    -500.0,
+    2,
+    3.75
+   ],
+   "rotYDeg": -180,
+   "targetHeightMeters": 4.38
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Scenery/anvil_v0.glb",
+   "posMeters": [
+    -502.0,
+    2,
+    1.5
+   ],
+   "rotYDeg": -30,
+   "targetHeightMeters": 0.75
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Scenery/brazier_v0.glb",
+   "posMeters": [
+    -504.0,
+    2,
+    0.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 1.25
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Scenery/brazier_v1.glb",
+   "posMeters": [
+    -495.75,
+    2,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 1.25
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Tripo/et_weapon_flaming_greatsword.glb",
+   "posMeters": [
+    -497.5,
+    2,
+    4.25
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 3.12
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    2.896,
+    4.0,
+    26.396
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    10.369,
+    8.0,
+    62.092
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    1.176,
+    0.0,
+    -3.23
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    28.059,
+    6.4,
+    37.476
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    -500.0,
+    2,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  },
+  {
+   "posMeters": [
+    -497.5,
+    2,
+    1.0
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -496.0,
+    2,
+    -2.0
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -502.5,
+    2,
+    1.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -504.0,
+    2,
+    -2.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "The White Path",
+   "kind": "guardians",
+   "opensBarrierIndex": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Rime Brute",
+     "kind": "brute",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      1.657,
+      0.0,
+      1.975
+     ]
+    },
+    {
+     "name": "Frost Howler",
+     "kind": "wolf",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -1.712,
+      0.0,
+      2.041
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      0.176,
+      0.0,
+      0.485
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The way opens."
+  },
+  {
+   "index": 1,
+   "name": "The Frozen Shore",
+   "kind": "wells",
+   "opensBarrierIndex": 1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [
+    {
+     "posMeters": [
+      8.475,
+      4.0,
+      34.022
+     ]
+    },
+    {
+     "posMeters": [
+      -0.8,
+      4.0,
+      38.347
+     ]
+    },
+    {
+     "posMeters": [
+      5.722,
+      4.0,
+      28.084
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      2.73,
+      4.0,
+      33.809
+     ],
+     "size": 3,
+     "kinds": null
+    },
+    {
+     "posMeters": [
+      7.213,
+      4.0,
+      32.076
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The wells are broken. The way opens."
+  },
+  {
+   "index": 2,
+   "name": "The Glass Shelf",
+   "kind": "guardians",
+   "opensBarrierIndex": 2,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Glacier Warden",
+     "kind": "golem",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      13.411,
+      8.0,
+      71.741
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      9.577,
+      10.4,
+      68.133
+     ],
+     "size": 3,
+     "kinds": null
+    },
+    {
+     "posMeters": [
+      14.134,
+      8.0,
+      70.856
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The last way opens."
+  },
+  {
+   "index": 3,
+   "name": "The Winter Throne",
+   "kind": "guardians",
+   "opensBarrierIndex": -1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Winter Keeper",
+     "kind": "brute",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      24.379,
+      12.0,
+      121.446
+     ]
+    },
+    {
+     "name": "Winter Seer",
+     "kind": "seer",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      19.174,
+      12.0,
+      121.252
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [],
+   "clearMessage": "Something vast steps into the ring."
+  }
+ ],
+ "journey": {
+  "model": "Models/Journey/mirror_realm.glb",
+  "walk": "Models/Journey/mirror_realm_walk.glb",
+  "wider": 1.25,
+  "tint": [
+   0.587,
+   0.615,
+   0.658
+  ],
+  "fog": "#2c4664",
+  "fogDensity": 0.006,
+  "sun": "#f0f6ff",
+  "sky": "#cce0f4",
+  "glow": "#90dcff",
+  "element": "Ice",
+  "exposure": 0.25,
+  "arenaLight": 1.5,
+  "court": [
+   -70.39,
+   378.41,
+   12.0
+  ],
+  "hide": null,
+  "stairs": [
+   [
+    -19.42,
+    218.53,
+    -9.08,
+    220.36,
+    8.0,
+    2.42
+   ],
+   [
+    -40.6,
+    214.8,
+    -50.94,
+    212.98,
+    8.0,
+    2.42
+   ],
+   [
+    -87.92,
+    130.51,
+    -86.1,
+    140.85,
+    4.0,
+    2.42
+   ]
+  ],
+  "lamps": [],
+  "gates": [
+   [
+    -5.43,
+    14.92,
+    -20.0,
+    13,
+    0.0
+   ],
+   [
+    -19.85,
+    132.02,
+    -25.0,
+    13,
+    4.0
+   ],
+   [
+    -40.05,
+    238.19,
+    -25.0,
+    13,
+    8.0
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_arena_volcano.glb",
+   "posMeters": [
+    -500.0,
+    2,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.35,
+   "arena": true,
+   "wall": "fire"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    33.637,
+    4.0,
+    38.459
+   ],
+   "toPosMeters": [
+    -500.0,
+    2,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Forgotten Forge"
+  },
+  {
+   "posMeters": [
+    -497.0,
+    2,
+    2.25
+   ],
+   "toPosMeters": [
+    33.329,
+    4.0,
+    35.399
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ]
+}

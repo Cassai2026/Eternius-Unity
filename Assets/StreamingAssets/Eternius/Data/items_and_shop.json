@@ -1,0 +1,1028 @@
+{
+  "chestGear": [
+    {
+      "id": "edge",
+      "name": "Sharp Edge",
+      "description": "12% more damage",
+      "maxStacks": 6,
+      "svgIconPath": "M14 86L74 26L88 12L84 34L30 90zM22 62L38 78"
+    },
+    {
+      "id": "hands",
+      "name": "Quick Hands",
+      "description": "Attack 10% faster",
+      "maxStacks": 5,
+      "svgIconPath": "M10 50h46M26 28h50M26 72h50M62 34L86 50L62 66"
+    },
+    {
+      "id": "twin",
+      "name": "Twin Shot",
+      "description": "One more shot each time",
+      "maxStacks": 3,
+      "svgIconPath": "M20 84V26M20 10L8 34h24zM74 84V26M74 10L62 34h24z"
+    },
+    {
+      "id": "reach",
+      "name": "Long Reach",
+      "description": "Bigger shots that go further",
+      "maxStacks": 4,
+      "svgIconPath": "M8 50h70M60 26L90 50L60 74M8 34v32"
+    },
+    {
+      "id": "ember",
+      "name": "Burning Ember",
+      "description": "Your shots explode",
+      "maxStacks": 3,
+      "svgIconPath": "M50 6C66 28 82 42 78 64a28 28 0 0 1-56 0C20 48 34 44 36 28c8 6 12 12 14 20z"
+    },
+    {
+      "id": "lance",
+      "name": "Piercing Light",
+      "description": "Shots go through enemies",
+      "maxStacks": 1,
+      "svgIconPath": "M6 94L94 6M66 6h28v28M34 48a18 18 0 1 0 18 18"
+    },
+    {
+      "id": "heart",
+      "name": "Iron Heart",
+      "description": "20 more health",
+      "maxStacks": 5,
+      "svgIconPath": "M50 88C10 58 10 22 36 22c8 0 12 6 14 12 2-6 6-12 14-12 26 0 26 36-14 66z"
+    },
+    {
+      "id": "hide",
+      "name": "Thick Skin",
+      "description": "8% less damage taken",
+      "maxStacks": 4,
+      "svgIconPath": "M50 6L88 20V50C88 74 70 88 50 96C30 88 12 74 12 50V20z"
+    },
+    {
+      "id": "feet",
+      "name": "Swift Feet",
+      "description": "Move 6% faster",
+      "maxStacks": 4,
+      "svgIconPath": "M30 10v46L12 78h62c12 0 14-14 4-18L54 50V10zM12 90h66"
+    },
+    {
+      "id": "mind",
+      "name": "Deep Mind",
+      "description": "20 more mana, refills faster",
+      "maxStacks": 5,
+      "svgIconPath": "M50 6C70 34 82 48 82 64a32 32 0 0 1-64 0C18 48 30 34 50 6z"
+    },
+    {
+      "id": "focus",
+      "name": "Clear Focus",
+      "description": "Abilities ready sooner",
+      "maxStacks": 4,
+      "svgIconPath": "M50 8a42 42 0 1 0 .1 0zM50 24v28l20 12"
+    },
+    {
+      "id": "leech",
+      "name": "Shadow Leech",
+      "description": "Kills give health back",
+      "maxStacks": 3,
+      "svgIconPath": "M50 88C10 58 10 22 36 22c8 0 12 6 14 12 2-6 6-12 14-12 26 0 26 36-14 66zM50 40v30M36 56h28"
+    }
+  ],
+  "shopWeapons": [
+    {
+      "id": "plain",
+      "name": "Your own",
+      "description": "The attack you were born with",
+      "costCoins": 0,
+      "requiredLevel": 1,
+      "rarity": "Common",
+      "svgIconPath": "M50 8l12 30 30 12-30 12-12 30-12-30L8 50l30-12z",
+      "modifiers": {
+        "damageMult": 1,
+        "rateMult": 1,
+        "sizeMult": 1,
+        "rangeMult": 1,
+        "extraShots": 0,
+        "pierce": false,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      }
+    },
+    {
+      "id": "cleaver",
+      "name": "Titan Cleaver",
+      "description": "Hits much harder, but slower",
+      "costCoins": 120,
+      "requiredLevel": 1,
+      "rarity": "Common",
+      "svgIconPath": "M30 8h48v44H42L30 40zM36 52h14v42H36z",
+      "modifiers": {
+        "damageMult": 1.7,
+        "rateMult": 1.35,
+        "sizeMult": 1.35,
+        "rangeMult": 1,
+        "extraShots": 0,
+        "pierce": false,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      }
+    },
+    {
+      "id": "needles",
+      "name": "Storm Needles",
+      "description": "Very fast, lighter hits",
+      "costCoins": 160,
+      "requiredLevel": 1,
+      "rarity": "Rare",
+      "svgIconPath": "M16 84L62 20l8 6-46 64zM36 90L82 26l8 6-46 64zM6 62L46 8l8 6-40 54z",
+      "modifiers": {
+        "damageMult": 0.66,
+        "rateMult": 0.55,
+        "sizeMult": 0.8,
+        "rangeMult": 1,
+        "extraShots": 0,
+        "pierce": false,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      }
+    },
+    {
+      "id": "fork",
+      "name": "Trident of Dawn",
+      "description": "Two extra shots at once",
+      "costCoins": 280,
+      "requiredLevel": 1,
+      "rarity": "Rare",
+      "svgIconPath": "M46 40h8v56h-8zM18 8l10 10v22h18V10l4-6 4 6v30h18V18L82 8v40H18z",
+      "modifiers": {
+        "damageMult": 0.6,
+        "rateMult": 1,
+        "sizeMult": 1,
+        "rangeMult": 1,
+        "extraShots": 2,
+        "pierce": false,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      }
+    },
+    {
+      "id": "spear",
+      "name": "Sunspear",
+      "description": "Goes through enemies and flies further",
+      "costCoins": 340,
+      "requiredLevel": 1,
+      "rarity": "Epic",
+      "svgIconPath": "M50 2l16 28-12 6v60h-8V36l-12-6z",
+      "modifiers": {
+        "damageMult": 1.15,
+        "rateMult": 1,
+        "sizeMult": 1,
+        "rangeMult": 1.4,
+        "extraShots": 0,
+        "pierce": true,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      }
+    },
+    {
+      "id": "ember",
+      "name": "Phoenix Brand",
+      "description": "Every hit explodes",
+      "costCoins": 450,
+      "requiredLevel": 1,
+      "rarity": "Epic",
+      "svgIconPath": "M52 4c8 22 30 30 30 56a32 32 0 0 1-64 0c0-12 6-20 14-28 0 12 4 16 10 18-6-18 0-34 10-46z",
+      "modifiers": {
+        "damageMult": 1,
+        "rateMult": 1,
+        "sizeMult": 1,
+        "rangeMult": 1,
+        "extraShots": 0,
+        "pierce": false,
+        "blastRadiusWebUnits": 190,
+        "blastRadiusMeters": 2.568
+      }
+    },
+    {
+      "id": "eternal",
+      "name": "Eternius, the Last Blade",
+      "description": "Three shots that pierce and explode",
+      "costCoins": 2500,
+      "requiredLevel": 15,
+      "rarity": "Legendary",
+      "svgIconPath": "M50 2l10 56h22v10H58v14l8 14H34l8-14V68H18V58h22z",
+      "modifiers": {
+        "damageMult": 1.5,
+        "rateMult": 1,
+        "sizeMult": 1,
+        "rangeMult": 1.3,
+        "extraShots": 2,
+        "pierce": true,
+        "blastRadiusWebUnits": 220,
+        "blastRadiusMeters": 2.973
+      }
+    },
+    {
+      "id": "won_sabre",
+      "name": "Wayfarer's Sabre",
+      "description": "Quicker swings, +10% damage",
+      "costCoins": 0,
+      "requiredLevel": 1,
+      "rarity": "Rare",
+      "svgIconPath": "M50 8l12 30 30 12-30 12-12 30-12-30L8 50l30-12z",
+      "modifiers": {
+        "damageMult": 1.1,
+        "rateMult": 0.85,
+        "sizeMult": 1,
+        "rangeMult": 1,
+        "extraShots": 0,
+        "pierce": false,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      },
+      "fits": "Sword",
+      "model": "sabre",
+      "reward": true
+    },
+    {
+      "id": "won_winged",
+      "name": "Skywarden's Sword",
+      "description": "+45% damage",
+      "costCoins": 0,
+      "requiredLevel": 7,
+      "rarity": "Epic",
+      "svgIconPath": "M50 8l12 30 30 12-30 12-12 30-12-30L8 50l30-12z",
+      "modifiers": {
+        "damageMult": 1.45,
+        "rateMult": 1,
+        "sizeMult": 1,
+        "rangeMult": 1,
+        "extraShots": 0,
+        "pierce": false,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      },
+      "fits": "Sword",
+      "model": "winged_sword",
+      "reward": true
+    },
+    {
+      "id": "won_cinder",
+      "name": "Cinder Greatsword",
+      "description": "Slower, but +110% damage",
+      "costCoins": 0,
+      "requiredLevel": 14,
+      "rarity": "Legendary",
+      "svgIconPath": "M50 8l12 30 30 12-30 12-12 30-12-30L8 50l30-12z",
+      "modifiers": {
+        "damageMult": 2.1,
+        "rateMult": 1.12,
+        "sizeMult": 1,
+        "rangeMult": 1,
+        "extraShots": 0,
+        "pierce": false,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      },
+      "fits": "Sword",
+      "model": "flaming_greatsword",
+      "reward": true
+    },
+    {
+      "id": "won_grave",
+      "name": "Gravecaller's Staff",
+      "description": "+20% damage",
+      "costCoins": 0,
+      "requiredLevel": 1,
+      "rarity": "Rare",
+      "svgIconPath": "M50 8l12 30 30 12-30 12-12 30-12-30L8 50l30-12z",
+      "modifiers": {
+        "damageMult": 1.2,
+        "rateMult": 1,
+        "sizeMult": 1,
+        "rangeMult": 1,
+        "extraShots": 0,
+        "pierce": false,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      },
+      "fits": "Staff",
+      "model": "skull_staff",
+      "reward": true
+    },
+    {
+      "id": "won_ember",
+      "name": "Emberwake Staff",
+      "description": "+20% damage, and every bolt bursts",
+      "costCoins": 0,
+      "requiredLevel": 7,
+      "rarity": "Epic",
+      "svgIconPath": "M50 8l12 30 30 12-30 12-12 30-12-30L8 50l30-12z",
+      "modifiers": {
+        "damageMult": 1.2,
+        "rateMult": 1,
+        "sizeMult": 1,
+        "rangeMult": 1,
+        "extraShots": 0,
+        "pierce": false,
+        "blastRadiusWebUnits": 118,
+        "blastRadiusMeters": 1.6
+      },
+      "fits": "Staff",
+      "model": "flaming_staff",
+      "reward": true
+    },
+    {
+      "id": "won_storm",
+      "name": "Stormcaller's Trident",
+      "description": "Three bolts at once, quicker",
+      "costCoins": 0,
+      "requiredLevel": 14,
+      "rarity": "Legendary",
+      "svgIconPath": "M50 8l12 30 30 12-30 12-12 30-12-30L8 50l30-12z",
+      "modifiers": {
+        "damageMult": 0.85,
+        "rateMult": 0.9,
+        "sizeMult": 1,
+        "rangeMult": 1,
+        "extraShots": 2,
+        "pierce": false,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      },
+      "fits": "Staff",
+      "model": "electric_trident",
+      "reward": true
+    },
+    {
+      "id": "won_moon",
+      "name": "Moonwood Bow",
+      "description": "+20% damage, and shoots further",
+      "costCoins": 0,
+      "requiredLevel": 1,
+      "rarity": "Rare",
+      "svgIconPath": "M50 8l12 30 30 12-30 12-12 30-12-30L8 50l30-12z",
+      "modifiers": {
+        "damageMult": 1.2,
+        "rateMult": 1,
+        "sizeMult": 1,
+        "rangeMult": 1.15,
+        "extraShots": 0,
+        "pierce": false,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      },
+      "fits": "Bow",
+      "model": "ornate_bow",
+      "reward": true
+    },
+    {
+      "id": "won_star",
+      "name": "Starfall Bow",
+      "description": "Two arrows at once that go straight through",
+      "costCoins": 0,
+      "requiredLevel": 9,
+      "rarity": "Legendary",
+      "svgIconPath": "M50 8l12 30 30 12-30 12-12 30-12-30L8 50l30-12z",
+      "modifiers": {
+        "damageMult": 1.05,
+        "rateMult": 1,
+        "sizeMult": 1,
+        "rangeMult": 1,
+        "extraShots": 1,
+        "pierce": true,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      },
+      "fits": "Bow",
+      "model": "magic_bow",
+      "reward": true
+    },
+    {
+      "id": "won_hammer",
+      "name": "Dawnforged Hammer",
+      "description": "+50% damage",
+      "costCoins": 0,
+      "requiredLevel": 4,
+      "rarity": "Epic",
+      "svgIconPath": "M50 8l12 30 30 12-30 12-12 30-12-30L8 50l30-12z",
+      "modifiers": {
+        "damageMult": 1.5,
+        "rateMult": 1,
+        "sizeMult": 1,
+        "rangeMult": 1,
+        "extraShots": 0,
+        "pierce": false,
+        "blastRadiusWebUnits": 0,
+        "blastRadiusMeters": 0
+      },
+      "fits": "Mace",
+      "model": "magic_hammer",
+      "reward": true
+    }
+  ],
+  "shopGear": [
+    {
+      "id": "helm",
+      "slot": "Head",
+      "name": "Warden's Helm",
+      "description": "+2 health, +1 skin",
+      "costCoins": 150,
+      "requiredLevel": 1,
+      "rarity": "Rare",
+      "svgIconPath": "M50 8c24 0 36 18 36 40v40H64V56H36v32H14V48c0-22 12-40 36-40z",
+      "statBonuses": {
+        "heart": 2,
+        "hide": 1
+      }
+    },
+    {
+      "id": "circlet",
+      "slot": "Head",
+      "name": "Seer's Circlet",
+      "description": "+2 mana, abilities sooner",
+      "costCoins": 170,
+      "requiredLevel": 1,
+      "rarity": "Rare",
+      "svgIconPath": "M10 70l6-38 18 20 16-34 16 34 18-20 6 38zm0 8h80v12H10z",
+      "statBonuses": {
+        "mind": 2,
+        "focus": 1
+      }
+    },
+    {
+      "id": "plate",
+      "slot": "Body",
+      "name": "Gatekeeper Plate",
+      "description": "+3 skin, +1 health",
+      "costCoins": 260,
+      "requiredLevel": 1,
+      "rarity": "Rare",
+      "svgIconPath": "M20 10l18 8h24l18-8 10 24-14 10v46H24V44L10 34z",
+      "statBonuses": {
+        "hide": 3,
+        "heart": 1
+      }
+    },
+    {
+      "id": "robe",
+      "slot": "Body",
+      "name": "Starwoven Robe",
+      "description": "+3 mana, +1 damage",
+      "costCoins": 240,
+      "requiredLevel": 1,
+      "rarity": "Rare",
+      "svgIconPath": "M36 6h28l8 20 20 62H8l20-62zm14 18v64",
+      "statBonuses": {
+        "mind": 3,
+        "edge": 1
+      }
+    },
+    {
+      "id": "boots",
+      "slot": "Feet",
+      "name": "Windrunner Boots",
+      "description": "Move much faster",
+      "costCoins": 130,
+      "requiredLevel": 1,
+      "rarity": "Common",
+      "svgIconPath": "M30 8h28v48l30 16v18H30z",
+      "statBonuses": {
+        "feet": 3
+      }
+    },
+    {
+      "id": "greaves",
+      "slot": "Feet",
+      "name": "Iron Greaves",
+      "description": "+1 health, +1 speed, +1 skin",
+      "costCoins": 140,
+      "requiredLevel": 1,
+      "rarity": "Common",
+      "svgIconPath": "M22 8h22l-4 86H20zM56 8h22l2 86H60z",
+      "statBonuses": {
+        "heart": 1,
+        "feet": 1,
+        "hide": 1
+      }
+    },
+    {
+      "id": "fang",
+      "slot": "Charm",
+      "name": "Serpent's Fang",
+      "description": "Kills give health back",
+      "costCoins": 220,
+      "requiredLevel": 1,
+      "rarity": "Rare",
+      "svgIconPath": "M24 8h52c0 40-12 70-36 86 8-24 10-40 2-56z",
+      "statBonuses": {
+        "leech": 2
+      }
+    },
+    {
+      "id": "ring",
+      "slot": "Charm",
+      "name": "Ring of Embers",
+      "description": "+2 damage, attack faster",
+      "costCoins": 300,
+      "requiredLevel": 1,
+      "rarity": "Rare",
+      "svgIconPath": "M50 26a34 34 0 1 0 0 68 34 34 0 0 0 0-68zm0 12a22 22 0 1 1 0 44 22 22 0 0 1 0-44zM38 14l12-10 12 10-12 14z",
+      "statBonuses": {
+        "edge": 2,
+        "hands": 1
+      }
+    },
+    {
+      "id": "crown",
+      "slot": "Head",
+      "name": "Crown of the Fourteen Gates",
+      "description": "Legendary: +4 health, +4 mana, +2 damage",
+      "costCoins": 1500,
+      "requiredLevel": 12,
+      "rarity": "Legendary",
+      "svgIconPath": "M8 76l4-52 22 24 16-40 16 40 22-24 4 52zm0 8h84v10H8z",
+      "statBonuses": {
+        "heart": 4,
+        "mind": 4,
+        "edge": 2
+      }
+    },
+    {
+      "id": "aegis",
+      "slot": "Body",
+      "name": "Eternium Aegis",
+      "description": "Legendary: +4 skin, +4 health",
+      "costCoins": 1800,
+      "requiredLevel": 14,
+      "rarity": "Legendary",
+      "svgIconPath": "M50 4l38 14v30c0 24-16 40-38 48-22-8-38-24-38-48V18z",
+      "statBonuses": {
+        "hide": 4,
+        "heart": 4
+      }
+    },
+    {
+      "id": "wings",
+      "slot": "Feet",
+      "name": "Treads of the Dawn",
+      "description": "Legendary: very fast, +2 damage",
+      "costCoins": 1300,
+      "requiredLevel": 12,
+      "rarity": "Legendary",
+      "svgIconPath": "M48 56C36 20 18 12 4 10c4 16 6 24 16 30-8 0-12-2-16-4 6 22 22 34 44 34zM52 56c12-36 30-44 44-46-4 16-6 24-16 30 8 0 12-2 16-4-6 22-22 34-44 34z",
+      "statBonuses": {
+        "feet": 5,
+        "edge": 2
+      }
+    },
+    {
+      "id": "heartg",
+      "slot": "Charm",
+      "name": "Heart of Lilieth",
+      "description": "Legendary: healing, faster abilities",
+      "costCoins": 2000,
+      "requiredLevel": 16,
+      "rarity": "Legendary",
+      "svgIconPath": "M50 90C12 62 6 44 10 30c6-20 30-22 40-4 10-18 34-16 40 4 4 14-2 32-40 60z",
+      "statBonuses": {
+        "leech": 3,
+        "focus": 3,
+        "mind": 2
+      }
+    },
+    {
+      "id": "ashhood",
+      "slot": "Head",
+      "name": "Ashwalker Hood",
+      "description": "+1 damage, +2 faster abilities",
+      "costCoins": 700,
+      "requiredLevel": 8,
+      "rarity": "Rare",
+      "svgIconPath": "M50 6C28 10 16 34 14 62l10 30h52l10-30C84 34 72 10 50 6zM50 34c14 0 20 12 20 26l-8 18H38l-8-18c0-14 6-26 20-26z",
+      "statBonuses": {
+        "edge": 1,
+        "focus": 2
+      }
+    },
+    {
+      "id": "gravehelm",
+      "slot": "Head",
+      "name": "Gravewarden's Horns",
+      "description": "+5 health, +3 skin",
+      "costCoins": 3200,
+      "requiredLevel": 22,
+      "rarity": "Epic",
+      "svgIconPath": "M10 10c0 22 8 32 18 38v40h16V60h12v28h16V48c10-6 18-16 18-38-8 14-20 18-28 18H38c-8 0-20-4-28-18z",
+      "statBonuses": {
+        "heart": 5,
+        "hide": 3
+      }
+    },
+    {
+      "id": "stormmask",
+      "slot": "Head",
+      "name": "Mask of the Held Storm",
+      "description": "+5 mana, +3 faster abilities, +2 damage",
+      "costCoins": 6500,
+      "requiredLevel": 38,
+      "rarity": "Epic",
+      "svgIconPath": "M14 20c24-10 48-10 72 0 0 36-12 60-36 72C26 80 14 56 14 20zM28 40l16 8-14 6zM72 40l-16 8 14 6z",
+      "statBonuses": {
+        "mind": 5,
+        "focus": 3,
+        "edge": 2
+      }
+    },
+    {
+      "id": "titanhelm",
+      "slot": "Head",
+      "name": "Titanbone Greathelm",
+      "description": "+7 health, +4 skin, +2 damage",
+      "costCoins": 14000,
+      "requiredLevel": 56,
+      "rarity": "Legendary",
+      "svgIconPath": "M10 10c0 22 8 32 18 38v40h16V60h12v28h16V48c10-6 18-16 18-38-8 14-20 18-28 18H38c-8 0-20-4-28-18z",
+      "statBonuses": {
+        "heart": 7,
+        "hide": 4,
+        "edge": 2
+      }
+    },
+    {
+      "id": "rootcoat",
+      "slot": "Body",
+      "name": "Rootwoven Coat",
+      "description": "+3 health, +1 speed",
+      "costCoins": 900,
+      "requiredLevel": 8,
+      "rarity": "Rare",
+      "svgIconPath": "M34 8l16 10 16-10 24 16-10 22-8-4v50H56V60H44v32H28V42l-8 4-10-22z",
+      "statBonuses": {
+        "heart": 3,
+        "feet": 1
+      }
+    },
+    {
+      "id": "coilmail",
+      "slot": "Body",
+      "name": "Coilscale Mail",
+      "description": "+5 skin, +3 health",
+      "costCoins": 3800,
+      "requiredLevel": 24,
+      "rarity": "Epic",
+      "svgIconPath": "M20 12h60v30c0 26-12 42-30 50C32 84 20 68 20 42zM50 24L36 42l14 14 14-14z",
+      "statBonuses": {
+        "hide": 5,
+        "heart": 3
+      }
+    },
+    {
+      "id": "emberrobe",
+      "slot": "Body",
+      "name": "Robe of Quiet Embers",
+      "description": "+5 mana, +3 damage",
+      "costCoins": 7000,
+      "requiredLevel": 40,
+      "rarity": "Epic",
+      "svgIconPath": "M34 8l16 10 16-10 24 16-10 22-8-4v50H56V60H44v32H28V42l-8 4-10-22z",
+      "statBonuses": {
+        "mind": 5,
+        "edge": 3
+      }
+    },
+    {
+      "id": "nightplate",
+      "slot": "Body",
+      "name": "Plate of the Long Night",
+      "description": "+6 skin, +6 health, +1 healing from kills",
+      "costCoins": 15000,
+      "requiredLevel": 58,
+      "rarity": "Legendary",
+      "svgIconPath": "M20 12h60v30c0 26-12 42-30 50C32 84 20 68 20 42zM50 24L36 42l14 14 14-14z",
+      "statBonuses": {
+        "hide": 6,
+        "heart": 6,
+        "leech": 1
+      }
+    },
+    {
+      "id": "marchers",
+      "slot": "Feet",
+      "name": "Marcher's Boots",
+      "description": "+3 speed, +1 health",
+      "costCoins": 600,
+      "requiredLevel": 8,
+      "rarity": "Rare",
+      "svgIconPath": "M30 8h26v46l30 16v20H24V60z",
+      "statBonuses": {
+        "feet": 3,
+        "heart": 1
+      }
+    },
+    {
+      "id": "sandsteps",
+      "slot": "Feet",
+      "name": "Sandstriders",
+      "description": "+4 speed, +2 damage",
+      "costCoins": 3000,
+      "requiredLevel": 26,
+      "rarity": "Epic",
+      "svgIconPath": "M20 70h64v16H20zM28 66L44 20h12l20 46H62L50 36 40 66z",
+      "statBonuses": {
+        "feet": 4,
+        "edge": 2
+      }
+    },
+    {
+      "id": "ironspurs",
+      "slot": "Feet",
+      "name": "Spurs of the Iron Host",
+      "description": "+3 skin, +3 health, +3 speed",
+      "costCoins": 6200,
+      "requiredLevel": 42,
+      "rarity": "Epic",
+      "svgIconPath": "M34 8h24v44l26 18v14H52l-6 8-6-8H26V56zM10 60l14 6v8L8 76z",
+      "statBonuses": {
+        "hide": 3,
+        "heart": 3,
+        "feet": 3
+      }
+    },
+    {
+      "id": "skytreads",
+      "slot": "Feet",
+      "name": "Skyfall Treads",
+      "description": "+5 speed, +4 damage",
+      "costCoins": 12500,
+      "requiredLevel": 54,
+      "rarity": "Legendary",
+      "svgIconPath": "M34 8h24v44l26 18v14H52l-6 8-6-8H26V56zM10 60l14 6v8L8 76z",
+      "statBonuses": {
+        "feet": 5,
+        "edge": 4
+      }
+    },
+    {
+      "id": "wolfhorn",
+      "slot": "Charm",
+      "name": "Horn of the Grey Pack",
+      "description": "+1 attack speed, +1 damage, +1 speed",
+      "costCoins": 750,
+      "requiredLevel": 8,
+      "rarity": "Rare",
+      "svgIconPath": "M16 20c10 40 34 62 72 68-10-10-8-22-24-34C48 42 40 34 36 14z",
+      "statBonuses": {
+        "hands": 1,
+        "edge": 1,
+        "feet": 1
+      }
+    },
+    {
+      "id": "tideeye",
+      "slot": "Charm",
+      "name": "Eye of the Tide",
+      "description": "+3 faster abilities, +3 mana",
+      "costCoins": 3500,
+      "requiredLevel": 24,
+      "rarity": "Epic",
+      "svgIconPath": "M6 50C24 22 76 22 94 50 76 78 24 78 6 50zM50 34a16 16 0 1 0 .1 0z",
+      "statBonuses": {
+        "focus": 3,
+        "mind": 3
+      }
+    },
+    {
+      "id": "bloodamulet",
+      "slot": "Charm",
+      "name": "Bloodoath Amulet",
+      "description": "+3 healing from kills, +2 damage",
+      "costCoins": 7200,
+      "requiredLevel": 40,
+      "rarity": "Epic",
+      "svgIconPath": "M20 8L50 44 80 8h-10L50 32 30 8zM50 44L72 66 50 92 28 66z",
+      "statBonuses": {
+        "leech": 3,
+        "edge": 2
+      }
+    },
+    {
+      "id": "dawnheart",
+      "slot": "Charm",
+      "name": "Heart of the First Dawn",
+      "description": "+4 damage, +2 attack speed, +3 healing from kills",
+      "costCoins": 16000,
+      "requiredLevel": 60,
+      "rarity": "Legendary",
+      "svgIconPath": "M20 8L50 44 80 8h-10L50 32 30 8zM50 44L72 66 50 92 28 66z",
+      "statBonuses": {
+        "edge": 4,
+        "hands": 2,
+        "leech": 3
+      }
+    },
+    {
+      "id": "s_blindfold",
+      "slot": "Head",
+      "name": "The Blind King's Hood",
+      "description": "+2 faster abilities, +2 mana, +1 damage. Only found in hidden rooms",
+      "costCoins": 0,
+      "requiredLevel": 1,
+      "rarity": "Epic",
+      "svgIconPath": "M50 6C28 10 16 34 14 62l10 30h52l10-30C84 34 72 10 50 6zM50 34c14 0 20 12 20 26l-8 18H38l-8-18c0-14 6-26 20-26z",
+      "statBonuses": {
+        "focus": 2,
+        "mind": 2,
+        "edge": 1
+      },
+      "found": true
+    },
+    {
+      "id": "s_antlers",
+      "slot": "Head",
+      "name": "Antlers of the Old Wood",
+      "description": "+5 health, +3 mana, +1 healing from kills. Only found in hidden rooms",
+      "costCoins": 0,
+      "requiredLevel": 20,
+      "rarity": "Legendary",
+      "svgIconPath": "M10 10c0 22 8 32 18 38v40h16V60h12v28h16V48c10-6 18-16 18-38-8 14-20 18-28 18H38c-8 0-20-4-28-18z",
+      "statBonuses": {
+        "heart": 5,
+        "mind": 3,
+        "leech": 1
+      },
+      "found": true
+    },
+    {
+      "id": "s_nullmask",
+      "slot": "Head",
+      "name": "The Face of Nobody",
+      "description": "+4 damage, +4 faster abilities, +3 health. Only found in hidden rooms",
+      "costCoins": 0,
+      "requiredLevel": 45,
+      "rarity": "Legendary",
+      "svgIconPath": "M14 20c24-10 48-10 72 0 0 36-12 60-36 72C26 80 14 56 14 20zM28 40l16 8-14 6zM72 40l-16 8 14 6z",
+      "statBonuses": {
+        "edge": 4,
+        "focus": 4,
+        "heart": 3
+      },
+      "found": true
+    },
+    {
+      "id": "s_shroud",
+      "slot": "Body",
+      "name": "Gravecloth Shroud",
+      "description": "+3 skin, +2 mana. Only found in hidden rooms",
+      "costCoins": 0,
+      "requiredLevel": 1,
+      "rarity": "Epic",
+      "svgIconPath": "M50 8L88 30 78 90 50 76 22 90 12 30zM50 28a10 10 0 1 0 .1 0z",
+      "statBonuses": {
+        "hide": 3,
+        "mind": 2
+      },
+      "found": true
+    },
+    {
+      "id": "s_hoardmail",
+      "slot": "Body",
+      "name": "Hoardkeeper Mail",
+      "description": "+5 skin, +5 health. Only found in hidden rooms",
+      "costCoins": 0,
+      "requiredLevel": 20,
+      "rarity": "Legendary",
+      "svgIconPath": "M20 12h60v30c0 26-12 42-30 50C32 84 20 68 20 42zM50 24L36 42l14 14 14-14z",
+      "statBonuses": {
+        "hide": 5,
+        "heart": 5
+      },
+      "found": true
+    },
+    {
+      "id": "s_voidmantle",
+      "slot": "Body",
+      "name": "Mantle of Unlight",
+      "description": "+5 skin, +3 damage, +5 mana. Only found in hidden rooms",
+      "costCoins": 0,
+      "requiredLevel": 45,
+      "rarity": "Legendary",
+      "svgIconPath": "M50 8L88 30 78 90 50 76 22 90 12 30zM50 28a10 10 0 1 0 .1 0z",
+      "statBonuses": {
+        "hide": 5,
+        "edge": 3,
+        "mind": 5
+      },
+      "found": true
+    },
+    {
+      "id": "s_softsteps",
+      "slot": "Feet",
+      "name": "Softstep Wraps",
+      "description": "+3 speed, +1 damage. Only found in hidden rooms",
+      "costCoins": 0,
+      "requiredLevel": 1,
+      "rarity": "Epic",
+      "svgIconPath": "M20 70h64v16H20zM28 66L44 20h12l20 46H62L50 36 40 66z",
+      "statBonuses": {
+        "feet": 3,
+        "edge": 1
+      },
+      "found": true
+    },
+    {
+      "id": "s_rootwalk",
+      "slot": "Feet",
+      "name": "Rootwalkers",
+      "description": "+4 speed, +4 health. Only found in hidden rooms",
+      "costCoins": 0,
+      "requiredLevel": 20,
+      "rarity": "Legendary",
+      "svgIconPath": "M30 8h26v46l30 16v20H24V60z",
+      "statBonuses": {
+        "feet": 4,
+        "heart": 4
+      },
+      "found": true
+    },
+    {
+      "id": "s_stormspurs",
+      "slot": "Feet",
+      "name": "Stormchaser Spurs",
+      "description": "+5 speed, +1 attack speed, +2 damage. Only found in hidden rooms",
+      "costCoins": 0,
+      "requiredLevel": 45,
+      "rarity": "Legendary",
+      "svgIconPath": "M34 8h24v44l26 18v14H52l-6 8-6-8H26V56zM10 60l14 6v8L8 76z",
+      "statBonuses": {
+        "feet": 5,
+        "hands": 1,
+        "edge": 2
+      },
+      "found": true
+    },
+    {
+      "id": "s_coin",
+      "slot": "Charm",
+      "name": "The Ferryman's Eye",
+      "description": "+2 healing from kills, +2 health. Only found in hidden rooms",
+      "costCoins": 0,
+      "requiredLevel": 1,
+      "rarity": "Epic",
+      "svgIconPath": "M6 50C24 22 76 22 94 50 76 78 24 78 6 50zM50 34a16 16 0 1 0 .1 0z",
+      "statBonuses": {
+        "leech": 2,
+        "heart": 2
+      },
+      "found": true
+    },
+    {
+      "id": "s_fanghorn",
+      "slot": "Charm",
+      "name": "Horn of the Last Wyrm",
+      "description": "+3 damage, +1 attack speed, +2 healing from kills. Only found in hidden rooms",
+      "costCoins": 0,
+      "requiredLevel": 20,
+      "rarity": "Legendary",
+      "svgIconPath": "M16 20c10 40 34 62 72 68-10-10-8-22-24-34C48 42 40 34 36 14z",
+      "statBonuses": {
+        "edge": 3,
+        "hands": 1,
+        "leech": 2
+      },
+      "found": true
+    },
+    {
+      "id": "s_godshard",
+      "slot": "Charm",
+      "name": "Shard of a Forgotten God",
+      "description": "+4 damage, +3 faster abilities, +3 healing from kills. Only found in hidden rooms",
+      "costCoins": 0,
+      "requiredLevel": 45,
+      "rarity": "Legendary",
+      "svgIconPath": "M20 8L50 44 80 8h-10L50 32 30 8zM50 44L72 66 50 92 28 66z",
+      "statBonuses": {
+        "edge": 4,
+        "focus": 3,
+        "leech": 3
+      },
+      "found": true
+    }
+  ],
+  "coinRewards": {
+    "enemyKills": {
+      "imp": 2,
+      "spider": 4,
+      "wolf": 5,
+      "wraith": 4,
+      "seer": 6,
+      "drake": 7,
+      "brute": 10,
+      "golem": 14,
+      "champion": 45
+    },
+    "rareKillMultiplier": 4,
+    "eliteKillMultiplier": 3,
+    "wellDestroyed": 15,
+    "bossDefeated": 150,
+    "normalChest": 25,
+    "rareChest": 60
+  }
+}

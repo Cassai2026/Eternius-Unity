@@ -1,0 +1,483 @@
+{
+ "levelNumber": 32,
+ "id": "horus",
+ "placeName": "The Rootdeep",
+ "gateTitle": "The Rootdeep",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "tiles",
+  "edge": "walls",
+  "sky": "twilight",
+  "weather": "dust",
+  "flora": "grass",
+  "landmark": "lm_janus",
+  "banner": "#ffd257",
+  "torches": true,
+  "low": "#2c233f",
+  "high": "#8f819e",
+  "path": "#b8a890",
+  "moss": "#4d5e48",
+  "fog": "#21163b",
+  "fogDensity": 0.00012,
+  "sun": "#ffe2a8",
+  "sunInt": 2.8,
+  "hemiSky": "#d8c4ff",
+  "hemiGround": "#211638",
+  "sunDir": [
+   -1200,
+   1800,
+   -1400
+  ]
+ },
+ "colors": {
+  "colour": "#ffd257",
+  "dark": "#a86bff",
+  "mist": [
+   "#120a2e",
+   "#5a2a8c",
+   "#ffb840"
+  ],
+  "note": 45
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_arena_jungle_ruin.glb",
+   "posMeters": [
+    0.0,
+    0,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.35,
+   "arena": true
+  },
+  {
+   "model": "Models/Tripo/et_arena_great_tree.glb",
+   "posMeters": [
+    -100.0,
+    -24,
+    0.0
+   ],
+   "rotYDeg": 180,
+   "round": 0.47,
+   "grow": 1.15
+  },
+  {
+   "model": "Models/Tripo/et_arena_living_library.glb",
+   "posMeters": [
+    -200.0,
+    -48,
+    0.0
+   ],
+   "rotYDeg": 180,
+   "round": 0.3,
+   "arena": true,
+   "grow": 1.3,
+   "floorMiddle": true
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    0.0,
+    0,
+    5.75
+   ],
+   "toPosMeters": [
+    -100.0,
+    -24,
+    -9.0
+   ],
+   "afterStage": 0,
+   "doorway": true,
+   "lookUp": 3.2,
+   "lookAhead": 2.4,
+   "lookWide": 0.55,
+   "lookTall": 0.65
+  },
+  {
+   "posMeters": [
+    -100.0,
+    -24,
+    -4.25
+   ],
+   "toPosMeters": [
+    -200.0,
+    -48,
+    -4.5
+   ],
+   "afterStage": 2,
+   "doorway": true,
+   "lookUp": 4.2,
+   "lookAhead": 3.9,
+   "lookWide": 0.7,
+   "lookTall": 0.9
+  }
+ ],
+ "start": {
+  "posMeters": [
+   0.0,
+   0,
+   -5.0
+  ],
+  "yawDeg": 0
+ },
+ "bossCourt": {
+  "posMeters": [
+   -200.0,
+   -48,
+   3.5
+  ],
+  "radiusMeters": 7
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    0.0,
+    0,
+    -5.0
+   ],
+   [
+    0.0,
+    0,
+    5.5
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "great_tree",
+   "modelPath": "Models/Tripo/et_great_tree_door.glb",
+   "posMeters": [
+    0.0,
+    0,
+    8.7
+   ],
+   "rotYDeg": 180,
+   "targetHeightMeters": 20
+  },
+  {
+   "name": "wood_0",
+   "modelPath": "Packs/QuaterniusNature/TwistedTree_1.gltf",
+   "posMeters": [
+    11.0,
+    -2,
+    3.0
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 12
+  },
+  {
+   "name": "wood_1",
+   "modelPath": "Packs/QuaterniusNature/CommonTree_2.gltf",
+   "posMeters": [
+    -11.0,
+    -2,
+    2.0
+   ],
+   "rotYDeg": 67,
+   "targetHeightMeters": 13
+  },
+  {
+   "name": "wood_2",
+   "modelPath": "Packs/QuaterniusNature/CommonTree_1.gltf",
+   "posMeters": [
+    12.0,
+    -2,
+    11.0
+   ],
+   "rotYDeg": 134,
+   "targetHeightMeters": 16
+  },
+  {
+   "name": "wood_3",
+   "modelPath": "Packs/QuaterniusNature/TwistedTree_2.gltf",
+   "posMeters": [
+    -12.0,
+    -2,
+    12.0
+   ],
+   "rotYDeg": 201,
+   "targetHeightMeters": 15
+  },
+  {
+   "name": "wood_4",
+   "modelPath": "Packs/QuaterniusNature/CommonTree_1.gltf",
+   "posMeters": [
+    5.5,
+    -2,
+    13.5
+   ],
+   "rotYDeg": 268,
+   "targetHeightMeters": 18
+  },
+  {
+   "name": "wood_5",
+   "modelPath": "Packs/QuaterniusNature/CommonTree_2.gltf",
+   "posMeters": [
+    -6.0,
+    -2,
+    14.0
+   ],
+   "rotYDeg": 335,
+   "targetHeightMeters": 17
+  },
+  {
+   "name": "wood_6",
+   "modelPath": "Packs/QuaterniusNature/TwistedTree_1.gltf",
+   "posMeters": [
+    15.0,
+    -2,
+    -4.0
+   ],
+   "rotYDeg": 402,
+   "targetHeightMeters": 10
+  },
+  {
+   "name": "wood_7",
+   "modelPath": "Packs/QuaterniusNature/CommonTree_2.gltf",
+   "posMeters": [
+    -15.0,
+    -2,
+    -3.0
+   ],
+   "rotYDeg": 469,
+   "targetHeightMeters": 11
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    4.5,
+    0,
+    -1.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -91.0,
+    -24,
+    1.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -200.0,
+    -48,
+    4.5
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "The Root Gate",
+   "kind": "guardians",
+   "opensBarrierIndex": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Root Sentinel",
+     "kind": "treant_thin",
+     "hpMult": 3.0,
+     "sizeMult": 1.45,
+     "power": null,
+     "posMeters": [
+      0.0,
+      0,
+      3.0
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [],
+   "clearMessage": "The guard falls. A way opens between the roots."
+  },
+  {
+   "index": 1,
+   "name": "The Outer Ring",
+   "kind": "guardians",
+   "opensBarrierIndex": 1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Old Stumpback",
+     "kind": "treant_stump",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -93.0,
+      -24,
+      -3.0
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      -93.5,
+      -24,
+      -5.0
+     ],
+     "size": 2,
+     "kinds": [
+      "treant_thin",
+      "treant_stump"
+     ]
+    },
+    {
+     "posMeters": [
+      -107.0,
+      -24,
+      -4.5
+     ],
+     "size": 2,
+     "kinds": [
+      "treant_thin",
+      "treant_thin"
+     ]
+    }
+   ],
+   "clearMessage": "The grove stirs deeper in."
+  },
+  {
+   "index": 2,
+   "name": "The Lantern Walk",
+   "kind": "guardians",
+   "opensBarrierIndex": 2,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Lantern Warden",
+     "kind": "treant_thin",
+     "hpMult": 3.0,
+     "sizeMult": 1.45,
+     "power": null,
+     "posMeters": [
+      -107.5,
+      -24,
+      -1.0
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      -93.0,
+      -24,
+      -1.5
+     ],
+     "size": 3,
+     "kinds": [
+      "treant_stump",
+      "treant_thin",
+      "treant_thin"
+     ]
+    },
+    {
+     "posMeters": [
+      -107.0,
+      -24,
+      2.0
+     ],
+     "size": 2,
+     "kinds": [
+      "treant_thin",
+      "treant_stump"
+     ]
+    }
+   ],
+   "clearMessage": "A door opens in the great tree."
+  },
+  {
+   "index": 3,
+   "name": "The Living Library",
+   "kind": "guardians",
+   "opensBarrierIndex": -1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Shelf Keeper",
+     "kind": "treant_stump",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -196.5,
+      -48,
+      0.5
+     ]
+    },
+    {
+     "name": "Page Weaver",
+     "kind": "treant_thin",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -203.5,
+      -48,
+      0.5
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      -200.0,
+      -48,
+      3.0
+     ],
+     "size": 2,
+     "kinds": [
+      "treant_thin",
+      "treant_stump"
+     ]
+    }
+   ],
+   "clearMessage": "The great oak rises."
+  }
+ ],
+ "bossBody": "Models/Tripo/et_monster_treant_oak.glb",
+ "bossName": "The Elder Oak"
+}

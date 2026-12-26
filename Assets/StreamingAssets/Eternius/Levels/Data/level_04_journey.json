@@ -1,0 +1,672 @@
+{
+ "levelNumber": 4,
+ "id": "apep",
+ "placeName": "The Crumbling Cavern",
+ "gateTitle": "The Serpent's Maw",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "lava",
+  "edge": "cave",
+  "sky": "nebula",
+  "weather": "ash",
+  "flora": "ash",
+  "landmark": "lm_apep",
+  "banner": null,
+  "torches": false,
+  "low": "#1c0e1c",
+  "high": "#4a2434",
+  "path": "#3b1c26",
+  "moss": "#783020",
+  "fog": "#4a1f16",
+  "fogDensity": 0.00015,
+  "sun": "#ffc89a",
+  "sunInt": 1.9,
+  "hemiSky": "#c878ff",
+  "hemiGround": "#1a0616",
+  "sunDir": [
+   -1000,
+   1700,
+   -1300
+  ]
+ },
+ "colors": {
+  "colour": "#ff9a1f",
+  "dark": "#ff2a14",
+  "mist": [
+   "#100202",
+   "#2a0705",
+   "#ff6a2a"
+  ],
+  "note": 38
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "start": {
+  "posMeters": [
+   -1.977,
+   0,
+   -3.424
+  ],
+  "yawDeg": 30.0
+ },
+ "bossCourt": {
+  "posMeters": [
+   14.562,
+   8.0,
+   85.847
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    -1.977,
+    0,
+    -3.424
+   ],
+   [
+    -0.0,
+    0,
+    0.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/pavilion_v0.glb",
+   "posMeters": [
+    -1000.0,
+    1,
+    3.75
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 3.75
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Packs/QuaterniusNature/CommonTree_1.gltf",
+   "posMeters": [
+    -995.5,
+    1,
+    2.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 4.38
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Packs/QuaterniusNature/TwistedTree_1.gltf",
+   "posMeters": [
+    -1004.75,
+    1,
+    4.0
+   ],
+   "rotYDeg": 90,
+   "targetHeightMeters": 4.38
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Packs/QuaterniusNature/Bush_Common.gltf",
+   "posMeters": [
+    -997.0,
+    1,
+    3.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 0.87
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Packs/QuaterniusNature/Bush_Common.gltf",
+   "posMeters": [
+    -1004.5,
+    1,
+    0.0
+   ],
+   "rotYDeg": 60,
+   "targetHeightMeters": 0.75
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Packs/QuaterniusNature/Bush_Common.gltf",
+   "posMeters": [
+    -995.5,
+    1,
+    -1.5
+   ],
+   "rotYDeg": 120,
+   "targetHeightMeters": 0.81
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    15.383,
+    4.0,
+    26.728
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    14.197,
+    8.0,
+    61.807
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    0.597,
+    0.0,
+    -3.385
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    8.916,
+    4.0,
+    25.588
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    36.898,
+    6.4,
+    27.22
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    -998.0,
+    1,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -1002.0,
+    1,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -1000.0,
+    1,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "Basalt Landing",
+   "kind": "lights",
+   "opensBarrierIndex": 0,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      3.038,
+      0.0,
+      -1.416
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      -2.745,
+      0.0,
+      1.922
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "drake",
+      "imp",
+      "golem"
+     ],
+     "posMeters": [
+      0.258,
+      0.0,
+      0.447
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "imp",
+      "golem",
+      "spider"
+     ],
+     "posMeters": [
+      2.573,
+      0.0,
+      -0.689
+     ]
+    }
+   ],
+   "clearMessage": "The landing burns bright! The Crystal Fissure opens."
+  },
+  {
+   "index": 1,
+   "name": "Crystal Fissure",
+   "kind": "wells",
+   "opensBarrierIndex": 1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1.15,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      17.195,
+      4.0,
+      33.375
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      4.94,
+      4.0,
+      31.214
+     ]
+    }
+   ],
+   "wells": [
+    {
+     "posMeters": [
+      15.579,
+      4.0,
+      36.175
+     ]
+    },
+    {
+     "posMeters": [
+      5.501,
+      4.0,
+      34.398
+     ]
+    },
+    {
+     "posMeters": [
+      16.731,
+      4.0,
+      29.732
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "imp",
+      "golem",
+      "spider"
+     ],
+     "posMeters": [
+      10.995,
+      4.0,
+      32.705
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "golem",
+      "spider",
+      "drake"
+     ],
+     "posMeters": [
+      15.662,
+      4.0,
+      33.857
+     ]
+    }
+   ],
+   "clearMessage": "The magma wells shatter! The Ash Bridge opens."
+  },
+  {
+   "index": 2,
+   "name": "Ash Bridge",
+   "kind": "hold",
+   "opensBarrierIndex": 2,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      9.67,
+      4.0,
+      51.033
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      5.791,
+      4.0,
+      52.445
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": {
+    "radiusWebUnits": 360,
+    "radiusMeters": 2.258,
+    "durationSec": 18,
+    "spawnPointsMeters": [
+     [
+      9.509,
+      4.0,
+      52.632
+     ],
+     [
+      6.942,
+      4.0,
+      53.566
+     ]
+    ],
+    "waveEnemyKinds": [
+     "drake",
+     "imp",
+     "golem",
+     "spider"
+    ],
+    "posMeters": [
+     7.714,
+     4.0,
+     51.694
+    ]
+   },
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "golem",
+      "spider",
+      "drake"
+     ],
+     "posMeters": [
+      7.778,
+      4.0,
+      51.869
+     ]
+    }
+   ],
+   "clearMessage": "The Fire Seal ignites! Obsidian Fang Pass opens."
+  },
+  {
+   "index": 3,
+   "name": "Obsidian Fang Pass",
+   "kind": "guardians",
+   "opensBarrierIndex": 3,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      15.83,
+      8.0,
+      64.784
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      9.177,
+      8.0,
+      65.366
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Cinder Maw",
+     "kind": "golem",
+     "hpMult": 3.5,
+     "sizeMult": 1.32,
+     "power": "shockwave",
+     "posMeters": [
+      13.568,
+      8.0,
+      67.121
+     ]
+    },
+    {
+     "name": "Ashfang",
+     "kind": "drake",
+     "hpMult": 3.8,
+     "sizeMult": 1.32,
+     "power": "rain",
+     "posMeters": [
+      10.296,
+      8.0,
+      66.312
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "spider",
+      "drake",
+      "imp"
+     ],
+     "posMeters": [
+      12.523,
+      8.0,
+      65.298
+     ]
+    }
+   ],
+   "clearMessage": "The Chaos Wardens crumble! The Sun-Eater's Sanctum opens."
+  },
+  {
+   "index": 4,
+   "name": "Sun-Eater's Sanctum",
+   "kind": "altar",
+   "opensBarrierIndex": -1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      19.741,
+      8.0,
+      85.745
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "drake",
+      "imp",
+      "golem"
+     ],
+     "posMeters": [
+      14.648,
+      8.0,
+      86.639
+     ]
+    }
+   ],
+   "clearMessage": "The underworld breaks open! Apep awakens."
+  }
+ ],
+ "journey": {
+  "model": "Models/Journey/bone_forest.glb",
+  "walk": "Models/Journey/bone_forest_walk.glb",
+  "wider": 1.25,
+  "tint": [
+   0.677,
+   0.61,
+   0.573
+  ],
+  "fog": "#4a1f16",
+  "fogDensity": 0.006,
+  "sun": "#ffc89a",
+  "sky": "#e8b8a0",
+  "glow": "#ff7a3a",
+  "element": "Fire",
+  "exposure": 0.35,
+  "arenaLight": 1.35,
+  "court": [
+   -46.6,
+   274.71,
+   8.0
+  ],
+  "hide": null,
+  "stairs": [
+   [
+    -119.94,
+    97.69,
+    -121.76,
+    108.03,
+    4.0,
+    2.42
+   ]
+  ],
+  "lamps": [],
+  "gates": [
+   [
+    -7.94,
+    13.75,
+    -30.0,
+    13,
+    0.0
+   ],
+   [
+    -30.62,
+    130.55,
+    10.0,
+    13,
+    4.0
+   ],
+   [
+    -28.05,
+    174.65,
+    -20.0,
+    13,
+    4.0
+   ],
+   [
+    -41.31,
+    223.12,
+    -5.0,
+    13,
+    8.0
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_arena_jungle_ruin.glb",
+   "posMeters": [
+    -1000.0,
+    1,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.35,
+   "arena": true,
+   "wall": "stone"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    42.476,
+    4.0,
+    26.237
+   ],
+   "toPosMeters": [
+    -1000.0,
+    1,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Moonlit Garden"
+  },
+  {
+   "posMeters": [
+    -1003.0,
+    1,
+    2.25
+   ],
+   "toPosMeters": [
+    41.139,
+    4.0,
+    23.466
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ]
+}

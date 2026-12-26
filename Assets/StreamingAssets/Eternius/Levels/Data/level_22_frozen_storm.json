@@ -1,0 +1,634 @@
+{
+ "levelNumber": 22,
+ "id": "vritra",
+ "placeName": "The Frozen Storm",
+ "gateTitle": "The Frozen Storm",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "tiles",
+  "edge": "walls",
+  "sky": "twilight",
+  "weather": "snow",
+  "flora": "grass",
+  "landmark": "lm_janus",
+  "banner": "#ffd257",
+  "torches": true,
+  "low": "#2c233f",
+  "high": "#8f819e",
+  "path": "#b8a890",
+  "moss": "#4d5e48",
+  "fog": "#2c4468",
+  "fogDensity": 0.00012,
+  "sun": "#cfe4ff",
+  "sunInt": 2.8,
+  "hemiSky": "#d8c4ff",
+  "hemiGround": "#211638",
+  "sunDir": [
+   -1200,
+   1800,
+   -1400
+  ]
+ },
+ "colors": {
+  "colour": "#8fd8ff",
+  "dark": "#5a86ff",
+  "mist": [
+   "#120a2e",
+   "#5a2a8c",
+   "#ffb840"
+  ],
+  "note": 45
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "start": {
+  "posMeters": [
+   -2.539,
+   0,
+   -18.359
+  ],
+  "yawDeg": 8
+ },
+ "bossCourt": {
+  "posMeters": [
+   33.594,
+   12.1,
+   -10.664
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    -2.539,
+    0.0,
+    -18.359
+   ],
+   [
+    -0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/pavilion_v0.glb",
+   "posMeters": [
+    -500.0,
+    12,
+    3.75
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 3.75
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Packs/QuaterniusNature/CommonTree_1.gltf",
+   "posMeters": [
+    -495.5,
+    12,
+    2.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 4.38
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Packs/QuaterniusNature/TwistedTree_1.gltf",
+   "posMeters": [
+    -504.75,
+    12,
+    4.0
+   ],
+   "rotYDeg": 90,
+   "targetHeightMeters": 4.38
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Packs/QuaterniusNature/Bush_Common.gltf",
+   "posMeters": [
+    -497.0,
+    12,
+    3.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 0.87
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Packs/QuaterniusNature/Bush_Common.gltf",
+   "posMeters": [
+    -504.5,
+    12,
+    0.0
+   ],
+   "rotYDeg": 60,
+   "targetHeightMeters": 0.75
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Packs/QuaterniusNature/Bush_Common.gltf",
+   "posMeters": [
+    -495.5,
+    12,
+    -1.5
+   ],
+   "rotYDeg": 120,
+   "targetHeightMeters": 0.81
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    -4.688,
+    0,
+    -20.312
+   ],
+   "rotYDeg": 0,
+   "rare": false,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    10.938,
+    4,
+    23.477
+   ],
+   "rotYDeg": 0,
+   "rare": false,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    49.727,
+    10.4,
+    21.836
+   ],
+   "rotYDeg": 90,
+   "rare": false,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    -4.727,
+    6.4,
+    48.633
+   ],
+   "rotYDeg": 180,
+   "rare": true,
+   "gear": true
+  },
+  {
+   "posMeters": [
+    -9.414,
+    4,
+    44.727
+   ],
+   "rotYDeg": 90,
+   "rare": true,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    -500.0,
+    12,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  },
+  {
+   "posMeters": [
+    -497.0,
+    12,
+    1.0
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -496.0,
+    12,
+    -0.5
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -496.0,
+    12,
+    -2.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -497.0,
+    12,
+    -3.25
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "The Cave Mouth",
+   "kind": "guardians",
+   "opensBarrierIndex": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Mouth Warden",
+     "kind": "brute",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      -1.172,
+      0,
+      2.344
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      0.781,
+      0,
+      0.781
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The ice shatters. The way up is open."
+  },
+  {
+   "index": 1,
+   "name": "The Drowned Round",
+   "kind": "wells",
+   "opensBarrierIndex": 1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [
+    {
+     "posMeters": [
+      19.531,
+      4,
+      25.82
+     ]
+    },
+    {
+     "posMeters": [
+      17.969,
+      4,
+      33.633
+     ]
+    },
+    {
+     "posMeters": [
+      11.328,
+      4,
+      32.852
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      13.281,
+      4,
+      26.602
+     ],
+     "size": 3,
+     "kinds": null
+    },
+    {
+     "posMeters": [
+      18.75,
+      4,
+      29.727
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The wells are broken. The ice gives way."
+  },
+  {
+   "index": 2,
+   "name": "The Split Ledge",
+   "kind": "guardians",
+   "opensBarrierIndex": 2,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Ledge Breaker",
+     "kind": "golem",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": "shockwave",
+     "posMeters": [
+      48.945,
+      8,
+      27.305
+     ]
+    },
+    {
+     "name": "Rime Speaker",
+     "kind": "seer",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": "rain",
+     "posMeters": [
+      50.508,
+      8,
+      16.758
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      48.164,
+      10.4,
+      23.008
+     ],
+     "size": 3,
+     "kinds": null
+    },
+    {
+     "posMeters": [
+      43.867,
+      8,
+      23.398
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The ledge falls silent. The ice gives way."
+  },
+  {
+   "index": 3,
+   "name": "The Wind Shelf",
+   "kind": "guardians",
+   "opensBarrierIndex": 3,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Shelf Stalker",
+     "kind": "wraith",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": null,
+     "posMeters": [
+      54.492,
+      8,
+      1.953
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      56.055,
+      8,
+      2.734
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "Something moves in the storm above."
+  },
+  {
+   "index": 4,
+   "name": "The Frozen Storm",
+   "kind": "guardians",
+   "opensBarrierIndex": -1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Storm Keeper",
+     "kind": "golem",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": "shockwave",
+     "posMeters": [
+      31.25,
+      12.1,
+      -12.227
+     ]
+    },
+    {
+     "name": "Storm Seer",
+     "kind": "seer",
+     "hpMult": 3.0,
+     "sizeMult": 1.3,
+     "power": "rain",
+     "posMeters": [
+      31.25,
+      12.1,
+      -8.711
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "posMeters": [
+      34.375,
+      12.1,
+      -10.664
+     ],
+     "size": 3,
+     "kinds": null
+    }
+   ],
+   "clearMessage": "The storm comes down."
+  }
+ ],
+ "journey": {
+  "model": "Models/Journey/frozen_storm.glb",
+  "walk": "Models/Journey/frozen_storm_walk.glb",
+  "wider": 1.25,
+  "tint": [
+   0.58,
+   0.64,
+   0.72
+  ],
+  "fog": "#2c4468",
+  "fogDensity": 0.0062,
+  "arenaLight": 0,
+  "court": [
+   -107.5,
+   -34.12,
+   12.1
+  ],
+  "stairs": [
+   [
+    -148.03,
+    64.67,
+    -139.62,
+    58.38,
+    8,
+    2.42
+   ],
+   [
+    -167.32,
+    70.0,
+    -177.76,
+    68.9,
+    8,
+    2.42
+   ],
+   [
+    4.92,
+    143.13,
+    -2.61,
+    135.81,
+    4,
+    2.42
+   ]
+  ],
+  "lamps": [
+   [
+    -6.25,
+    -65.0,
+    0
+   ],
+   [
+    21.25,
+    -51.25,
+    0
+   ],
+   [
+    -3.12,
+    -30.0,
+    0
+   ],
+   [
+    10.62,
+    -21.25,
+    0
+   ]
+  ],
+  "gates": [
+   [
+    -2.26,
+    16.09,
+    -8.0,
+    13,
+    0
+   ],
+   [
+    -76.71,
+    95.7,
+    -84.0,
+    13,
+    4
+   ],
+   [
+    -163.97,
+    48.54,
+    -162.0,
+    13,
+    8
+   ],
+   [
+    -172.07,
+    -6.12,
+    162.1,
+    13,
+    8
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_arena_jungle_ruin.glb",
+   "posMeters": [
+    -500.0,
+    12,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.35,
+   "arena": true,
+   "wall": "stone"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    -9.023,
+    4,
+    49.414
+   ],
+   "toPosMeters": [
+    -500.0,
+    12,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Moonlit Garden"
+  },
+  {
+   "posMeters": [
+    -503.0,
+    12,
+    2.25
+   ],
+   "toPosMeters": [
+    -9.219,
+    4,
+    46.68
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ]
+}

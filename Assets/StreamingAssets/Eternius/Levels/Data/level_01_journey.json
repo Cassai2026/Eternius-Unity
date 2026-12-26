@@ -1,0 +1,602 @@
+{
+ "levelNumber": 1,
+ "id": "janus",
+ "placeName": "The Road to the Two-Faced Gate",
+ "gateTitle": "The Gate of Two Faces",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "tiles",
+  "edge": "walls",
+  "sky": "twilight",
+  "weather": "fireflies",
+  "flora": "grass",
+  "landmark": "lm_janus",
+  "banner": "#ffd257",
+  "torches": true,
+  "low": "#2c233f",
+  "high": "#8f819e",
+  "path": "#b8a890",
+  "moss": "#4d5e48",
+  "fog": "#1c3a2a",
+  "fogDensity": 0.00012,
+  "sun": "#fff0c8",
+  "sunInt": 2.8,
+  "hemiSky": "#d8c4ff",
+  "hemiGround": "#211638",
+  "sunDir": [
+   -1200,
+   1800,
+   -1400
+  ]
+ },
+ "colors": {
+  "colour": "#ffd257",
+  "dark": "#a86bff",
+  "mist": [
+   "#120a2e",
+   "#5a2a8c",
+   "#ffb840"
+  ],
+  "note": 45
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "start": {
+  "posMeters": [
+   1.671,
+   0,
+   -3.583
+  ],
+  "yawDeg": -25.0
+ },
+ "bossCourt": {
+  "posMeters": [
+   -16.81,
+   8.0,
+   83.272
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    1.671,
+    0,
+    -3.583
+   ],
+   [
+    -0.0,
+    0,
+    0.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Tripo/et_weapon_eternius_last_blade.glb",
+   "posMeters": [
+    -1000.0,
+    10,
+    3.75
+   ],
+   "rotYDeg": -90,
+   "targetHeightMeters": 6.88
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Props/gothic_statue.glb",
+   "posMeters": [
+    -1003.5,
+    10,
+    3.0
+   ],
+   "rotYDeg": -20,
+   "targetHeightMeters": 3.12
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Props/gothic_statue.glb",
+   "posMeters": [
+    -996.25,
+    10,
+    4.0
+   ],
+   "rotYDeg": 20,
+   "targetHeightMeters": 3.12
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Packs/KayKitDungeon/sword_shield_gold.gltf.glb",
+   "posMeters": [
+    -1002.0,
+    10,
+    3.5
+   ],
+   "rotYDeg": -180,
+   "targetHeightMeters": 1.25
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    -1.419,
+    4.0,
+    27.231
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -11.539,
+    8.0,
+    62.399
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    3.115,
+    0.0,
+    -1.453
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -7.961,
+    4.0,
+    26.659
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -31.219,
+    6.4,
+    34.887
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    -1004.5,
+    10,
+    -2.5
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -995.5,
+    10,
+    -2.5
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -1000.0,
+    10,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "Village Street",
+   "kind": "lights",
+   "opensBarrierIndex": 0,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      2.363,
+      0.0,
+      -0.0
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      -3.149,
+      0.0,
+      -1.146
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "wolf",
+      "spider",
+      "treant_thin"
+     ],
+     "posMeters": [
+      -0.218,
+      0.0,
+      0.467
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "spider",
+      "treant_thin",
+      "treant_stump"
+     ],
+     "posMeters": [
+      2.041,
+      0.0,
+      1.712
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "wolf",
+      "spider",
+      "treant_thin"
+     ],
+     "posMeters": [
+      -2.624,
+      0.0,
+      -0.463
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "spider",
+      "treant_thin",
+      "treant_stump"
+     ],
+     "posMeters": [
+      0.0,
+      0.0,
+      2.578
+     ]
+    }
+   ],
+   "clearMessage": "Village Street cleared! The gate to the Graveyard opens."
+  },
+  {
+   "index": 1,
+   "name": "The Graveyard",
+   "kind": "wells",
+   "opensBarrierIndex": 1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      0.966,
+      4.0,
+      33.695
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      -11.432,
+      4.0,
+      32.61
+     ]
+    }
+   ],
+   "wells": [
+    {
+     "posMeters": [
+      -0.401,
+      4.0,
+      36.625
+     ]
+    },
+    {
+     "posMeters": [
+      -10.595,
+      4.0,
+      35.733
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "spider",
+      "treant_thin",
+      "treant_stump"
+     ],
+     "posMeters": [
+      -5.269,
+      4.0,
+      33.567
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "treant_thin",
+      "treant_stump",
+      "wolf"
+     ],
+     "posMeters": [
+      -0.52,
+      4.0,
+      34.308
+     ]
+    }
+   ],
+   "clearMessage": "The Graveyard is quiet! The gate to the Forest opens."
+  },
+  {
+   "index": 2,
+   "name": "The Forest",
+   "kind": "guardians",
+   "opensBarrierIndex": 2,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      -10.733,
+      8.0,
+      65.697
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      -17.309,
+      8.0,
+      64.537
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Elder Fang",
+     "kind": "wolf",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      -13.522,
+      8.0,
+      67.368
+     ]
+    },
+    {
+     "name": "Briar Colossus",
+     "kind": "golem",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      -16.473,
+      8.0,
+      65.74
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "treant_thin",
+      "treant_stump",
+      "wolf"
+     ],
+     "posMeters": [
+      -14.059,
+      8.0,
+      65.337
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "treant_stump",
+      "wolf",
+      "spider"
+     ],
+     "posMeters": [
+      -11.555,
+      8.0,
+      65.955
+     ]
+    }
+   ],
+   "clearMessage": "The Forest is cleared! The gate to the Temple opens."
+  },
+  {
+   "index": 3,
+   "name": "The Temple",
+   "kind": "altar",
+   "opensBarrierIndex": -1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      -11.755,
+      8.0,
+      84.402
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "treant_stump",
+      "wolf",
+      "spider"
+     ],
+     "posMeters": [
+      -16.915,
+      8.0,
+      84.062
+     ]
+    }
+   ],
+   "clearMessage": "The Temple seal breaks! Janus awakens."
+  }
+ ],
+ "journey": {
+  "model": "Models/Journey/jungle_ruin.glb",
+  "walk": "Models/Journey/jungle_ruin_walk.glb",
+  "wider": 1.25,
+  "tint": [
+   0.605,
+   0.665,
+   0.59
+  ],
+  "fog": "#1c3a2a",
+  "fogDensity": 0.006,
+  "sun": "#fff0c8",
+  "sky": "#cfe6cc",
+  "glow": "#7dffa0",
+  "element": "Root",
+  "exposure": 0.35,
+  "arenaLight": 0,
+  "court": [
+   53.79,
+   266.47,
+   8.0
+  ],
+  "hide": null,
+  "stairs": [
+   [
+    98.96,
+    122.35,
+    98.05,
+    132.81,
+    4.0,
+    2.42
+   ]
+  ],
+  "lamps": [],
+  "gates": [
+   [
+    6.71,
+    14.39,
+    25.0,
+    13,
+    0.0
+   ],
+   [
+    19.15,
+    133.62,
+    5.0,
+    13,
+    4.0
+   ],
+   [
+    47.46,
+    223.09,
+    10.0,
+    13,
+    8.0
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_arena_throne_hall.glb",
+   "posMeters": [
+    -1000.0,
+    10,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.36,
+   "arena": true,
+   "wall": "stone"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    -36.861,
+    4.0,
+    35.381
+   ],
+   "toPosMeters": [
+    -1000.0,
+    10,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Blade Vault"
+  },
+  {
+   "posMeters": [
+    -997.0,
+    10,
+    2.25
+   ],
+   "toPosMeters": [
+    -35.771,
+    4.0,
+    38.258
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ]
+}

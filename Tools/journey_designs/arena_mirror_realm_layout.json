@@ -1,0 +1,2101 @@
+{
+ "arena": "arena_mirror_realm",
+ "units": "metres, z up, turn in degrees about z",
+ "pieces": [
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_round_medium.glb",
+   "what": "walk",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "turn": 277.04,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_bridge.glb",
+   "what": "walk",
+   "position": [
+    -7.866,
+    21.613,
+    0.0
+   ],
+   "turn": 110.0,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_pillar_platform.glb",
+   "what": "walk",
+   "position": [
+    -14.023,
+    38.527,
+    0.0
+   ],
+   "turn": 81.88,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_stairs.glb",
+   "what": "walk",
+   "position": [
+    -11.331,
+    53.792,
+    0.0
+   ],
+   "turn": 80.0,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_round_large.glb",
+   "what": "walk",
+   "position": [
+    -5.948,
+    84.321,
+    4.0
+   ],
+   "turn": 353.19,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_bridge.glb",
+   "what": "walk",
+   "position": [
+    -20.106,
+    114.682,
+    4.0
+   ],
+   "turn": 115.0,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_pillar_platform.glb",
+   "what": "walk",
+   "position": [
+    -27.713,
+    130.996,
+    4.0
+   ],
+   "turn": 8.87,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_stairs.glb",
+   "what": "walk",
+   "position": [
+    -26.362,
+    146.437,
+    4.0
+   ],
+   "turn": 85.0,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_two_level.glb",
+   "what": "walk",
+   "position": [
+    -24.009,
+    173.334,
+    8.0
+   ],
+   "turn": 190.0,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_bridge.glb",
+   "what": "walk",
+   "position": [
+    -36.476,
+    200.07,
+    8.0
+   ],
+   "turn": 115.0,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_round_medium.glb",
+   "what": "walk",
+   "position": [
+    -46.196,
+    220.915,
+    8.0
+   ],
+   "turn": 287.66,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_stairs.glb",
+   "what": "walk",
+   "position": [
+    -44.41,
+    241.337,
+    8.0
+   ],
+   "turn": 85.0,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_pillar_platform.glb",
+   "what": "walk",
+   "position": [
+    -43.059,
+    256.778,
+    12.0
+   ],
+   "turn": 253.55,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_bridge.glb",
+   "what": "walk",
+   "position": [
+    -47.718,
+    274.165,
+    12.0
+   ],
+   "turn": 105.0,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Roblox\\imports\\media\\arenas\\arena_mirror_realm.glb",
+   "what": "arena",
+   "position": [
+    -56.309,
+    302.729,
+    10.295
+   ],
+   "turn": 115.0,
+   "scale": 53.2898,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Roblox\\imports\\batch\\under_crystal_ice.glb",
+   "what": "arena underside",
+   "position": [
+    -56.309,
+    302.729,
+    10.295
+   ],
+   "turn": 115.0,
+   "scale": 53.2898,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_stepping_stone.glb",
+   "what": "walk",
+   "position": [
+    -32.144,
+    88.94,
+    4.0
+   ],
+   "turn": 228.3,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_stepping_stone.glb",
+   "what": "walk",
+   "position": [
+    -40.613,
+    90.433,
+    4.0
+   ],
+   "turn": 74.08,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_stepping_stone.glb",
+   "what": "walk",
+   "position": [
+    -49.083,
+    91.927,
+    4.0
+   ],
+   "turn": 71.73,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_two_level.glb",
+   "what": "walk",
+   "position": [
+    -71.832,
+    95.938,
+    4.0
+   ],
+   "turn": 350.0,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "causeway (made in the level file)",
+   "what": "walk",
+   "position": [
+    -47.847,
+    274.648,
+    12.0
+   ],
+   "turn": 105.0,
+   "length": 28.67,
+   "highest": 0.55
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -0.749,
+    -6.639,
+    -5.839
+   ],
+   "scale": 2.619,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -0.779,
+    5.82,
+    -7.779
+   ],
+   "scale": 2.179,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -5.072,
+    2.154,
+    -5.245
+   ],
+   "scale": 1.737,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    3.14,
+    -8.769,
+    -3.216
+   ],
+   "scale": 2.039,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -5.466,
+    -3.216,
+    -7.387
+   ],
+   "scale": 2.09,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -0.649,
+    7.08,
+    -6.304
+   ],
+   "scale": 1.763,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    8.277,
+    6.538,
+    -2.903
+   ],
+   "scale": 1.67,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -7.424,
+    -4.443,
+    -4.536
+   ],
+   "scale": 2.163,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -16.176,
+    43.876,
+    -24.6
+   ],
+   "scale": 1.375,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -16.313,
+    41.944,
+    -24.595
+   ],
+   "scale": 1.926,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -15.644,
+    36.883,
+    -24.59
+   ],
+   "scale": 1.669,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -12.392,
+    36.804,
+    -24.596
+   ],
+   "scale": 1.741,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -11.447,
+    41.937,
+    -24.598
+   ],
+   "scale": 1.35,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -12.771,
+    37.091,
+    -24.596
+   ],
+   "scale": 1.779,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -0.603,
+    98.9,
+    -3.509
+   ],
+   "scale": 1.812,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    0.332,
+    86.847,
+    -9.573
+   ],
+   "scale": 2.337,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -11.177,
+    68.741,
+    -2.688
+   ],
+   "scale": 2.35,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    7.645,
+    85.315,
+    -3.144
+   ],
+   "scale": 2.806,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    0.008,
+    67.826,
+    -2.368
+   ],
+   "scale": 2.37,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -4.677,
+    100.673,
+    -4.583
+   ],
+   "scale": 2.627,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -13.842,
+    78.171,
+    -10.836
+   ],
+   "scale": 2.23,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -12.023,
+    82.92,
+    -10.503
+   ],
+   "scale": 1.586,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    7.097,
+    81.83,
+    -5.335
+   ],
+   "scale": 1.771,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -19.382,
+    97.569,
+    -0.752
+   ],
+   "scale": 2.405,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -17.817,
+    89.209,
+    -4.281
+   ],
+   "scale": 1.833,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -30.653,
+    126.944,
+    -20.192
+   ],
+   "scale": 2.064,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -32.455,
+    129.568,
+    -18.819
+   ],
+   "scale": 1.928,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -33.371,
+    129.222,
+    0.96
+   ],
+   "scale": 1.709,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -26.951,
+    126.018,
+    -20.597
+   ],
+   "scale": 1.139,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -21.869,
+    128.551,
+    -20.599
+   ],
+   "scale": 1.773,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -22.544,
+    132.419,
+    -20.598
+   ],
+   "scale": 1.561,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -32.001,
+    161.132,
+    1.724
+   ],
+   "scale": 2.718,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -22.251,
+    180.154,
+    -2.796
+   ],
+   "scale": 2.033,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -37.129,
+    175.915,
+    0.551
+   ],
+   "scale": 2.846,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -27.693,
+    182.998,
+    0.994
+   ],
+   "scale": 2.148,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -34.867,
+    173.452,
+    0.946
+   ],
+   "scale": 1.758,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -18.531,
+    174.537,
+    -4.513
+   ],
+   "scale": 2.458,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -12.873,
+    179.13,
+    1.932
+   ],
+   "scale": 1.672,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -29.222,
+    168.021,
+    -3.507
+   ],
+   "scale": 1.571,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -24.85,
+    183.673,
+    1.557
+   ],
+   "scale": 2.415,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -30.001,
+    166.168,
+    -2.078
+   ],
+   "scale": 2.095,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -45.473,
+    213.978,
+    3.32
+   ],
+   "scale": 2.294,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -48.194,
+    223.456,
+    -1.311
+   ],
+   "scale": 2.319,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -50.084,
+    225.988,
+    -1.006
+   ],
+   "scale": 2.592,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -47.437,
+    226.101,
+    0.752
+   ],
+   "scale": 2.717,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -48.506,
+    217.313,
+    -0.795
+   ],
+   "scale": 2.125,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -51.064,
+    218.327,
+    -0.35
+   ],
+   "scale": 2.144,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -44.141,
+    216.332,
+    0.888
+   ],
+   "scale": 1.908,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -41.478,
+    216.682,
+    6.067
+   ],
+   "scale": 2.223,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -41.403,
+    257.916,
+    -12.59
+   ],
+   "scale": 1.993,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -43.325,
+    251.911,
+    -12.599
+   ],
+   "scale": 1.515,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -45.184,
+    254.011,
+    -12.597
+   ],
+   "scale": 1.174,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -39.964,
+    254.311,
+    -12.596
+   ],
+   "scale": 1.879,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -47.234,
+    259.668,
+    -12.596
+   ],
+   "scale": 1.399,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -46.9,
+    254.865,
+    -12.598
+   ],
+   "scale": 1.201,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -57.879,
+    91.44,
+    -1.458
+   ],
+   "scale": 2.357,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -66.033,
+    94.454,
+    -8.277
+   ],
+   "scale": 2.282,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -63.684,
+    82.883,
+    0.719
+   ],
+   "scale": 2.605,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -68.859,
+    110.884,
+    -1.912
+   ],
+   "scale": 2.669,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -71.202,
+    106.845,
+    -2.48
+   ],
+   "scale": 2.46,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -71.788,
+    104.643,
+    -7.984
+   ],
+   "scale": 1.69,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -66.613,
+    86.829,
+    -6.413
+   ],
+   "scale": 2.854,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -64.937,
+    98.559,
+    -6.691
+   ],
+   "scale": 2.188,
+   "upside_down": true
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -86.407,
+    98.591,
+    -0.639
+   ],
+   "scale": 2.389,
+   "upside_down": true
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_shards.glb",
+   "what": "scenery",
+   "position": [
+    -6.762,
+    -7.024,
+    0.0
+   ],
+   "turn": 260.83,
+   "scale": 1.2,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -6.042,
+    -9.522,
+    0.0
+   ],
+   "scale": 1.099,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_crystal_outcrop.glb",
+   "what": "scenery",
+   "position": [
+    9.665,
+    1.284,
+    0.0
+   ],
+   "turn": 33.91,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    10.657,
+    3.687,
+    0.0
+   ],
+   "scale": 1.269,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_wall.glb",
+   "what": "scenery",
+   "position": [
+    7.979,
+    5.603,
+    0.0
+   ],
+   "turn": 68.71,
+   "scale": 0.6,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    7.749,
+    8.193,
+    0.0
+   ],
+   "scale": 0.949,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -19.402,
+    38.057,
+    0.0
+   ],
+   "scale": 1.1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_shards.glb",
+   "what": "scenery",
+   "position": [
+    11.806,
+    86.897,
+    4.0
+   ],
+   "turn": 48.17,
+   "scale": 1.2,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    12.769,
+    89.312,
+    4.0
+   ],
+   "scale": 0.821,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_snowy_boulder.glb",
+   "what": "scenery",
+   "position": [
+    6.237,
+    97.487,
+    4.0
+   ],
+   "turn": 7.96,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    5.468,
+    99.971,
+    4.0
+   ],
+   "scale": 1.278,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_wall.glb",
+   "what": "scenery",
+   "position": [
+    8.111,
+    95.464,
+    4.0
+   ],
+   "turn": 37.11,
+   "scale": 0.6,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    7.731,
+    98.037,
+    4.0
+   ],
+   "scale": 1.19,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_crystal_outcrop.glb",
+   "what": "scenery",
+   "position": [
+    5.377,
+    70.408,
+    4.0
+   ],
+   "turn": 305.5,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    7.944,
+    70.821,
+    4.0
+   ],
+   "scale": 0.894,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_snowy_boulder.glb",
+   "what": "scenery",
+   "position": [
+    5.632,
+    70.619,
+    4.0
+   ],
+   "turn": 322.5,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    8.191,
+    71.08,
+    4.0
+   ],
+   "scale": 0.943,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -33.037,
+    131.898,
+    4.0
+   ],
+   "scale": 1.1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_shards.glb",
+   "what": "scenery",
+   "position": [
+    -18.841,
+    175.215,
+    10.4
+   ],
+   "turn": 0,
+   "scale": 0.7,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_shards.glb",
+   "what": "scenery",
+   "position": [
+    -28.222,
+    176.869,
+    10.4
+   ],
+   "turn": 120,
+   "scale": 0.7,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_shards.glb",
+   "what": "scenery",
+   "position": [
+    -24.964,
+    167.918,
+    10.4
+   ],
+   "turn": 240,
+   "scale": 0.7,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -24.009,
+    173.334,
+    10.4
+   ],
+   "scale": 2.6,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_wall.glb",
+   "what": "scenery",
+   "position": [
+    -36.45,
+    220.633,
+    8.0
+   ],
+   "turn": 380.65,
+   "scale": 0.6,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -35.086,
+    222.846,
+    8.0
+   ],
+   "scale": 1.018,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_snowy_boulder.glb",
+   "what": "scenery",
+   "position": [
+    -55.946,
+    220.894,
+    8.0
+   ],
+   "turn": 152.18,
+   "scale": 1,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -57.241,
+    218.639,
+    8.0
+   ],
+   "scale": 1.227,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_shards.glb",
+   "what": "scenery",
+   "position": [
+    -50.17,
+    212.012,
+    8.0
+   ],
+   "turn": 222.05,
+   "scale": 1.2,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -48.644,
+    209.907,
+    8.0
+   ],
+   "scale": 1.38,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -38.477,
+    259.637,
+    12.0
+   ],
+   "scale": 1.1,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_arch.glb",
+   "what": "scenery",
+   "position": [
+    -13.767,
+    101.088,
+    4.0
+   ],
+   "turn": 25.0,
+   "scale": 1.25,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_spire_tall.glb",
+   "what": "scenery",
+   "position": [
+    -0.901,
+    103.157,
+    4.0
+   ],
+   "turn": 157.74,
+   "scale": 1.5,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    0.461,
+    105.83,
+    4.0
+   ],
+   "scale": 1.8,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_spire_tall.glb",
+   "what": "scenery",
+   "position": [
+    -23.621,
+    92.562,
+    4.0
+   ],
+   "turn": 265.54,
+   "scale": 1.5,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -26.544,
+    93.237,
+    4.0
+   ],
+   "scale": 1.8,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -71.832,
+    95.938,
+    6.4
+   ],
+   "scale": 3.2,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_shards.glb",
+   "what": "scenery",
+   "position": [
+    -66.853,
+    100.116,
+    2.4
+   ],
+   "turn": 0,
+   "scale": 0.7,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_shards.glb",
+   "what": "scenery",
+   "position": [
+    -77.94,
+    98.161,
+    2.4
+   ],
+   "turn": 120,
+   "scale": 0.7,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_shards.glb",
+   "what": "scenery",
+   "position": [
+    -70.703,
+    89.537,
+    2.4
+   ],
+   "turn": 240,
+   "scale": 0.7,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    36.946,
+    161.565,
+    -42.074
+   ],
+   "turn": 211.05,
+   "scale": 5.0679,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    36.946,
+    161.565,
+    31.41
+   ],
+   "turn": 56.58,
+   "scale": 6.3348,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    52.35,
+    46.556,
+    -50.09
+   ],
+   "turn": 335.48,
+   "scale": 6.1826,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    52.35,
+    46.556,
+    39.558
+   ],
+   "turn": 256.8,
+   "scale": 7.7283,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    -120.116,
+    184.816,
+    -38.778
+   ],
+   "turn": 170.18,
+   "scale": 6.4345,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    -120.116,
+    184.816,
+    54.522
+   ],
+   "turn": 171.31,
+   "scale": 8.0431,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    62.5,
+    9.495,
+    -38.225
+   ],
+   "turn": 305.01,
+   "scale": 5.1674,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    62.5,
+    9.495,
+    36.702
+   ],
+   "turn": 65.71,
+   "scale": 6.4592,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    -38.934,
+    -38.892,
+    -38.659
+   ],
+   "turn": 21.35,
+   "scale": 5.9015,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    -38.934,
+    -38.892,
+    46.913
+   ],
+   "turn": 92.96,
+   "scale": 7.3769,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    44.845,
+    208.59,
+    -36.544
+   ],
+   "turn": 293.11,
+   "scale": 6.0599,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    44.845,
+    208.59,
+    51.325
+   ],
+   "turn": 22.52,
+   "scale": 7.5749,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    -125.518,
+    290.155,
+    -45.935
+   ],
+   "turn": 124.85,
+   "scale": 4.7784,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    -125.518,
+    290.155,
+    23.352
+   ],
+   "turn": 338.55,
+   "scale": 5.973,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    -121.316,
+    140.072,
+    -43.349
+   ],
+   "turn": 118.16,
+   "scale": 6.2568,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    -121.316,
+    140.072,
+    47.375
+   ],
+   "turn": 36.3,
+   "scale": 7.821,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    2.862,
+    372.783,
+    -51.317
+   ],
+   "turn": 262.51,
+   "scale": 6.5278,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    2.862,
+    372.783,
+    43.336
+   ],
+   "turn": 180.01,
+   "scale": 8.1597,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    9.326,
+    268.973,
+    -37.032
+   ],
+   "turn": 254.86,
+   "scale": 4.8278,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    9.326,
+    268.973,
+    32.972
+   ],
+   "turn": 87.2,
+   "scale": 6.0348,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    -59.117,
+    -2.815,
+    -50.714
+   ],
+   "turn": 4.78,
+   "scale": 6.2297,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    -59.117,
+    -2.815,
+    39.617
+   ],
+   "turn": 263.44,
+   "scale": 7.7871,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    -92.363,
+    213.569,
+    -36.3
+   ],
+   "turn": 43.85,
+   "scale": 6.1772,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    -92.363,
+    213.569,
+    53.269
+   ],
+   "turn": 177.56,
+   "scale": 7.7215,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    58.037,
+    -31.157,
+    -48.146
+   ],
+   "turn": 289.69,
+   "scale": 5.4037,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    58.037,
+    -31.157,
+    30.208
+   ],
+   "turn": 228.88,
+   "scale": 6.7546,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\cave_column.glb",
+   "what": "scenery",
+   "position": [
+    81.856,
+    71.589,
+    -42.75
+   ],
+   "turn": 180.2,
+   "scale": 5.623,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_boulder_large.glb",
+   "what": "scenery",
+   "position": [
+    81.856,
+    71.589,
+    38.784
+   ],
+   "turn": 233.26,
+   "scale": 7.0288,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_hanging_rock.glb",
+   "what": "scenery",
+   "position": [
+    -49.981,
+    13.703,
+    62.402
+   ],
+   "turn": 323.8,
+   "scale": 3.3387,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_hanging_rock.glb",
+   "what": "scenery",
+   "position": [
+    -95.327,
+    337.14,
+    64.495
+   ],
+   "turn": 31.19,
+   "scale": 3.4277,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_hanging_rock.glb",
+   "what": "scenery",
+   "position": [
+    -17.475,
+    -51.858,
+    71.955
+   ],
+   "turn": 213.22,
+   "scale": 3.3873,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_hanging_rock.glb",
+   "what": "scenery",
+   "position": [
+    -0.387,
+    -26.569,
+    58.473
+   ],
+   "turn": 291.4,
+   "scale": 3.2278,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_hanging_rock.glb",
+   "what": "scenery",
+   "position": [
+    2.069,
+    89.017,
+    56.368
+   ],
+   "turn": 226.39,
+   "scale": 3.3628,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_hanging_rock.glb",
+   "what": "scenery",
+   "position": [
+    -33.144,
+    58.006,
+    69.63
+   ],
+   "turn": 302.48,
+   "scale": 3.204,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_hanging_rock.glb",
+   "what": "scenery",
+   "position": [
+    -57.639,
+    114.316,
+    67.622
+   ],
+   "turn": 140.19,
+   "scale": 4.7228,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_hanging_rock.glb",
+   "what": "scenery",
+   "position": [
+    6.012,
+    258.708,
+    63.237
+   ],
+   "turn": 155.58,
+   "scale": 3.9779,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_hanging_rock.glb",
+   "what": "scenery",
+   "position": [
+    -50.873,
+    30.693,
+    56.304
+   ],
+   "turn": 195.5,
+   "scale": 3.8687,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Rocks\\glb\\rock_hanging_rock.glb",
+   "what": "scenery",
+   "position": [
+    -34.964,
+    290.018,
+    68.986
+   ],
+   "turn": 224.52,
+   "scale": 3.7088,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_stepping_stone.glb",
+   "what": "scenery",
+   "position": [
+    -78.633,
+    149.426,
+    21.024
+   ],
+   "turn": 4.25,
+   "scale": 1.4576,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_crystal_outcrop.glb",
+   "what": "scenery",
+   "position": [
+    -78.633,
+    149.426,
+    21.024
+   ],
+   "turn": 245.67,
+   "scale": 1.4576,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -76.633,
+    150.426,
+    21.024
+   ],
+   "scale": 2.332,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_stepping_stone.glb",
+   "what": "scenery",
+   "position": [
+    75.255,
+    233.247,
+    -11.989
+   ],
+   "turn": 213.0,
+   "scale": 1.4833,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_crystal_outcrop.glb",
+   "what": "scenery",
+   "position": [
+    75.255,
+    233.247,
+    -11.989
+   ],
+   "turn": 122.63,
+   "scale": 1.4833,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    77.255,
+    234.247,
+    -11.989
+   ],
+   "scale": 2.373,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_round_medium.glb",
+   "what": "scenery",
+   "position": [
+    30.606,
+    307.32,
+    -3.43
+   ],
+   "turn": 212.13,
+   "scale": 0.8998,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_wall.glb",
+   "what": "scenery",
+   "position": [
+    30.606,
+    307.32,
+    -3.43
+   ],
+   "turn": 336.58,
+   "scale": 0.8998,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    32.606,
+    308.32,
+    -3.43
+   ],
+   "scale": 1.44,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_round_medium.glb",
+   "what": "scenery",
+   "position": [
+    77.966,
+    133.4,
+    8.391
+   ],
+   "turn": 51.5,
+   "scale": 1.4618,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_shards.glb",
+   "what": "scenery",
+   "position": [
+    77.966,
+    133.4,
+    8.391
+   ],
+   "turn": 178.35,
+   "scale": 1.4618,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    79.966,
+    134.4,
+    8.391
+   ],
+   "scale": 2.339,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_round_medium.glb",
+   "what": "scenery",
+   "position": [
+    -61.046,
+    52.741,
+    3.804
+   ],
+   "turn": 357.99,
+   "scale": 1.1125,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_shards.glb",
+   "what": "scenery",
+   "position": [
+    -61.046,
+    52.741,
+    3.804
+   ],
+   "turn": 326.77,
+   "scale": 1.1125,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -59.046,
+    53.741,
+    3.804
+   ],
+   "scale": 1.78,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_round_medium.glb",
+   "what": "scenery",
+   "position": [
+    -91.528,
+    35.112,
+    18.729
+   ],
+   "turn": 53.36,
+   "scale": 1.4967,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_wall.glb",
+   "what": "scenery",
+   "position": [
+    -91.528,
+    35.112,
+    18.729
+   ],
+   "turn": 22.27,
+   "scale": 1.4967,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -89.528,
+    36.112,
+    18.729
+   ],
+   "scale": 2.395,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Scenery\\glb\\platform_round_medium.glb",
+   "what": "scenery",
+   "position": [
+    -123.607,
+    71.012,
+    -4.282
+   ],
+   "turn": 313.48,
+   "scale": 1.0453,
+   "upside_down": false
+  },
+  {
+   "file": "C:\\CassAI_Lab\\Eternius-Terrain\\glb\\terrain_ice_wall.glb",
+   "what": "scenery",
+   "position": [
+    -123.607,
+    71.012,
+    -4.282
+   ],
+   "turn": 353.77,
+   "scale": 1.0453,
+   "upside_down": false
+  },
+  {
+   "file": "crystal",
+   "what": "crystal",
+   "position": [
+    -121.607,
+    72.012,
+    -4.282
+   ],
+   "scale": 1.673,
+   "upside_down": false
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "levelNumber": 20,
+ "id": "raven",
+ "placeName": "The Archive of Whispers",
+ "gateTitle": "Feathers Wait",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "slate",
+  "edge": "canyon",
+  "sky": "canyon",
+  "weather": "pages",
+  "flora": "ferns",
+  "landmark": null,
+  "banner": "#8f6bd0",
+  "torches": false,
+  "low": "#181428",
+  "high": "#3b3256",
+  "path": "#463d60",
+  "moss": "#304840",
+  "fog": "#120e28",
+  "fogDensity": 0.00055,
+  "sun": "#d8d4ff",
+  "sunInt": 1.3,
+  "hemiSky": "#584c8c",
+  "hemiGround": "#16122c",
+  "sunDir": [
+   -800,
+   2100,
+   -900
+  ]
+ },
+ "colors": {
+  "colour": "#ffcf8a",
+  "dark": "#5c4a9e",
+  "mist": [
+   "#07060f",
+   "#2b1d4d",
+   "#8f6bd0"
+  ],
+  "note": 42
+ },
+ "terrain": {
+  "worldSizeMeters": 106.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 36.0
+ },
+ "start": {
+  "posMeters": [
+   0.0,
+   0,
+   -23.0
+  ],
+  "yawDeg": 0
+ },
+ "bossCourt": {
+  "posMeters": [
+   0.0,
+   0,
+   6.0
+  ],
+  "radiusMeters": 6
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    0.0,
+    0,
+    -23.0
+   ],
+   [
+    0.0,
+    0,
+    -14.0
+   ]
+  ],
+  [
+   [
+    0.0,
+    0,
+    -14.0
+   ],
+   [
+    0.0,
+    0,
+    0.0
+   ]
+  ],
+  [
+   [
+    0.0,
+    0,
+    0.0
+   ],
+   [
+    0.0,
+    0,
+    6.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    11.5,
+    0,
+    -1.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -11.5,
+    0,
+    -1.0
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "Keepers of the Archive",
+   "kind": "guardians",
+   "opensBarrierIndex": -1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "holdCircle": null,
+   "packs": [],
+   "clearMessage": "The feathers gather.",
+   "guardians": [
+    {
+     "name": "First Archivist",
+     "kind": "seer",
+     "body": "seer",
+     "tint": null,
+     "hpMult": 4.0,
+     "sizeMult": 2.0,
+     "power": null,
+     "posMeters": [
+      5.0,
+      0,
+      3.5
+     ]
+    },
+    {
+     "name": "Silent Keeper",
+     "kind": "seer",
+     "body": "seer",
+     "tint": null,
+     "hpMult": 4.0,
+     "sizeMult": 2.0,
+     "power": null,
+     "posMeters": [
+      -5.0,
+      0,
+      3.5
+     ]
+    }
+   ]
+  }
+ ],
+ "cave": {
+  "radius": 30.0,
+  "style": "archive",
+  "entryWidth": 5.0,
+  "entryLength": 20.0
+ }
+}

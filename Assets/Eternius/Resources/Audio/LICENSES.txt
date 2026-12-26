@@ -1,0 +1,43 @@
+Eternius Audio Asset Licences
+=============================
+
+All audio files under Assets/Eternius/Resources/Audio/ are sourced from free CC0 packs in C:\CassAI_Lab\Eternius-Asset-Packs:
+
+1. Music-JRPGBattle
+   - File: Music/jrpg_battle_loop.mp3
+   - Licence: CC0 1.0 (per pack source page; noted in STATUS_FROM_CLAUDE.md).
+
+2. Sounds-RPGPack
+   - Files:
+     - SFX/Combat/magic1.wav, spell.wav, swing.wav, swing2.wav, swing3.wav
+     - SFX/Combat/armor_hurt.wav, cloth_hurt.wav
+     - SFX/Combat/boss_roar1.wav, boss_roar2.wav, boss_roar3.wav
+     - SFX/Combat/pickup_coin1.wav, pickup_coin2.wav
+     - SFX/Combat/gate_open.wav, victory.wav, defeat.wav
+     - SFX/UI/interface1.wav
+   - Licence: CC0 1.0 (no licence file inside zip; OpenGameArt source page lists CC0, noted in STATUS_FROM_CLAUDE.md).
+
+3. Sounds-Kenney-RPG
+   - Files:
+     - SFX/Combat/knifeSlice.ogg, chop.ogg, handleCoins.ogg, doorOpen.ogg
+     - SFX/UI/bookOpen.ogg, bookClose.ogg, bookFlip1.ogg, metalClick.ogg, metalLatch.ogg
+   - Creator: Kenney Vleugels (www.kenney.nl)
+   - Licence: CC0 1.0 (Public Domain) — verified inside Sounds-Kenney-RPG.zip (license.txt).
+
+4. UI-Kenney
+   - Files:
+     - SFX/UI/tap-a.ogg, click-a.ogg, click-b.ogg, switch-a.ogg, switch-b.ogg
+   - Creator: Kenney (www.kenney.nl)
+   - Licence: CC0 1.0 (Public Domain) — verified inside UI-Kenney.zip (License.txt).
+
+Additional World Audio SFX (added for footsteps, clashes & monster voices):
+- Sounds-Kenney-RPG (CC0 1.0, Kenney):
+  - SFX/Footsteps/footstep00.ogg .. footstep07.ogg
+  - SFX/Combat/chest_creak1.ogg, chest_creak2.ogg
+- Sounds-RPGPack (CC0 1.0, OpenGameArt):
+  - SFX/Combat/sword_draw1.wav, sword_draw2.wav, metal_clash.wav
+  - SFX/Monsters/monster_aggro1.wav, monster_aggro2.wav, monster_die.wav
+  - SFX/Monsters/wolf_howl.wav, spider_bite.wav, ogre_grunt.wav, shade_wail.wav, shade_die.wav
+
+Potion SFX (Sounds-RPGPack, CC0 1.0 OpenGameArt):
+  - SFX/Items/bottle.wav, bubble.wav, bubble2.wav

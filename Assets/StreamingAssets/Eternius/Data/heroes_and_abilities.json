@@ -1,0 +1,1654 @@
+{
+  "maxLevel": 99,
+  "baseLives": 5,
+  "hpPerLife": 20,
+  "abilityUnlockLevels": [
+    1,
+    3,
+    6,
+    8
+  ],
+  "abilityUpgradeLevels": [
+    10,
+    13,
+    16,
+    18
+  ],
+  "abilitySlots": [
+    "Q",
+    "E",
+    "R",
+    "C (Borrowed)"
+  ],
+  "xpCurve": [
+    {
+      "level": 1,
+      "xpToNextLevel": 215,
+      "cumulativeXpToReach": 0
+    },
+    {
+      "level": 2,
+      "xpToNextLevel": 290,
+      "cumulativeXpToReach": 215
+    },
+    {
+      "level": 3,
+      "xpToNextLevel": 365,
+      "cumulativeXpToReach": 505
+    },
+    {
+      "level": 4,
+      "xpToNextLevel": 440,
+      "cumulativeXpToReach": 870
+    },
+    {
+      "level": 5,
+      "xpToNextLevel": 515,
+      "cumulativeXpToReach": 1310
+    },
+    {
+      "level": 6,
+      "xpToNextLevel": 590,
+      "cumulativeXpToReach": 1825
+    },
+    {
+      "level": 7,
+      "xpToNextLevel": 665,
+      "cumulativeXpToReach": 2415
+    },
+    {
+      "level": 8,
+      "xpToNextLevel": 740,
+      "cumulativeXpToReach": 3080
+    },
+    {
+      "level": 9,
+      "xpToNextLevel": 815,
+      "cumulativeXpToReach": 3820
+    },
+    {
+      "level": 10,
+      "xpToNextLevel": 890,
+      "cumulativeXpToReach": 4635
+    },
+    {
+      "level": 11,
+      "xpToNextLevel": 965,
+      "cumulativeXpToReach": 5525
+    },
+    {
+      "level": 12,
+      "xpToNextLevel": 1040,
+      "cumulativeXpToReach": 6490
+    },
+    {
+      "level": 13,
+      "xpToNextLevel": 1115,
+      "cumulativeXpToReach": 7530
+    },
+    {
+      "level": 14,
+      "xpToNextLevel": 1190,
+      "cumulativeXpToReach": 8645
+    },
+    {
+      "level": 15,
+      "xpToNextLevel": 1265,
+      "cumulativeXpToReach": 9835
+    },
+    {
+      "level": 16,
+      "xpToNextLevel": 1340,
+      "cumulativeXpToReach": 11100
+    },
+    {
+      "level": 17,
+      "xpToNextLevel": 1415,
+      "cumulativeXpToReach": 12440
+    },
+    {
+      "level": 18,
+      "xpToNextLevel": 1490,
+      "cumulativeXpToReach": 13855
+    },
+    {
+      "level": 19,
+      "xpToNextLevel": 1565,
+      "cumulativeXpToReach": 15345
+    },
+    {
+      "level": 20,
+      "xpToNextLevel": 0,
+      "cumulativeXpToReach": 16910
+    }
+  ],
+  "transformations": {
+    "key": "T",
+    "durationSeconds": 20,
+    "cooldownSeconds": 25,
+    "forms": [
+      {
+        "id": "light",
+        "name": "Light form",
+        "level": 3,
+        "colour": "#ffd36a",
+        "damage": 1.3,
+        "speed": 1.2,
+        "shots": 0,
+        "heal": true,
+        "size": 1.08
+      },
+      {
+        "id": "dark",
+        "name": "Dark form",
+        "level": 6,
+        "colour": "#9a3cff",
+        "damage": 1.8,
+        "speed": 1.05,
+        "shots": 0,
+        "size": 1.14
+      },
+      {
+        "id": "ultimate",
+        "name": "Ultimate form",
+        "level": 10,
+        "colour": "#fff1c4",
+        "damage": 2.1,
+        "speed": 1.3,
+        "shots": 2,
+        "heal": true,
+        "size": 1.26
+      }
+    ]
+  },
+  "heroes": [
+    {
+      "id": "lilieth",
+      "displayName": "Lilieth",
+      "powerSummary": "Void orbs that seek",
+      "bonusLives": 0,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1,
+      "pitchOffset": 0,
+      "bodyStyle": "gown",
+      "colors": {
+        "colour": "#8f1fff",
+        "dark": "#8f5bff",
+        "mist": [
+          "#1a0b33",
+          "#53207a",
+          "#e07ad0"
+        ],
+        "note": 41
+      },
+      "attack": {
+        "count": 1,
+        "spread": 0,
+        "damage": 13,
+        "rate": 0.32,
+        "speed": 1300,
+        "range": 1500,
+        "size": 24,
+        "homing": 3.2
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Void Wave",
+          "kind": "nova",
+          "manaCost": 30,
+          "cooldownSec": 5,
+          "power": {
+            "look": "shadow",
+            "r": 620,
+            "damage": 52
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Veil",
+          "kind": "shield",
+          "manaCost": 35,
+          "cooldownSec": 10,
+          "power": {
+            "look": "shadow",
+            "t": 2.6
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "All-Devouring",
+          "kind": "vortex",
+          "manaCost": 80,
+          "cooldownSec": 20,
+          "power": {
+            "look": "shadow",
+            "r": 330,
+            "t": 5,
+            "damage": 42
+          }
+        }
+      ],
+      "skinnedModelPath": "Models/Characters/lilieth.glb",
+      "proceduralModelPath": "Models/Heroes_Procedural/lilieth.glb"
+    },
+    {
+      "id": "prime",
+      "displayName": "Lilieth Prime",
+      "powerSummary": "All fourteen as one",
+      "bonusLives": 2,
+      "speedMultiplier": 1.15,
+      "jumpMultiplier": 1.2,
+      "pitchOffset": 0,
+      "bodyStyle": "gown",
+      "colors": {
+        "colour": "#fff0c4",
+        "dark": "#b77bff",
+        "mist": [
+          "#1a0b33",
+          "#6a3a8f",
+          "#ffe0a0"
+        ],
+        "note": 53
+      },
+      "attack": {
+        "count": 5,
+        "spread": 0.9,
+        "damage": 7,
+        "rate": 0.28,
+        "speed": 1300,
+        "range": 1500,
+        "size": 24,
+        "homing": 5,
+        "colours": [
+          "#ff5a6e",
+          "#ffb14a",
+          "#fff27a",
+          "#6dff9d",
+          "#6fb8ff"
+        ]
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Prism Ring",
+          "kind": "orbit",
+          "manaCost": 30,
+          "cooldownSec": 6,
+          "power": {
+            "look": "rainbow",
+            "n": 8,
+            "r": 250,
+            "t": 7,
+            "damage": 18
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Grace",
+          "kind": "zone",
+          "manaCost": 50,
+          "cooldownSec": 14,
+          "power": {
+            "look": "light",
+            "here": true,
+            "r": 340,
+            "t": 6,
+            "damage": 16,
+            "heal": 0.18
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "All Fourteen",
+          "kind": "summon",
+          "manaCost": 80,
+          "cooldownSec": 22,
+          "power": {
+            "look": "rainbow",
+            "n": 6,
+            "t": 9,
+            "damage": 8
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/prime.glb"
+    },
+    {
+      "id": "janus",
+      "displayName": "Janus",
+      "powerSummary": "Fires both ways",
+      "bonusLives": 0,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1,
+      "pitchOffset": 2,
+      "bodyStyle": "robe",
+      "colors": {
+        "colour": "#ffd257",
+        "dark": "#a86bff",
+        "mist": [
+          "#120a2e",
+          "#5a2a8c",
+          "#ffb840"
+        ],
+        "note": 45
+      },
+      "attack": {
+        "count": 2,
+        "spread": 6.2832,
+        "damage": 15,
+        "rate": 0.32,
+        "speed": 1300,
+        "range": 1500,
+        "size": 24
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Doorway",
+          "kind": "blink",
+          "manaCost": 25,
+          "cooldownSec": 4,
+          "power": {
+            "look": "light",
+            "d": 560,
+            "damage": 46
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Second Face",
+          "kind": "turret",
+          "manaCost": 40,
+          "cooldownSec": 12,
+          "power": {
+            "look": "light",
+            "r": 900,
+            "t": 10,
+            "damage": 13
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Turn Back Time",
+          "kind": "freeze",
+          "manaCost": 80,
+          "cooldownSec": 22,
+          "power": {
+            "look": "light",
+            "t": 5.5,
+            "n": 1
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/janus.glb"
+    },
+    {
+      "id": "jormungandr",
+      "displayName": "Jormungandr",
+      "powerSummary": "Huge piercing venom",
+      "bonusLives": 1,
+      "speedMultiplier": 0.95,
+      "jumpMultiplier": 1,
+      "pitchOffset": -5,
+      "bodyStyle": "serpent",
+      "colors": {
+        "colour": "#5dffb0",
+        "dark": "#3fdc1e",
+        "mist": [
+          "#03201c",
+          "#0c6b58",
+          "#a8ff5a"
+        ],
+        "note": 43
+      },
+      "attack": {
+        "count": 1,
+        "spread": 0,
+        "damage": 26,
+        "rate": 0.62,
+        "speed": 900,
+        "range": 1500,
+        "size": 62,
+        "pierce": true
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Tail Sweep",
+          "kind": "nova",
+          "manaCost": 30,
+          "cooldownSec": 5,
+          "power": {
+            "look": "venom",
+            "r": 560,
+            "damage": 62
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Venom Pool",
+          "kind": "zone",
+          "manaCost": 50,
+          "cooldownSec": 12,
+          "power": {
+            "look": "venom",
+            "r": 330,
+            "t": 7,
+            "damage": 19
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Venom Flood",
+          "kind": "volley",
+          "manaCost": 80,
+          "cooldownSec": 20,
+          "power": {
+            "look": "venom",
+            "count": 9,
+            "waves": 4,
+            "spread": 1.7,
+            "damage": 11,
+            "size": 48,
+            "speed": 900,
+            "pierce": true
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/jormungandr.glb"
+    },
+    {
+      "id": "anubis",
+      "displayName": "Anubis",
+      "powerSummary": "Heavy judgment",
+      "bonusLives": 0,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1,
+      "pitchOffset": -7,
+      "bodyStyle": "armour",
+      "colors": {
+        "colour": "#ffe27a",
+        "dark": "#a05cff",
+        "mist": [
+          "#141004",
+          "#6e5413",
+          "#3ad6d0"
+        ],
+        "note": 40
+      },
+      "attack": {
+        "count": 1,
+        "spread": 0,
+        "damage": 40,
+        "rate": 0.95,
+        "speed": 1500,
+        "range": 1500,
+        "size": 40
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Scales of Judgment",
+          "kind": "meteor",
+          "manaCost": 30,
+          "cooldownSec": 6,
+          "power": {
+            "look": "sand",
+            "r": 360,
+            "damage": 150
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Still the Heart",
+          "kind": "freeze",
+          "manaCost": 40,
+          "cooldownSec": 12,
+          "power": {
+            "look": "sand",
+            "t": 3
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Weigh the Soul",
+          "kind": "drain",
+          "manaCost": 80,
+          "cooldownSec": 20,
+          "power": {
+            "look": "sand",
+            "r": 520,
+            "t": 5,
+            "damage": 26,
+            "heal": 0.12
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/anubis.glb"
+    },
+    {
+      "id": "apep",
+      "displayName": "Apep",
+      "powerSummary": "Breath of fire",
+      "bonusLives": 0,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1,
+      "pitchOffset": -3,
+      "bodyStyle": "wyrm",
+      "colors": {
+        "colour": "#ff9a1f",
+        "dark": "#ff2a14",
+        "mist": [
+          "#100202",
+          "#2a0705",
+          "#ff6a2a"
+        ],
+        "note": 38
+      },
+      "attack": {
+        "count": 3,
+        "spread": 0.5,
+        "damage": 4.6,
+        "rate": 0.12,
+        "speed": 1000,
+        "range": 620,
+        "size": 32
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Fireball",
+          "kind": "volley",
+          "manaCost": 30,
+          "cooldownSec": 5,
+          "power": {
+            "look": "fire",
+            "count": 1,
+            "damage": 58,
+            "size": 80,
+            "speed": 1000,
+            "blast": 380
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Magma Wall",
+          "kind": "wall",
+          "manaCost": 35,
+          "cooldownSec": 8,
+          "power": {
+            "look": "fire",
+            "n": 8,
+            "r": 150,
+            "damage": 58
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Sun Eater",
+          "kind": "beam",
+          "manaCost": 80,
+          "cooldownSec": 20,
+          "power": {
+            "look": "fire",
+            "t": 3,
+            "damage": 110,
+            "fire": true
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/apep.glb"
+    },
+    {
+      "id": "raven",
+      "displayName": "Raven",
+      "powerSummary": "Feather fans, high jump",
+      "bonusLives": 0,
+      "speedMultiplier": 1.05,
+      "jumpMultiplier": 1.3,
+      "pitchOffset": 5,
+      "bodyStyle": "robe",
+      "colors": {
+        "colour": "#ffcf8a",
+        "dark": "#ff4058",
+        "mist": [
+          "#07060f",
+          "#2b1d4d",
+          "#8f6bd0"
+        ],
+        "note": 42
+      },
+      "attack": {
+        "count": 3,
+        "spread": 0.34,
+        "damage": 6.2,
+        "rate": 0.3,
+        "speed": 1500,
+        "range": 1500,
+        "size": 24
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Feather Storm",
+          "kind": "volley",
+          "manaCost": 30,
+          "cooldownSec": 5,
+          "power": {
+            "look": "feather",
+            "count": 18,
+            "spread": 6.2832,
+            "damage": 15,
+            "speed": 1500
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Vanish",
+          "kind": "shield",
+          "manaCost": 35,
+          "cooldownSec": 10,
+          "power": {
+            "look": "crow",
+            "t": 2.8
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Murder of Crows",
+          "kind": "vortex",
+          "manaCost": 80,
+          "cooldownSec": 22,
+          "power": {
+            "look": "crow",
+            "r": 300,
+            "t": 6,
+            "damage": 32
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/raven.glb"
+    },
+    {
+      "id": "ravana",
+      "displayName": "Ravana",
+      "powerSummary": "Ten shots all round",
+      "bonusLives": 1,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1,
+      "pitchOffset": -4,
+      "bodyStyle": "armour",
+      "colors": {
+        "colour": "#ffc93d",
+        "dark": "#ff5326",
+        "mist": [
+          "#1d0503",
+          "#7d1c0a",
+          "#ffab2e"
+        ],
+        "note": 45
+      },
+      "attack": {
+        "count": 10,
+        "spread": 6.2832,
+        "damage": 15,
+        "rate": 0.5,
+        "speed": 1300,
+        "range": 900,
+        "size": 24
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Ten Swords",
+          "kind": "orbit",
+          "manaCost": 30,
+          "cooldownSec": 7,
+          "power": {
+            "look": "steel",
+            "n": 10,
+            "r": 270,
+            "t": 8,
+            "damage": 20
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Ten Lives",
+          "kind": "heal",
+          "manaCost": 50,
+          "cooldownSec": 14,
+          "power": {
+            "look": "blood",
+            "n": 1.5
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Wrath",
+          "kind": "haste",
+          "manaCost": 80,
+          "cooldownSec": 22,
+          "power": {
+            "look": "blood",
+            "t": 8,
+            "k": 1.7
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/ravana.glb"
+    },
+    {
+      "id": "vali",
+      "displayName": "Vali",
+      "powerSummary": "Crushing sword wave",
+      "bonusLives": 0,
+      "speedMultiplier": 1.12,
+      "jumpMultiplier": 1,
+      "pitchOffset": -2,
+      "bodyStyle": "armour",
+      "colors": {
+        "colour": "#ff9d3c",
+        "dark": "#ff3b3b",
+        "mist": [
+          "#180804",
+          "#7a2c0c",
+          "#ffd06b"
+        ],
+        "note": 47
+      },
+      "attack": {
+        "count": 1,
+        "spread": 0,
+        "damage": 30,
+        "rate": 0.5,
+        "speed": 1400,
+        "range": 560,
+        "size": 70,
+        "pierce": true
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Cleaving Line",
+          "kind": "wall",
+          "manaCost": 30,
+          "cooldownSec": 5,
+          "power": {
+            "look": "steel",
+            "n": 7,
+            "r": 140,
+            "damage": 66
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Skyfall Leap",
+          "kind": "leap",
+          "manaCost": 30,
+          "cooldownSec": 7,
+          "power": {
+            "look": "steel",
+            "r": 420,
+            "damage": 90
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Berserk",
+          "kind": "haste",
+          "manaCost": 80,
+          "cooldownSec": 22,
+          "power": {
+            "look": "blood",
+            "t": 8,
+            "k": 1.75
+          }
+        }
+      ],
+      "skinnedModelPath": "Models/Characters/paladin.glb",
+      "proceduralModelPath": "Models/Heroes_Procedural/vali.glb"
+    },
+    {
+      "id": "vritra",
+      "displayName": "Vritra",
+      "powerSummary": "Lightning, very fast",
+      "bonusLives": 0,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1,
+      "pitchOffset": 7,
+      "bodyStyle": "dragon",
+      "colors": {
+        "colour": "#6fdcff",
+        "dark": "#5a7bff",
+        "mist": [
+          "#04101f",
+          "#164a7d",
+          "#a6f0ff"
+        ],
+        "note": 44
+      },
+      "attack": {
+        "count": 1,
+        "spread": 0,
+        "damage": 7.5,
+        "rate": 0.17,
+        "speed": 2600,
+        "range": 1500,
+        "size": 20,
+        "pierce": true
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Chain Lightning",
+          "kind": "chain",
+          "manaCost": 30,
+          "cooldownSec": 4,
+          "power": {
+            "look": "lightning",
+            "n": 7,
+            "damage": 34
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Storm Wings",
+          "kind": "haste",
+          "manaCost": 40,
+          "cooldownSec": 12,
+          "power": {
+            "look": "lightning",
+            "t": 4,
+            "k": 1.5
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Thunderhead",
+          "kind": "storm",
+          "manaCost": 80,
+          "cooldownSec": 20,
+          "power": {
+            "look": "lightning",
+            "n": 16,
+            "damage": 23,
+            "r": 230
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/vritra.glb"
+    },
+    {
+      "id": "iris",
+      "displayName": "Iris",
+      "powerSummary": "Rainbow of five",
+      "bonusLives": 0,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1.15,
+      "pitchOffset": 9,
+      "bodyStyle": "gown",
+      "colors": {
+        "colour": "#ffe9a8",
+        "dark": "#b45cff",
+        "mist": [
+          "#1a1030",
+          "#8a4a8f",
+          "#ffd7f0"
+        ],
+        "note": 50
+      },
+      "attack": {
+        "count": 5,
+        "spread": 0.6,
+        "damage": 5.5,
+        "rate": 0.36,
+        "speed": 1300,
+        "range": 1500,
+        "size": 24,
+        "colours": [
+          "#ff5a6e",
+          "#ffb14a",
+          "#fff27a",
+          "#6dff9d",
+          "#6fb8ff"
+        ]
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Rainbow Burst",
+          "kind": "volley",
+          "manaCost": 30,
+          "cooldownSec": 5,
+          "power": {
+            "look": "rainbow",
+            "count": 15,
+            "spread": 1.5,
+            "damage": 7,
+            "rainbow": true
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Halo of Colours",
+          "kind": "orbit",
+          "manaCost": 35,
+          "cooldownSec": 10,
+          "power": {
+            "look": "rainbow",
+            "n": 7,
+            "r": 220,
+            "t": 6,
+            "damage": 14
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Prism Ray",
+          "kind": "beam",
+          "manaCost": 80,
+          "cooldownSec": 20,
+          "power": {
+            "look": "rainbow",
+            "t": 2.8,
+            "damage": 118,
+            "rainbow": true
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/iris.glb"
+    },
+    {
+      "id": "iblis",
+      "displayName": "Iblis",
+      "powerSummary": "Exploding fire",
+      "bonusLives": 0,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1,
+      "pitchOffset": -6,
+      "bodyStyle": "armour",
+      "colors": {
+        "colour": "#e0ff55",
+        "dark": "#c04dff",
+        "mist": [
+          "#160616",
+          "#6a1f5e",
+          "#ff7a3c"
+        ],
+        "note": 39
+      },
+      "attack": {
+        "count": 1,
+        "spread": 0,
+        "damage": 27,
+        "rate": 0.68,
+        "speed": 1050,
+        "range": 1500,
+        "size": 38,
+        "blast": 330
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Falling Sun",
+          "kind": "meteor",
+          "manaCost": 30,
+          "cooldownSec": 6,
+          "power": {
+            "look": "fire",
+            "r": 380,
+            "damage": 170
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Into Smoke",
+          "kind": "blink",
+          "manaCost": 30,
+          "cooldownSec": 7,
+          "power": {
+            "look": "shadow",
+            "d": 600,
+            "damage": 30
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Ring of Hell",
+          "kind": "orbit",
+          "manaCost": 80,
+          "cooldownSec": 20,
+          "power": {
+            "look": "fire",
+            "n": 9,
+            "r": 300,
+            "t": 9,
+            "damage": 34
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/iblis.glb"
+    },
+    {
+      "id": "sigyn",
+      "displayName": "Sigyn",
+      "powerSummary": "Three more lives",
+      "bonusLives": 3,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1,
+      "pitchOffset": 4,
+      "bodyStyle": "gown",
+      "colors": {
+        "colour": "#ffdf9e",
+        "dark": "#ff5230",
+        "mist": [
+          "#141226",
+          "#4d5090",
+          "#ffd6a0"
+        ],
+        "note": 48
+      },
+      "attack": {
+        "count": 2,
+        "spread": 0.12,
+        "damage": 6.5,
+        "rate": 0.32,
+        "speed": 1300,
+        "range": 1500,
+        "size": 24
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Mercy Pool",
+          "kind": "zone",
+          "manaCost": 35,
+          "cooldownSec": 9,
+          "power": {
+            "look": "water",
+            "here": true,
+            "r": 320,
+            "t": 7,
+            "damage": 12,
+            "heal": 0.22
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Bowl of Mercy",
+          "kind": "shield",
+          "manaCost": 40,
+          "cooldownSec": 12,
+          "power": {
+            "look": "water",
+            "t": 3.4
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Tidal Devotion",
+          "kind": "wall",
+          "manaCost": 80,
+          "cooldownSec": 22,
+          "power": {
+            "look": "water",
+            "n": 10,
+            "r": 190,
+            "damage": 100
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/sigyn.glb"
+    },
+    {
+      "id": "set",
+      "displayName": "Set",
+      "powerSummary": "Fastest on the ground",
+      "bonusLives": 0,
+      "speedMultiplier": 1.35,
+      "jumpMultiplier": 1,
+      "pitchOffset": 1,
+      "bodyStyle": "armour",
+      "colors": {
+        "colour": "#ffbe45",
+        "dark": "#8f5bff",
+        "mist": [
+          "#1a0e04",
+          "#7d4a12",
+          "#38c6d6"
+        ],
+        "note": 41
+      },
+      "attack": {
+        "count": 2,
+        "spread": 0.1,
+        "damage": 6,
+        "rate": 0.28,
+        "speed": 1300,
+        "range": 1500,
+        "size": 24
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Sandstorm",
+          "kind": "vortex",
+          "manaCost": 30,
+          "cooldownSec": 7,
+          "power": {
+            "look": "sand",
+            "r": 320,
+            "t": 5,
+            "damage": 26
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Desert Wind",
+          "kind": "haste",
+          "manaCost": 40,
+          "cooldownSec": 12,
+          "power": {
+            "look": "sand",
+            "t": 4,
+            "k": 1.55
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Scorpion Obelisk",
+          "kind": "turret",
+          "manaCost": 80,
+          "cooldownSec": 20,
+          "power": {
+            "look": "sand",
+            "r": 1100,
+            "t": 12,
+            "damage": 34
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/set.glb"
+    },
+    {
+      "id": "horus",
+      "displayName": "Odin",
+      "powerSummary": "Sees and strikes far",
+      "bonusLives": 0,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1.2,
+      "pitchOffset": 8,
+      "bodyStyle": "armour",
+      "colors": {
+        "colour": "#9fd4ff",
+        "dark": "#ffb03a",
+        "mist": [
+          "#050d26",
+          "#20489a",
+          "#ffe08a"
+        ],
+        "note": 52
+      },
+      "attack": {
+        "count": 1,
+        "spread": 0,
+        "damage": 22,
+        "rate": 0.55,
+        "speed": 2100,
+        "range": 2300,
+        "size": 28,
+        "homing": 5
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Raven Dive",
+          "kind": "leap",
+          "manaCost": 25,
+          "cooldownSec": 5,
+          "power": {
+            "look": "light",
+            "r": 380,
+            "damage": 78
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "The Eye Opens",
+          "kind": "freeze",
+          "manaCost": 40,
+          "cooldownSec": 12,
+          "power": {
+            "look": "light",
+            "t": 3.2
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Spear of the Allfather",
+          "kind": "beam",
+          "manaCost": 80,
+          "cooldownSec": 20,
+          "power": {
+            "look": "light",
+            "t": 2.6,
+            "damage": 128
+          }
+        }
+      ],
+      "skinnedModelPath": "Models/Characters/odin.glb",
+      "proceduralModelPath": "Models/Heroes_Procedural/horus.glb"
+    },
+    {
+      "id": "morrigan",
+      "displayName": "Hecate",
+      "powerSummary": "Three seeking crows",
+      "bonusLives": 0,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1,
+      "pitchOffset": -1,
+      "bodyStyle": "gown",
+      "colors": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "attack": {
+        "count": 3,
+        "spread": 1.1,
+        "damage": 6.4,
+        "rate": 0.42,
+        "speed": 1000,
+        "range": 1500,
+        "size": 30,
+        "homing": 6
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Spirit Flock",
+          "kind": "volley",
+          "manaCost": 30,
+          "cooldownSec": 5,
+          "power": {
+            "look": "crow",
+            "count": 7,
+            "spread": 2.4,
+            "damage": 11,
+            "homing": 7,
+            "speed": 950,
+            "size": 32
+          }
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Blood Feast",
+          "kind": "drain",
+          "manaCost": 40,
+          "cooldownSec": 11,
+          "power": {
+            "look": "blood",
+            "r": 430,
+            "t": 5,
+            "damage": 17,
+            "heal": 0.16
+          }
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Hounds of the Crossroads",
+          "kind": "summon",
+          "manaCost": 80,
+          "cooldownSec": 22,
+          "power": {
+            "look": "crow",
+            "n": 5,
+            "t": 9,
+            "damage": 8.5
+          }
+        }
+      ],
+      "skinnedModelPath": null,
+      "proceduralModelPath": "Models/Heroes_Procedural/morrigan.glb"
+    },
+    {
+      "id": "class_warrior",
+      "displayName": "Warrior",
+      "powerSummary": "Hits everything close in front, and the hardest to bring down",
+      "bonusLives": 0,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1,
+      "colors": {
+        "colour": "#c8553a",
+        "dark": "#5a1c12"
+      },
+      "attack": {
+        "count": 1,
+        "spread": 0,
+        "damage": 20,
+        "rate": 0.45
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Cleaving Line",
+          "kind": "wall",
+          "manaCost": 25,
+          "cooldownSec": 5
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Skyfall Leap",
+          "kind": "leap",
+          "manaCost": 30,
+          "cooldownSec": 7
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Iron Guard",
+          "kind": "shield",
+          "manaCost": 30,
+          "cooldownSec": 12
+        }
+      ],
+      "skinnedModelPath": "Models/Characters/paladin.glb",
+      "proceduralModelPath": null,
+      "isClass": true,
+      "role": "Tank",
+      "weapon": "Sword",
+      "attackKind": "melee",
+      "healthMult": 1.3,
+      "guard": 0.15,
+      "manaMult": 0.8
+    },
+    {
+      "id": "class_mage",
+      "displayName": "Mage",
+      "powerSummary": "Spells from afar. Hits hardest, but frail",
+      "bonusLives": 0,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1,
+      "colors": {
+        "colour": "#8f3dff",
+        "dark": "#2c0f5a"
+      },
+      "attack": {
+        "count": 1,
+        "spread": 0,
+        "damage": 18,
+        "rate": 0.34
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Frost Nova",
+          "kind": "freeze",
+          "manaCost": 25,
+          "cooldownSec": 6
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Arc Lightning",
+          "kind": "chain",
+          "manaCost": 30,
+          "cooldownSec": 6
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Falling Star",
+          "kind": "meteor",
+          "manaCost": 45,
+          "cooldownSec": 12
+        }
+      ],
+      "skinnedModelPath": "Models/Characters/maria.glb",
+      "proceduralModelPath": null,
+      "isClass": true,
+      "role": "Damage",
+      "weapon": "Staff",
+      "attackKind": "bolt",
+      "healthMult": 0.9,
+      "manaMult": 1.3,
+      "damageMult": 1.12
+    },
+    {
+      "id": "class_ranger",
+      "displayName": "Ranger",
+      "powerSummary": "Quick arrows from further off than anyone, and fast on their feet",
+      "bonusLives": 0,
+      "speedMultiplier": 1.08,
+      "jumpMultiplier": 1,
+      "colors": {
+        "colour": "#5fae4a",
+        "dark": "#1d3d16"
+      },
+      "attack": {
+        "count": 1,
+        "spread": 0,
+        "damage": 18,
+        "rate": 0.34
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Arrow Fan",
+          "kind": "volley",
+          "manaCost": 25,
+          "cooldownSec": 5
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Vault",
+          "kind": "blink",
+          "manaCost": 20,
+          "cooldownSec": 6
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Quick Hands",
+          "kind": "haste",
+          "manaCost": 35,
+          "cooldownSec": 16
+        }
+      ],
+      "skinnedModelPath": "Models/Characters/maria.glb",
+      "proceduralModelPath": null,
+      "isClass": true,
+      "role": "Damage",
+      "weapon": "Bow",
+      "attackKind": "arrow",
+      "rateMult": 0.85,
+      "rangeMult": 1.3
+    },
+    {
+      "id": "class_cleric",
+      "displayName": "Cleric",
+      "powerSummary": "Every hit heals you a little. Sturdy, but hits less hard",
+      "bonusLives": 0,
+      "speedMultiplier": 1,
+      "jumpMultiplier": 1,
+      "colors": {
+        "colour": "#ffd66b",
+        "dark": "#6b4d12"
+      },
+      "attack": {
+        "count": 1,
+        "spread": 0,
+        "damage": 18,
+        "rate": 0.34
+      },
+      "abilities": [
+        {
+          "slot": "Q",
+          "unlockLevel": 1,
+          "upgradeLevel": 10,
+          "name": "Mending Light",
+          "kind": "heal",
+          "manaCost": 35,
+          "cooldownSec": 8
+        },
+        {
+          "slot": "E",
+          "unlockLevel": 3,
+          "upgradeLevel": 13,
+          "name": "Judgment",
+          "kind": "nova",
+          "manaCost": 30,
+          "cooldownSec": 6
+        },
+        {
+          "slot": "R",
+          "unlockLevel": 6,
+          "upgradeLevel": 16,
+          "name": "Blessed Shield",
+          "kind": "shield",
+          "manaCost": 30,
+          "cooldownSec": 12
+        }
+      ],
+      "skinnedModelPath": "Models/Tripo/et_dwarf_rune_priest_anim.glb",
+      "proceduralModelPath": null,
+      "isClass": true,
+      "role": "Healer",
+      "weapon": "Mace",
+      "attackKind": "holy",
+      "healthMult": 1.1,
+      "guard": 0.05,
+      "manaMult": 1.15,
+      "damageMult": 0.85
+    }
+  ]
+}

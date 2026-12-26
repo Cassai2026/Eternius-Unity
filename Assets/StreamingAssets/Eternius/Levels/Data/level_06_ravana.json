@@ -1,0 +1,3525 @@
+{
+  "levelNumber": 6,
+  "id": "ravana",
+  "placeName": "The Palace of Ten Crowns",
+  "gateTitle": "The Throne of Ten Crowns",
+  "unitsPerMeter": 74,
+  "seed": [
+    1.23,
+    4.56,
+    7.89
+  ],
+  "biome": {
+    "kind": "grounded",
+    "ground": "palace",
+    "edge": "palace",
+    "sky": "palace",
+    "weather": "embers",
+    "flora": "grass",
+    "landmark": "lm_ravana",
+    "banner": "#d92b1e",
+    "torches": true,
+    "low": "#561a10",
+    "high": "#b8743c",
+    "path": "#c4944e",
+    "moss": "#6e4620",
+    "fog": "#3b1008",
+    "fogDensity": 0.00011,
+    "sun": "#ffcf70",
+    "sunInt": 3,
+    "hemiSky": "#ffaa60",
+    "hemiGround": "#2e0a04",
+    "sunDir": [
+      -1300,
+      1450,
+      -1200
+    ]
+  },
+  "colors": {
+    "colour": "#ffc93d",
+    "dark": "#ff5326",
+    "mist": [
+      "#1d0503",
+      "#7d1c0a",
+      "#ffab2e"
+    ],
+    "note": 45
+  },
+  "terrain": {
+    "gridSize": 129,
+    "worldRadiusWebUnits": 4500,
+    "worldSizeWebUnits": 9000,
+    "worldSizeMeters": 121.622,
+    "minHeightWebUnits": -71.38,
+    "maxHeightWebUnits": 516.638,
+    "minHeightMeters": -0.965,
+    "maxHeightMeters": 6.982,
+    "heightRangeMeters": 7.946,
+    "heightmapPng": "Levels/Heightmaps/level_06_ravana_heightmap.png",
+    "levelMeshGlb": "Levels/Meshes/level_06_ravana.glb"
+  },
+  "start": {
+    "posWeb": [
+      2400,
+      0,
+      2800
+    ],
+    "posMeters": [
+      32.432,
+      0,
+      37.838
+    ],
+    "yawRad": -1.571,
+    "yawDeg": -90
+  },
+  "bossCourt": {
+    "posWeb": [
+      0,
+      0,
+      -2550
+    ],
+    "posMeters": [
+      0,
+      0,
+      -34.459
+    ],
+    "radiusWebUnits": 860,
+    "radiusMeters": 11.622
+  },
+  "greatGate": {
+    "posWeb": [
+      0,
+      0,
+      -3690
+    ],
+    "posMeters": [
+      0,
+      0,
+      -49.865
+    ]
+  },
+  "roadSegmentsMeters": [
+    [
+      [
+        32.432,
+        0,
+        37.838
+      ],
+      [
+        13.514,
+        0.008,
+        37.838
+      ]
+    ],
+    [
+      [
+        13.514,
+        0.008,
+        37.838
+      ],
+      [
+        1.081,
+        -0.005,
+        37.838
+      ]
+    ],
+    [
+      [
+        1.081,
+        -0.005,
+        37.838
+      ],
+      [
+        -6.757,
+        0.003,
+        35.811
+      ]
+    ],
+    [
+      [
+        -6.757,
+        0.003,
+        35.811
+      ],
+      [
+        -25,
+        0.029,
+        30.405
+      ]
+    ],
+    [
+      [
+        -25,
+        0.029,
+        30.405
+      ],
+      [
+        -34.459,
+        0.002,
+        17.568
+      ]
+    ],
+    [
+      [
+        -34.459,
+        0.002,
+        17.568
+      ],
+      [
+        -31.081,
+        -0.001,
+        4.73
+      ]
+    ],
+    [
+      [
+        -31.081,
+        -0.001,
+        4.73
+      ],
+      [
+        -19.595,
+        0,
+        3.378
+      ]
+    ],
+    [
+      [
+        -19.595,
+        0,
+        3.378
+      ],
+      [
+        -2.027,
+        0.004,
+        4.054
+      ]
+    ],
+    [
+      [
+        -2.027,
+        0.004,
+        4.054
+      ],
+      [
+        14.189,
+        0.006,
+        2.703
+      ]
+    ],
+    [
+      [
+        14.189,
+        0.006,
+        2.703
+      ],
+      [
+        30.405,
+        0.008,
+        -4.054
+      ]
+    ],
+    [
+      [
+        30.405,
+        0.008,
+        -4.054
+      ],
+      [
+        33.784,
+        0.003,
+        -16.216
+      ]
+    ],
+    [
+      [
+        33.784,
+        0.003,
+        -16.216
+      ],
+      [
+        23.649,
+        0.02,
+        -26.351
+      ]
+    ],
+    [
+      [
+        23.649,
+        0.02,
+        -26.351
+      ],
+      [
+        12.162,
+        0,
+        -33.108
+      ]
+    ],
+    [
+      [
+        12.162,
+        0,
+        -33.108
+      ],
+      [
+        0,
+        0,
+        -34.459
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        -34.459
+      ],
+      [
+        0,
+        0,
+        -49.865
+      ]
+    ]
+  ],
+  "fenceSegmentsMeters": [
+    [
+      [
+        58.784,
+        0.847,
+        20.27
+      ],
+      [
+        16.216,
+        -0.053,
+        20.27
+      ]
+    ],
+    [
+      [
+        16.216,
+        -0.053,
+        20.27
+      ],
+      [
+        -1.351,
+        0.2,
+        26.351
+      ]
+    ],
+    [
+      [
+        -1.351,
+        0.2,
+        26.351
+      ],
+      [
+        -6.049,
+        0.01,
+        33.26
+      ]
+    ],
+    [
+      [
+        -7.464,
+        0.015,
+        38.362
+      ],
+      [
+        -14.865,
+        2.699,
+        49.324
+      ]
+    ],
+    [
+      [
+        -14.865,
+        2.699,
+        49.324
+      ],
+      [
+        -22.297,
+        0.318,
+        57.432
+      ]
+    ],
+    [
+      [
+        -6.049,
+        0.01,
+        33.26
+      ],
+      [
+        -12.838,
+        0.917,
+        17.568
+      ]
+    ],
+    [
+      [
+        -12.838,
+        0.917,
+        17.568
+      ],
+      [
+        -21.892,
+        0.074,
+        11.892
+      ]
+    ],
+    [
+      [
+        -21.892,
+        0.074,
+        11.892
+      ],
+      [
+        -29.373,
+        0,
+        6.696
+      ]
+    ],
+    [
+      [
+        -32.789,
+        -0.002,
+        2.763
+      ],
+      [
+        -46.622,
+        0.881,
+        1.351
+      ]
+    ],
+    [
+      [
+        -46.622,
+        0.881,
+        1.351
+      ],
+      [
+        -59.459,
+        3.139,
+        0.676
+      ]
+    ],
+    [
+      [
+        14.816,
+        0.012,
+        5.275
+      ],
+      [
+        14.595,
+        0.291,
+        11.486
+      ]
+    ],
+    [
+      [
+        14.595,
+        0.291,
+        11.486
+      ],
+      [
+        16.216,
+        -0.053,
+        20.27
+      ]
+    ],
+    [
+      [
+        13.563,
+        0.006,
+        0.13
+      ],
+      [
+        8.108,
+        2.108,
+        -11.081
+      ]
+    ],
+    [
+      [
+        8.108,
+        2.108,
+        -11.081
+      ],
+      [
+        -11.486,
+        1.354,
+        -12.162
+      ]
+    ],
+    [
+      [
+        -11.486,
+        1.354,
+        -12.162
+      ],
+      [
+        -30.405,
+        0.361,
+        -11.081
+      ]
+    ],
+    [
+      [
+        -30.405,
+        0.361,
+        -11.081
+      ],
+      [
+        -57.432,
+        0.736,
+        -13.243
+      ]
+    ],
+    [
+      [
+        21.946,
+        0.012,
+        -24.151
+      ],
+      [
+        8.108,
+        2.108,
+        -11.081
+      ]
+    ],
+    [
+      [
+        25.351,
+        0.039,
+        -28.551
+      ],
+      [
+        41.892,
+        6.632,
+        -28.378
+      ]
+    ],
+    [
+      [
+        41.892,
+        6.632,
+        -28.378
+      ],
+      [
+        58.784,
+        0.878,
+        -32.432
+      ]
+    ]
+  ],
+  "plazas": [
+    {
+      "name": "Royal Approach",
+      "posMeters": [
+        32.432,
+        0,
+        37.838
+      ],
+      "radiusMeters": 4.595
+    },
+    {
+      "name": "Pavilion Gardens",
+      "posMeters": [
+        -34.459,
+        0.002,
+        17.568
+      ],
+      "radiusMeters": 6.216
+    },
+    {
+      "name": "Hall of Braziers",
+      "posMeters": [
+        -2.027,
+        0.004,
+        4.054
+      ],
+      "radiusMeters": 5.946
+    },
+    {
+      "name": "Imperial Courtyard",
+      "posMeters": [
+        33.784,
+        0.003,
+        -16.216
+      ],
+      "radiusMeters": 6.216
+    }
+  ],
+  "ponds": [
+    {
+      "posMeters": [
+        -45.27,
+        1.398,
+        16.892
+      ],
+      "radiusMeters": 4.054
+    }
+  ],
+  "barriers": [
+    {
+      "index": 0,
+      "posMeters": [
+        -6.757,
+        0.003,
+        35.811
+      ],
+      "pierAMeters": [
+        -6.049,
+        0.01,
+        33.26
+      ],
+      "pierBMeters": [
+        -7.464,
+        0.015,
+        38.362
+      ],
+      "widthMeters": 4.372,
+      "heightMeters": 6.032,
+      "rotYRad": -1.841,
+      "rotYDeg": -105.502,
+      "hint": "Gather both crown lights on Royal Street to open the Pavilion Gardens."
+    },
+    {
+      "index": 1,
+      "posMeters": [
+        -31.081,
+        -0.001,
+        4.73
+      ],
+      "pierAMeters": [
+        -29.373,
+        0,
+        6.696
+      ],
+      "pierBMeters": [
+        -32.789,
+        -0.002,
+        2.763
+      ],
+      "widthMeters": 4.305,
+      "heightMeters": 5.935,
+      "rotYRad": 2.286,
+      "rotYDeg": 130.983,
+      "hint": "Destroy all 3 palace wells to open the Hall of Ten Braziers."
+    },
+    {
+      "index": 2,
+      "posMeters": [
+        14.189,
+        0.006,
+        2.703
+      ],
+      "pierAMeters": [
+        14.816,
+        0.012,
+        5.275
+      ],
+      "pierBMeters": [
+        13.563,
+        0.006,
+        0.13
+      ],
+      "widthMeters": 4.372,
+      "heightMeters": 6.032,
+      "rotYRad": 1.81,
+      "rotYDeg": 103.692,
+      "hint": "Defeat all 3 Royal Blade Guardians to open the Imperial Courtyard."
+    },
+    {
+      "index": 3,
+      "posMeters": [
+        23.649,
+        0.02,
+        -26.351
+      ],
+      "pierAMeters": [
+        25.351,
+        0.039,
+        -28.551
+      ],
+      "pierBMeters": [
+        21.946,
+        0.012,
+        -24.151
+      ],
+      "widthMeters": 4.64,
+      "heightMeters": 6.032,
+      "rotYRad": -2.229,
+      "rotYDeg": -127.733,
+      "hint": "Defeat Marshal Dashanana to open the Throne Court."
+    }
+  ],
+  "buildings": [
+    {
+      "kind": "manor",
+      "modelPath": "Models/Village/manor.glb",
+      "posMeters": [
+        24.324,
+        0,
+        30.878
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scaleY": 1.04
+    },
+    {
+      "kind": "temple",
+      "modelPath": "Models/Village/temple.glb",
+      "posMeters": [
+        14.324,
+        0,
+        29.986
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scaleY": 1.05
+    },
+    {
+      "kind": "tower",
+      "modelPath": "Models/Village/tower.glb",
+      "posMeters": [
+        4.595,
+        0,
+        30.986
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scaleY": 1.06
+    },
+    {
+      "kind": "tower",
+      "modelPath": "Models/Village/tower.glb",
+      "posMeters": [
+        24.324,
+        0,
+        44.689
+      ],
+      "rotYRad": 3.142,
+      "rotYDeg": 180,
+      "scaleY": 1.06
+    },
+    {
+      "kind": "manor",
+      "modelPath": "Models/Village/manor.glb",
+      "posMeters": [
+        14.324,
+        0,
+        44.797
+      ],
+      "rotYRad": 3.142,
+      "rotYDeg": 180,
+      "scaleY": 1.04
+    },
+    {
+      "kind": "manor",
+      "modelPath": "Models/Village/manor.glb",
+      "posMeters": [
+        4.595,
+        0,
+        44.797
+      ],
+      "rotYRad": 3.142,
+      "rotYDeg": 180,
+      "scaleY": 1.04
+    }
+  ],
+  "wells": [],
+  "props": [
+    {
+      "type": "arch",
+      "variant": 0,
+      "modelPath": "Models/Scenery/arch_v0.glb",
+      "posMeters": [
+        -6.757,
+        0.003,
+        35.811
+      ],
+      "rotYRad": -1.841,
+      "rotYDeg": -105.502,
+      "scale": 1.24,
+      "isLandmark": false
+    },
+    {
+      "type": "arch",
+      "variant": 0,
+      "modelPath": "Models/Scenery/arch_v0.glb",
+      "posMeters": [
+        -31.081,
+        -0.001,
+        4.73
+      ],
+      "rotYRad": 2.286,
+      "rotYDeg": 130.983,
+      "scale": 1.22,
+      "isLandmark": false
+    },
+    {
+      "type": "arch",
+      "variant": 0,
+      "modelPath": "Models/Scenery/arch_v0.glb",
+      "posMeters": [
+        14.189,
+        0.006,
+        2.703
+      ],
+      "rotYRad": 1.81,
+      "rotYDeg": 103.692,
+      "scale": 1.24,
+      "isLandmark": false
+    },
+    {
+      "type": "arch",
+      "variant": 1,
+      "modelPath": "Models/Scenery/arch_v1.glb",
+      "posMeters": [
+        23.649,
+        0.02,
+        -26.351
+      ],
+      "rotYRad": -2.229,
+      "rotYDeg": -127.733,
+      "scale": 1.24,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        57.264,
+        1.155,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        54.223,
+        1.816,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        51.182,
+        2.641,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        48.142,
+        3.213,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        45.101,
+        2.627,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        42.061,
+        1.159,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        39.02,
+        0.435,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        35.98,
+        1.342,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        32.939,
+        2.055,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        29.899,
+        1.73,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        26.858,
+        0.788,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        23.818,
+        0.007,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        20.777,
+        -0.072,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        17.736,
+        -0.079,
+        20.27
+      ],
+      "rotYRad": -3.142,
+      "rotYDeg": -180,
+      "scale": 0.953,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        14.752,
+        -0.008,
+        20.777
+      ],
+      "rotYRad": -2.808,
+      "rotYDeg": -160.907,
+      "scale": 0.972,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        11.824,
+        0.171,
+        21.791
+      ],
+      "rotYRad": -2.808,
+      "rotYDeg": -160.907,
+      "scale": 0.972,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        8.896,
+        0.213,
+        22.804
+      ],
+      "rotYRad": -2.808,
+      "rotYDeg": -160.907,
+      "scale": 0.972,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        5.968,
+        0.318,
+        23.818
+      ],
+      "rotYRad": -2.808,
+      "rotYDeg": -160.907,
+      "scale": 0.972,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        3.041,
+        0.43,
+        24.831
+      ],
+      "rotYRad": -2.808,
+      "rotYDeg": -160.907,
+      "scale": 0.972,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        0.113,
+        0.328,
+        25.845
+      ],
+      "rotYRad": -2.808,
+      "rotYDeg": -160.907,
+      "scale": 0.972,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -2.134,
+        0.119,
+        27.503
+      ],
+      "rotYRad": -2.168,
+      "rotYDeg": -124.217,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -3.7,
+        0.146,
+        29.805
+      ],
+      "rotYRad": -2.168,
+      "rotYDeg": -124.217,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -5.266,
+        0.082,
+        32.108
+      ],
+      "rotYRad": -2.168,
+      "rotYDeg": -124.217,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -8.389,
+        0.188,
+        39.732
+      ],
+      "rotYRad": -2.165,
+      "rotYDeg": -124.023,
+      "scale": 1.037,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -10.24,
+        0.619,
+        42.473
+      ],
+      "rotYRad": -2.165,
+      "rotYDeg": -124.023,
+      "scale": 1.037,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -12.09,
+        1.294,
+        45.213
+      ],
+      "rotYRad": -2.165,
+      "rotYDeg": -124.023,
+      "scale": 1.037,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -13.94,
+        2.722,
+        47.954
+      ],
+      "rotYRad": -2.165,
+      "rotYDeg": -124.023,
+      "scale": 1.037,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -15.794,
+        2.306,
+        50.338
+      ],
+      "rotYRad": -2.313,
+      "rotYDeg": -132.51,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -17.652,
+        1.916,
+        52.365
+      ],
+      "rotYRad": -2.313,
+      "rotYDeg": -132.51,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -19.51,
+        2.185,
+        54.392
+      ],
+      "rotYRad": -2.313,
+      "rotYDeg": -132.51,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -21.368,
+        1.112,
+        56.419
+      ],
+      "rotYRad": -2.313,
+      "rotYDeg": -132.51,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -6.615,
+        0.045,
+        31.952
+      ],
+      "rotYRad": 1.979,
+      "rotYDeg": 113.394,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -7.746,
+        0.058,
+        29.337
+      ],
+      "rotYRad": 1.979,
+      "rotYDeg": 113.394,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -8.878,
+        -0.005,
+        26.721
+      ],
+      "rotYRad": 1.979,
+      "rotYDeg": 113.394,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -10.009,
+        -0.013,
+        24.106
+      ],
+      "rotYRad": 1.979,
+      "rotYDeg": 113.394,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -11.141,
+        0.009,
+        21.491
+      ],
+      "rotYRad": 1.979,
+      "rotYDeg": 113.394,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -12.272,
+        0.463,
+        18.875
+      ],
+      "rotYRad": 1.979,
+      "rotYDeg": 113.394,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -14.347,
+        1.495,
+        16.622
+      ],
+      "rotYRad": 2.582,
+      "rotYDeg": 147.918,
+      "scale": 1.117,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -17.365,
+        1.833,
+        14.73
+      ],
+      "rotYRad": 2.582,
+      "rotYDeg": 147.918,
+      "scale": 1.117,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -20.383,
+        0.632,
+        12.838
+      ],
+      "rotYRad": 2.582,
+      "rotYDeg": 147.918,
+      "scale": 1.117,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -23.139,
+        -0.094,
+        11.026
+      ],
+      "rotYRad": 2.535,
+      "rotYDeg": 145.218,
+      "scale": 0.952,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -25.632,
+        -0.017,
+        9.294
+      ],
+      "rotYRad": 2.535,
+      "rotYDeg": 145.218,
+      "scale": 0.952,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -28.126,
+        0.006,
+        7.562
+      ],
+      "rotYRad": 2.535,
+      "rotYDeg": 145.218,
+      "scale": 0.952,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -34.173,
+        -0.011,
+        2.622
+      ],
+      "rotYRad": 3.04,
+      "rotYDeg": 174.172,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -36.939,
+        -0.002,
+        2.34
+      ],
+      "rotYRad": 3.04,
+      "rotYDeg": 174.172,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -39.706,
+        0.168,
+        2.057
+      ],
+      "rotYRad": 3.04,
+      "rotYDeg": 174.172,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -42.472,
+        0.517,
+        1.775
+      ],
+      "rotYRad": 3.04,
+      "rotYDeg": 174.172,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -45.238,
+        0.897,
+        1.493
+      ],
+      "rotYRad": 3.04,
+      "rotYDeg": 174.172,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -48.226,
+        0.597,
+        1.267
+      ],
+      "rotYRad": 3.089,
+      "rotYDeg": 176.987,
+      "scale": 1.008,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -51.436,
+        -0.179,
+        1.098
+      ],
+      "rotYRad": 3.089,
+      "rotYDeg": 176.987,
+      "scale": 1.008,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -54.645,
+        -0.261,
+        0.929
+      ],
+      "rotYRad": 3.089,
+      "rotYDeg": 176.987,
+      "scale": 1.008,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -57.855,
+        0.904,
+        0.76
+      ],
+      "rotYRad": 3.089,
+      "rotYDeg": 176.987,
+      "scale": 1.008,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        14.761,
+        0.098,
+        6.828
+      ],
+      "rotYRad": -1.606,
+      "rotYDeg": -92.04,
+      "scale": 0.974,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        14.65,
+        0.293,
+        9.934
+      ],
+      "rotYRad": -1.606,
+      "rotYDeg": -92.04,
+      "scale": 0.974,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        14.865,
+        0.208,
+        12.95
+      ],
+      "rotYRad": -1.388,
+      "rotYDeg": -79.54,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        15.405,
+        -0.012,
+        15.878
+      ],
+      "rotYRad": -1.388,
+      "rotYDeg": -79.54,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        15.946,
+        -0.058,
+        18.806
+      ],
+      "rotYRad": -1.388,
+      "rotYDeg": -79.54,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        12.881,
+        0.018,
+        -1.271
+      ],
+      "rotYRad": 2.024,
+      "rotYDeg": 115.943,
+      "scale": 0.977,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        11.517,
+        0.014,
+        -4.074
+      ],
+      "rotYRad": 2.024,
+      "rotYDeg": 115.943,
+      "scale": 0.977,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        10.154,
+        0.676,
+        -6.877
+      ],
+      "rotYRad": 2.024,
+      "rotYDeg": 115.943,
+      "scale": 0.977,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        8.79,
+        1.772,
+        -9.68
+      ],
+      "rotYRad": 2.024,
+      "rotYDeg": 115.943,
+      "scale": 0.977,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        6.475,
+        1.861,
+        -11.171
+      ],
+      "rotYRad": 3.086,
+      "rotYDeg": 176.842,
+      "scale": 1.026,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        3.209,
+        0.752,
+        -11.351
+      ],
+      "rotYRad": 3.086,
+      "rotYDeg": 176.842,
+      "scale": 1.026,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -0.056,
+        -0.077,
+        -11.532
+      ],
+      "rotYRad": 3.086,
+      "rotYDeg": 176.842,
+      "scale": 1.026,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -3.322,
+        -0.083,
+        -11.712
+      ],
+      "rotYRad": 3.086,
+      "rotYDeg": 176.842,
+      "scale": 1.026,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -6.588,
+        -0.03,
+        -11.892
+      ],
+      "rotYRad": 3.086,
+      "rotYDeg": 176.842,
+      "scale": 1.026,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -9.854,
+        0.661,
+        -12.072
+      ],
+      "rotYRad": 3.086,
+      "rotYDeg": 176.842,
+      "scale": 1.026,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -13.063,
+        2.014,
+        -12.072
+      ],
+      "rotYRad": -3.085,
+      "rotYDeg": -176.73,
+      "scale": 0.99,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -16.216,
+        2.698,
+        -11.892
+      ],
+      "rotYRad": -3.085,
+      "rotYDeg": -176.73,
+      "scale": 0.99,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -19.369,
+        1.98,
+        -11.712
+      ],
+      "rotYRad": -3.085,
+      "rotYDeg": -176.73,
+      "scale": 0.99,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -22.523,
+        0.72,
+        -11.532
+      ],
+      "rotYRad": -3.085,
+      "rotYDeg": -176.73,
+      "scale": 0.99,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -25.676,
+        0.205,
+        -11.351
+      ],
+      "rotYRad": -3.085,
+      "rotYDeg": -176.73,
+      "scale": 0.99,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -28.829,
+        0.32,
+        -11.171
+      ],
+      "rotYRad": -3.085,
+      "rotYDeg": -176.73,
+      "scale": 0.99,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -31.907,
+        0.356,
+        -11.201
+      ],
+      "rotYRad": 3.062,
+      "rotYDeg": 175.426,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -34.91,
+        0.183,
+        -11.441
+      ],
+      "rotYRad": 3.062,
+      "rotYDeg": 175.426,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -37.913,
+        -0.047,
+        -11.682
+      ],
+      "rotYRad": 3.062,
+      "rotYDeg": 175.426,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -40.916,
+        -0.237,
+        -11.922
+      ],
+      "rotYRad": 3.062,
+      "rotYDeg": 175.426,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -43.919,
+        -0.478,
+        -12.162
+      ],
+      "rotYRad": 3.062,
+      "rotYDeg": 175.426,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -46.922,
+        -0.425,
+        -12.402
+      ],
+      "rotYRad": 3.062,
+      "rotYDeg": 175.426,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -49.925,
+        -0.019,
+        -12.643
+      ],
+      "rotYRad": 3.062,
+      "rotYDeg": 175.426,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -52.928,
+        0.922,
+        -12.883
+      ],
+      "rotYRad": 3.062,
+      "rotYDeg": 175.426,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        -55.931,
+        0.899,
+        -13.123
+      ],
+      "rotYRad": 3.062,
+      "rotYDeg": 175.426,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        20.793,
+        0.081,
+        -23.062
+      ],
+      "rotYRad": -2.385,
+      "rotYDeg": -136.635,
+      "scale": 0.995,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        18.487,
+        0.326,
+        -20.884
+      ],
+      "rotYRad": -2.385,
+      "rotYDeg": -136.635,
+      "scale": 0.995,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        16.18,
+        0.235,
+        -18.705
+      ],
+      "rotYRad": -2.385,
+      "rotYDeg": -136.635,
+      "scale": 0.995,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        13.874,
+        0.406,
+        -16.527
+      ],
+      "rotYRad": -2.385,
+      "rotYDeg": -136.635,
+      "scale": 0.995,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        11.568,
+        1.528,
+        -14.349
+      ],
+      "rotYRad": -2.385,
+      "rotYDeg": -136.635,
+      "scale": 0.995,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        9.261,
+        2.178,
+        -12.17
+      ],
+      "rotYRad": -2.385,
+      "rotYDeg": -136.635,
+      "scale": 0.995,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        27.005,
+        0.147,
+        -28.534
+      ],
+      "rotYRad": -0.01,
+      "rotYDeg": -0.599,
+      "scale": 1.037,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        30.313,
+        0.388,
+        -28.499
+      ],
+      "rotYRad": -0.01,
+      "rotYDeg": -0.599,
+      "scale": 1.037,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        33.621,
+        0.84,
+        -28.465
+      ],
+      "rotYRad": -0.01,
+      "rotYDeg": -0.599,
+      "scale": 1.037,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        36.93,
+        3.102,
+        -28.43
+      ],
+      "rotYRad": -0.01,
+      "rotYDeg": -0.599,
+      "scale": 1.037,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        40.238,
+        5.958,
+        -28.396
+      ],
+      "rotYRad": -0.01,
+      "rotYDeg": -0.599,
+      "scale": 1.037,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        43.3,
+        6.622,
+        -28.716
+      ],
+      "rotYRad": 0.236,
+      "rotYDeg": 13.496,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        46.115,
+        5.229,
+        -29.392
+      ],
+      "rotYRad": 0.236,
+      "rotYDeg": 13.496,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        48.93,
+        2.189,
+        -30.068
+      ],
+      "rotYRad": 0.236,
+      "rotYDeg": 13.496,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        51.745,
+        1.638,
+        -30.743
+      ],
+      "rotYRad": 0.236,
+      "rotYDeg": 13.496,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        54.561,
+        0.971,
+        -31.419
+      ],
+      "rotYRad": 0.236,
+      "rotYDeg": 13.496,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "wall",
+      "variant": 2,
+      "modelPath": "Models/Scenery/wall_v2.glb",
+      "posMeters": [
+        57.376,
+        0.626,
+        -32.095
+      ],
+      "rotYRad": 0.236,
+      "rotYDeg": 13.496,
+      "scale": 0.95,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 0,
+      "modelPath": "Models/Scenery/brazier_v0.glb",
+      "posMeters": [
+        28.649,
+        0.038,
+        34.392
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 0,
+      "modelPath": "Models/Scenery/brazier_v0.glb",
+      "posMeters": [
+        28.649,
+        0.107,
+        41.284
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 0,
+      "modelPath": "Models/Scenery/brazier_v0.glb",
+      "posMeters": [
+        19.189,
+        0.096,
+        34.392
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 0,
+      "modelPath": "Models/Scenery/brazier_v0.glb",
+      "posMeters": [
+        19.189,
+        0.144,
+        41.284
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 0,
+      "modelPath": "Models/Scenery/brazier_v0.glb",
+      "posMeters": [
+        9.459,
+        -0.016,
+        34.392
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 0,
+      "modelPath": "Models/Scenery/brazier_v0.glb",
+      "posMeters": [
+        9.459,
+        0.025,
+        41.284
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 0,
+      "modelPath": "Models/Scenery/brazier_v0.glb",
+      "posMeters": [
+        -0.27,
+        0.003,
+        34.392
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 0,
+      "modelPath": "Models/Scenery/brazier_v0.glb",
+      "posMeters": [
+        -0.27,
+        -0.061,
+        41.284
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "pavilion",
+      "variant": 0,
+      "modelPath": "Models/Scenery/pavilion_v0.glb",
+      "posMeters": [
+        -22.703,
+        -0.083,
+        20.541
+      ],
+      "rotYRad": -1.818,
+      "rotYDeg": -104.191,
+      "scale": 1.04,
+      "isLandmark": false
+    },
+    {
+      "type": "pavilion",
+      "variant": 1,
+      "modelPath": "Models/Scenery/pavilion_v1.glb",
+      "posMeters": [
+        -40.27,
+        3.587,
+        27.838
+      ],
+      "rotYRad": 2.627,
+      "rotYDeg": 150.499,
+      "scale": 1.04,
+      "isLandmark": false
+    },
+    {
+      "type": "pavilion",
+      "variant": 0,
+      "modelPath": "Models/Scenery/pavilion_v0.glb",
+      "posMeters": [
+        -40.27,
+        0.33,
+        7.568
+      ],
+      "rotYRad": 0.526,
+      "rotYDeg": 30.16,
+      "scale": 1.04,
+      "isLandmark": false
+    },
+    {
+      "type": "pavilion",
+      "variant": 1,
+      "modelPath": "Models/Scenery/pavilion_v1.glb",
+      "posMeters": [
+        -30.811,
+        2.708,
+        36.216
+      ],
+      "rotYRad": -2.948,
+      "rotYDeg": -168.93,
+      "scale": 1.04,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 1,
+      "modelPath": "Models/Scenery/brazier_v1.glb",
+      "posMeters": [
+        -17.027,
+        0.064,
+        28.649
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.06,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 1,
+      "modelPath": "Models/Scenery/brazier_v1.glb",
+      "posMeters": [
+        -27.568,
+        -0.031,
+        20.541
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.06,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 1,
+      "modelPath": "Models/Scenery/brazier_v1.glb",
+      "posMeters": [
+        -38.108,
+        0.096,
+        20.541
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.06,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 1,
+      "modelPath": "Models/Scenery/brazier_v1.glb",
+      "posMeters": [
+        -37.297,
+        0.06,
+        11.081
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.06,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 2,
+      "modelPath": "Models/Scenery/column_v2.glb",
+      "posMeters": [
+        -10,
+        0.286,
+        -2.432
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 2,
+      "modelPath": "Models/Scenery/column_v2.glb",
+      "posMeters": [
+        -1.892,
+        0.333,
+        -3.243
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 2,
+      "modelPath": "Models/Scenery/column_v2.glb",
+      "posMeters": [
+        5.676,
+        0.355,
+        -3.243
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 2,
+      "modelPath": "Models/Scenery/column_v2.glb",
+      "posMeters": [
+        -16.486,
+        0.014,
+        8.378
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 2,
+      "modelPath": "Models/Scenery/column_v2.glb",
+      "posMeters": [
+        -8.378,
+        0.6,
+        9.73
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 2,
+      "modelPath": "Models/Scenery/column_v2.glb",
+      "posMeters": [
+        1.622,
+        0.527,
+        10.27
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 2,
+      "modelPath": "Models/Scenery/column_v2.glb",
+      "posMeters": [
+        8.649,
+        0.651,
+        9.189
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.08,
+      "isLandmark": false
+    },
+    {
+      "type": "throne",
+      "variant": 2,
+      "modelPath": "Models/Scenery/throne_v2.glb",
+      "posMeters": [
+        -5.135,
+        0.329,
+        -4.595
+      ],
+      "rotYRad": 0.345,
+      "rotYDeg": 19.767,
+      "scale": 1.04,
+      "isLandmark": false
+    },
+    {
+      "type": "throne",
+      "variant": 0,
+      "modelPath": "Models/Scenery/throne_v0.glb",
+      "posMeters": [
+        6.216,
+        0.507,
+        -4.865
+      ],
+      "rotYRad": -0.746,
+      "rotYDeg": -42.745,
+      "scale": 1.04,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 2,
+      "modelPath": "Models/Scenery/brazier_v2.glb",
+      "posMeters": [
+        -11.081,
+        0.102,
+        7.297
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.12,
+      "isLandmark": false
+    },
+    {
+      "type": "brazier",
+      "variant": 2,
+      "modelPath": "Models/Scenery/brazier_v2.glb",
+      "posMeters": [
+        -8.649,
+        0.145,
+        -0.135
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.12,
+      "isLandmark": false
+    },
+    {
+      "type": "throne",
+      "variant": 1,
+      "modelPath": "Models/Scenery/throne_v1.glb",
+      "posMeters": [
+        25.135,
+        0.487,
+        -13.243
+      ],
+      "rotYRad": 1.902,
+      "rotYDeg": 108.97,
+      "scale": 1.05,
+      "isLandmark": false
+    },
+    {
+      "type": "throne",
+      "variant": 2,
+      "modelPath": "Models/Scenery/throne_v2.glb",
+      "posMeters": [
+        41.622,
+        1.756,
+        -21.351
+      ],
+      "rotYRad": -0.991,
+      "rotYDeg": -56.768,
+      "scale": 1.05,
+      "isLandmark": false
+    },
+    {
+      "type": "throne",
+      "variant": 0,
+      "modelPath": "Models/Scenery/throne_v0.glb",
+      "posMeters": [
+        41.351,
+        0.194,
+        -4.865
+      ],
+      "rotYRad": -2.554,
+      "rotYDeg": -146.31,
+      "scale": 1.05,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 0,
+      "modelPath": "Models/Scenery/column_v0.glb",
+      "posMeters": [
+        11.454,
+        0.318,
+        -40.55
+      ],
+      "rotYRad": 1.082,
+      "rotYDeg": 62,
+      "scale": 1.14,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 2,
+      "modelPath": "Models/Scenery/column_v2.glb",
+      "posMeters": [
+        7.254,
+        0.614,
+        -45.215
+      ],
+      "rotYRad": 0.593,
+      "rotYDeg": 34,
+      "scale": 1.14,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 0,
+      "modelPath": "Models/Scenery/column_v0.glb",
+      "posMeters": [
+        -7.254,
+        0.451,
+        -45.215
+      ],
+      "rotYRad": -0.593,
+      "rotYDeg": -34,
+      "scale": 1.14,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 2,
+      "modelPath": "Models/Scenery/column_v2.glb",
+      "posMeters": [
+        -11.454,
+        0.228,
+        -40.55
+      ],
+      "rotYRad": -1.082,
+      "rotYDeg": -62,
+      "scale": 1.14,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 2,
+      "modelPath": "Models/Scenery/column_v2.glb",
+      "posMeters": [
+        7.625,
+        -0.036,
+        -23.964
+      ],
+      "rotYRad": 2.513,
+      "rotYDeg": 144,
+      "scale": 1.14,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 0,
+      "modelPath": "Models/Scenery/column_v0.glb",
+      "posMeters": [
+        -7.625,
+        0.084,
+        -23.964
+      ],
+      "rotYRad": 3.77,
+      "rotYDeg": 216,
+      "scale": 1.14,
+      "isLandmark": false
+    },
+    {
+      "type": "column",
+      "variant": 2,
+      "modelPath": "Models/Scenery/column_v2.glb",
+      "posMeters": [
+        -12.028,
+        -0.012,
+        -29.6
+      ],
+      "rotYRad": 4.328,
+      "rotYDeg": 248,
+      "scale": 1.14,
+      "isLandmark": false
+    },
+    {
+      "type": "lm_ravana",
+      "variant": 0,
+      "modelPath": "Models/Scenery/lm_ravana_v0.glb",
+      "posMeters": [
+        -14.595,
+        0.117,
+        -43.243
+      ],
+      "rotYRad": 1.029,
+      "rotYDeg": 58.958,
+      "scale": 1.06,
+      "isLandmark": true
+    },
+    {
+      "type": "lm_ravana",
+      "variant": 0,
+      "modelPath": "Models/Scenery/lm_ravana_v0.glb",
+      "posMeters": [
+        14.595,
+        0.349,
+        -43.243
+      ],
+      "rotYRad": -1.029,
+      "rotYDeg": -58.958,
+      "scale": 1.06,
+      "isLandmark": true
+    },
+    {
+      "type": "lm_ravana",
+      "variant": 0,
+      "modelPath": "Models/Scenery/lm_ravana_v0.glb",
+      "posMeters": [
+        43.919,
+        -0.143,
+        -12.432
+      ],
+      "rotYRad": -1.928,
+      "rotYDeg": -110.472,
+      "scale": 1,
+      "isLandmark": true
+    }
+  ],
+  "extraModels": [
+    {
+      "name": "horse_statue_01",
+      "modelPath": "Models/Props/horse_statue_01.glb",
+      "posMeters": [
+        29.459,
+        0.086,
+        33.649
+      ],
+      "rotYRad": 3.142,
+      "rotYDeg": 180,
+      "targetHeightMeters": 4.054,
+      "targetWidthMeters": 2.703
+    },
+    {
+      "name": "horse_statue_01",
+      "modelPath": "Models/Props/horse_statue_01.glb",
+      "posMeters": [
+        29.459,
+        0.282,
+        42.027
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "targetHeightMeters": 4.054,
+      "targetWidthMeters": 2.703
+    },
+    {
+      "name": "horse_statue_01",
+      "modelPath": "Models/Props/horse_statue_01.glb",
+      "posMeters": [
+        -4.865,
+        0.044,
+        -44.595
+      ],
+      "rotYRad": 1.571,
+      "rotYDeg": 90,
+      "targetHeightMeters": 4.595,
+      "targetWidthMeters": 2.973
+    },
+    {
+      "name": "horse_statue_01",
+      "modelPath": "Models/Props/horse_statue_01.glb",
+      "posMeters": [
+        4.865,
+        0.072,
+        -44.595
+      ],
+      "rotYRad": -1.571,
+      "rotYDeg": -90,
+      "targetHeightMeters": 4.595,
+      "targetWidthMeters": 2.973
+    },
+    {
+      "name": "rock_face_01",
+      "modelPath": "Models/Props/rock_face_01.glb",
+      "posMeters": [
+        16.216,
+        -0.062,
+        19.459
+      ],
+      "rotYRad": 0.2,
+      "rotYDeg": 11.459,
+      "targetHeightMeters": 3.649,
+      "targetWidthMeters": 4.865
+    },
+    {
+      "name": "rock_face_02",
+      "modelPath": "Models/Props/rock_face_02.glb",
+      "posMeters": [
+        -16.216,
+        1.948,
+        15.135
+      ],
+      "rotYRad": 1.4,
+      "rotYDeg": 80.214,
+      "targetHeightMeters": 3.581,
+      "targetWidthMeters": 4.73
+    },
+    {
+      "name": "rock_face_01",
+      "modelPath": "Models/Props/rock_face_01.glb",
+      "posMeters": [
+        8.378,
+        2.207,
+        -11.892
+      ],
+      "rotYRad": 0.2,
+      "rotYDeg": 11.459,
+      "targetHeightMeters": 3.716,
+      "targetWidthMeters": 4.865
+    },
+    {
+      "name": "rock_face_02",
+      "modelPath": "Models/Props/rock_face_02.glb",
+      "posMeters": [
+        -19.189,
+        2.094,
+        -12.432
+      ],
+      "rotYRad": -0.3,
+      "rotYDeg": -17.189,
+      "targetHeightMeters": 3.716,
+      "targetWidthMeters": 4.865
+    }
+  ],
+  "trees": [],
+  "clutter": [
+    {
+      "type": "banner",
+      "variant": 0,
+      "modelPath": "Models/Scenery/banner_v0.glb",
+      "posMeters": [
+        31.351,
+        0,
+        34.324
+      ],
+      "rotYRad": 1.571,
+      "rotYDeg": 90,
+      "scale": 1.2
+    },
+    {
+      "type": "banner",
+      "variant": 0,
+      "modelPath": "Models/Scenery/banner_v0.glb",
+      "posMeters": [
+        31.351,
+        0,
+        41.351
+      ],
+      "rotYRad": 1.571,
+      "rotYDeg": 90,
+      "scale": 1.2
+    },
+    {
+      "type": "torch",
+      "variant": 0,
+      "modelPath": "Models/Scenery/torch_v0.glb",
+      "posMeters": [
+        10.381,
+        0.183,
+        -39.979
+      ],
+      "rotYRad": 1.082,
+      "rotYDeg": 62,
+      "scale": 1.18
+    },
+    {
+      "type": "banner",
+      "variant": 0,
+      "modelPath": "Models/Scenery/banner_v0.glb",
+      "posMeters": [
+        6.574,
+        0.302,
+        -44.206
+      ],
+      "rotYRad": 0.593,
+      "rotYDeg": 34,
+      "scale": 1.18
+    },
+    {
+      "type": "torch",
+      "variant": 0,
+      "modelPath": "Models/Scenery/torch_v0.glb",
+      "posMeters": [
+        -6.574,
+        0.155,
+        -44.206
+      ],
+      "rotYRad": -0.593,
+      "rotYDeg": -34,
+      "scale": 1.18
+    },
+    {
+      "type": "banner",
+      "variant": 0,
+      "modelPath": "Models/Scenery/banner_v0.glb",
+      "posMeters": [
+        -10.381,
+        0.093,
+        -39.979
+      ],
+      "rotYRad": -1.082,
+      "rotYDeg": -62,
+      "scale": 1.18
+    },
+    {
+      "type": "banner",
+      "variant": 0,
+      "modelPath": "Models/Scenery/banner_v0.glb",
+      "posMeters": [
+        6.91,
+        -0.013,
+        -24.948
+      ],
+      "rotYRad": 2.513,
+      "rotYDeg": 144,
+      "scale": 1.18
+    },
+    {
+      "type": "torch",
+      "variant": 0,
+      "modelPath": "Models/Scenery/torch_v0.glb",
+      "posMeters": [
+        -6.91,
+        0.063,
+        -24.948
+      ],
+      "rotYRad": 3.77,
+      "rotYDeg": 216,
+      "scale": 1.18
+    },
+    {
+      "type": "banner",
+      "variant": 0,
+      "modelPath": "Models/Scenery/banner_v0.glb",
+      "posMeters": [
+        -10.901,
+        -0.002,
+        -30.055
+      ],
+      "rotYRad": 4.328,
+      "rotYDeg": 248,
+      "scale": 1.18
+    },
+    {
+      "type": "torch",
+      "variant": 0,
+      "modelPath": "Models/Scenery/torch_v0.glb",
+      "posMeters": [
+        -3.919,
+        0,
+        -42.432
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.2
+    },
+    {
+      "type": "torch",
+      "variant": 0,
+      "modelPath": "Models/Scenery/torch_v0.glb",
+      "posMeters": [
+        3.919,
+        0,
+        -42.432
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.2
+    },
+    {
+      "type": "banner",
+      "variant": 0,
+      "modelPath": "Models/Scenery/banner_v0.glb",
+      "posMeters": [
+        -3.919,
+        0.018,
+        -45.135
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.2
+    },
+    {
+      "type": "banner",
+      "variant": 0,
+      "modelPath": "Models/Scenery/banner_v0.glb",
+      "posMeters": [
+        3.919,
+        0.021,
+        -45.135
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.2
+    },
+    {
+      "type": "banner",
+      "variant": 0,
+      "modelPath": "Models/Scenery/banner_v0.glb",
+      "posMeters": [
+        12.432,
+        -0.003,
+        -28.919
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.2
+    },
+    {
+      "type": "banner",
+      "variant": 0,
+      "modelPath": "Models/Scenery/banner_v0.glb",
+      "posMeters": [
+        7.027,
+        0,
+        -30
+      ],
+      "rotYRad": 0,
+      "rotYDeg": 0,
+      "scale": 1.2
+    }
+  ],
+  "chests": [
+    {
+      "posMeters": [
+        20,
+        0.087,
+        34.054
+      ],
+      "rotYRad": 0.4,
+      "rotYDeg": 22.918,
+      "rare": false
+    },
+    {
+      "posMeters": [
+        -38.108,
+        0.075,
+        20
+      ],
+      "rotYRad": 2.3,
+      "rotYDeg": 131.78,
+      "rare": true
+    },
+    {
+      "posMeters": [
+        -7.568,
+        0.248,
+        7.838
+      ],
+      "rotYRad": 1.1,
+      "rotYDeg": 63.025,
+      "rare": false
+    },
+    {
+      "posMeters": [
+        38.108,
+        0,
+        -14.595
+      ],
+      "rotYRad": 0.5,
+      "rotYDeg": 28.648,
+      "rare": true
+    },
+    {
+      "posMeters": [
+        -9.73,
+        0,
+        -33.514
+      ],
+      "rotYRad": 2.8,
+      "rotYDeg": 160.428,
+      "rare": true
+    }
+  ],
+  "stages": [
+    {
+      "index": 0,
+      "name": "Royal Approach",
+      "kind": "lights",
+      "opensBarrierIndex": 0,
+      "crumbleFloorWebUnits": 0,
+      "crumbleFloorMeters": 0,
+      "wellHpScale": 1,
+      "lights": [
+        {
+          "kind": "true",
+          "posWeb": [
+            1100,
+            1.09,
+            2800
+          ],
+          "posMeters": [
+            14.865,
+            0.015,
+            37.838
+          ]
+        },
+        {
+          "kind": "true",
+          "posWeb": [
+            100,
+            -0.253,
+            2720
+          ],
+          "posMeters": [
+            1.351,
+            -0.003,
+            36.757
+          ]
+        }
+      ],
+      "wells": [],
+      "guardians": [],
+      "holdCircle": null,
+      "packs": [
+        {
+          "posWeb": [
+            820,
+            -0.044,
+            2800
+          ],
+          "posMeters": [
+            11.081,
+            -0.001,
+            37.838
+          ],
+          "size": 2,
+          "kinds": [
+            "brute",
+            "seer",
+            "wraith"
+          ]
+        },
+        {
+          "posWeb": [
+            120,
+            -0.262,
+            2720
+          ],
+          "posMeters": [
+            1.622,
+            -0.004,
+            36.757
+          ],
+          "size": 2,
+          "kinds": [
+            "drake",
+            "wolf",
+            "seer"
+          ]
+        }
+      ],
+      "clearMessage": "The royal way is cleared! The Pavilion Gardens open."
+    },
+    {
+      "index": 1,
+      "name": "Pavilion Gardens",
+      "kind": "wells",
+      "opensBarrierIndex": 1,
+      "crumbleFloorWebUnits": 0,
+      "crumbleFloorMeters": 0,
+      "wellHpScale": 1.25,
+      "lights": [
+        {
+          "kind": "true",
+          "posWeb": [
+            -1850,
+            2.144,
+            2250
+          ],
+          "posMeters": [
+            -25,
+            0.029,
+            30.405
+          ]
+        },
+        {
+          "kind": "true",
+          "posWeb": [
+            -2550,
+            0.145,
+            1300
+          ],
+          "posMeters": [
+            -34.459,
+            0.002,
+            17.568
+          ]
+        }
+      ],
+      "wells": [
+        {
+          "posWeb": [
+            -2240,
+            -0.002,
+            1620
+          ],
+          "posMeters": [
+            -30.27,
+            0,
+            21.892
+          ]
+        },
+        {
+          "posWeb": [
+            -2780,
+            0.955,
+            1180
+          ],
+          "posMeters": [
+            -37.568,
+            0.013,
+            15.946
+          ]
+        },
+        {
+          "posWeb": [
+            -2420,
+            0.352,
+            880
+          ],
+          "posMeters": [
+            -32.703,
+            0.005,
+            11.892
+          ]
+        }
+      ],
+      "guardians": [],
+      "holdCircle": null,
+      "packs": [
+        {
+          "posWeb": [
+            -1960,
+            1.272,
+            2040
+          ],
+          "posMeters": [
+            -26.486,
+            0.017,
+            27.568
+          ],
+          "size": 2,
+          "kinds": [
+            "spider",
+            "drake",
+            "seer"
+          ]
+        },
+        {
+          "posWeb": [
+            -2480,
+            0.112,
+            1020
+          ],
+          "posMeters": [
+            -33.514,
+            0.002,
+            13.784
+          ],
+          "size": 2,
+          "kinds": [
+            "golem",
+            "seer"
+          ]
+        }
+      ],
+      "clearMessage": "The gardens are reclaimed! The Hall of Ten Braziers opens."
+    },
+    {
+      "index": 2,
+      "name": "Hall of Ten Braziers",
+      "kind": "guardians",
+      "opensBarrierIndex": 2,
+      "crumbleFloorWebUnits": 0,
+      "crumbleFloorMeters": 0,
+      "wellHpScale": 1,
+      "lights": [
+        {
+          "kind": "true",
+          "posWeb": [
+            -1120,
+            -0.107,
+            270
+          ],
+          "posMeters": [
+            -15.135,
+            -0.001,
+            3.649
+          ]
+        },
+        {
+          "kind": "true",
+          "posWeb": [
+            450,
+            1.621,
+            240
+          ],
+          "posMeters": [
+            6.081,
+            0.022,
+            3.243
+          ]
+        }
+      ],
+      "wells": [],
+      "guardians": [
+        {
+          "name": "Vajra Crusher",
+          "kind": "brute",
+          "hpMult": 3.6,
+          "sizeMult": 1.32,
+          "power": "shockwave",
+          "posWeb": [
+            -320,
+            0.305,
+            280
+          ],
+          "posMeters": [
+            -4.324,
+            0.004,
+            3.784
+          ]
+        },
+        {
+          "name": "Crimson Weaver",
+          "kind": "spider",
+          "hpMult": 3.6,
+          "sizeMult": 1.32,
+          "power": "ring",
+          "posWeb": [
+            120,
+            0.313,
+            340
+          ],
+          "posMeters": [
+            1.622,
+            0.004,
+            4.595
+          ]
+        },
+        {
+          "name": "Gilded Drake",
+          "kind": "drake",
+          "hpMult": 3.6,
+          "sizeMult": 1.32,
+          "power": "rain",
+          "posWeb": [
+            -120,
+            0.337,
+            180
+          ],
+          "posMeters": [
+            -1.622,
+            0.005,
+            2.432
+          ]
+        }
+      ],
+      "holdCircle": null,
+      "packs": [
+        {
+          "posWeb": [
+            -760,
+            1.524,
+            280
+          ],
+          "posMeters": [
+            -10.27,
+            0.021,
+            3.784
+          ],
+          "size": 2,
+          "kinds": [
+            "brute",
+            "seer"
+          ]
+        }
+      ],
+      "clearMessage": "The three guardians fall! The Imperial Courtyard opens."
+    },
+    {
+      "index": 3,
+      "name": "Imperial Courtyard",
+      "kind": "champion",
+      "opensBarrierIndex": 3,
+      "crumbleFloorWebUnits": 0,
+      "crumbleFloorMeters": 0,
+      "wellHpScale": 1,
+      "lights": [
+        {
+          "kind": "true",
+          "posWeb": [
+            2250,
+            0.558,
+            -300
+          ],
+          "posMeters": [
+            30.405,
+            0.008,
+            -4.054
+          ]
+        },
+        {
+          "kind": "true",
+          "posWeb": [
+            2500,
+            0.204,
+            -1200
+          ],
+          "posMeters": [
+            33.784,
+            0.003,
+            -16.216
+          ]
+        }
+      ],
+      "wells": [],
+      "guardians": [
+        {
+          "name": "Marshal Dashanana",
+          "kind": "champion",
+          "hpMult": 1.25,
+          "sizeMult": 1,
+          "power": "rain",
+          "posWeb": [
+            2420,
+            0.207,
+            -1020
+          ],
+          "posMeters": [
+            32.703,
+            0.003,
+            -13.784
+          ]
+        }
+      ],
+      "holdCircle": null,
+      "packs": [
+        {
+          "posWeb": [
+            2160,
+            0.879,
+            -240
+          ],
+          "posMeters": [
+            29.189,
+            0.012,
+            -3.243
+          ],
+          "size": 2,
+          "kinds": [
+            "golem",
+            "drake",
+            "seer"
+          ]
+        }
+      ],
+      "clearMessage": "Dashanana yields! The Throne Court opens."
+    },
+    {
+      "index": 4,
+      "name": "Throne Court",
+      "kind": "altar",
+      "opensBarrierIndex": -1,
+      "crumbleFloorWebUnits": 0,
+      "crumbleFloorMeters": 0,
+      "wellHpScale": 1,
+      "lights": [
+        {
+          "kind": "true",
+          "posWeb": [
+            0,
+            0,
+            -2550
+          ],
+          "posMeters": [
+            0,
+            0,
+            -34.459
+          ]
+        }
+      ],
+      "wells": [],
+      "guardians": [],
+      "holdCircle": null,
+      "packs": [
+        {
+          "posWeb": [
+            780,
+            0.008,
+            -2420
+          ],
+          "posMeters": [
+            10.541,
+            0,
+            -32.703
+          ],
+          "size": 2,
+          "kinds": [
+            "golem",
+            "drake",
+            "seer"
+          ]
+        }
+      ],
+      "clearMessage": "Ten crowns stir! Ravana rises before the Great Gate."
+    }
+  ]
+}

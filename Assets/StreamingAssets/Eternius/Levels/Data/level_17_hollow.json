@@ -1,0 +1,170 @@
+{
+ "levelNumber": 17,
+ "id": "jormungandr",
+ "placeName": "Jormungandr's Hollow",
+ "gateTitle": "The Drowned Coil",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "wetstone",
+  "edge": "water",
+  "liquid": "water",
+  "sky": "drowned",
+  "weather": "dust",
+  "flora": "reeds",
+  "landmark": null,
+  "banner": null,
+  "torches": false,
+  "low": "#122624",
+  "high": "#34544c",
+  "path": "#3f5852",
+  "moss": "#2f7856",
+  "fog": "#0a2247",
+  "fogDensity": 0.00013,
+  "sun": "#9cc4ff",
+  "sunInt": 2.3,
+  "hemiSky": "#6aa8ff",
+  "hemiGround": "#08163a",
+  "sunDir": [
+   -900,
+   1500,
+   -1600
+  ]
+ },
+ "colors": {
+  "colour": "#5cc8ff",
+  "dark": "#2a6bd8",
+  "mist": [
+   "#03201c",
+   "#0c6b58",
+   "#a8ff5a"
+  ],
+  "note": 43
+ },
+ "terrain": {
+  "worldSizeMeters": 80.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 35.0
+ },
+ "start": {
+  "posMeters": [
+   0.0,
+   0,
+   -12.5
+  ],
+  "yawDeg": 0
+ },
+ "bossCourt": {
+  "posMeters": [
+   0.0,
+   0,
+   6.0
+  ],
+  "radiusMeters": 6
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    0.0,
+    0,
+    -12.5
+   ],
+   [
+    0.0,
+    0,
+    0.0
+   ]
+  ],
+  [
+   [
+    0.0,
+    0,
+    0.0
+   ],
+   [
+    0.0,
+    0,
+    6.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    12.0,
+    0,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -12.0,
+    0,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "The Two Who Keep Watch",
+   "kind": "guardians",
+   "opensBarrierIndex": -1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "holdCircle": null,
+   "packs": [],
+   "clearMessage": "The bubble breaks.",
+   "guardians": [
+    {
+     "name": "Tide Keeper",
+     "kind": "brute",
+     "hpMult": 3.4,
+     "sizeMult": 1.45,
+     "power": null,
+     "posMeters": [
+      5.5,
+      0,
+      4.5
+     ]
+    },
+    {
+     "name": "Deep Keeper",
+     "kind": "brute",
+     "hpMult": 3.4,
+     "sizeMult": 1.45,
+     "power": null,
+     "posMeters": [
+      -5.5,
+      0,
+      4.5
+     ]
+    }
+   ]
+  }
+ ],
+ "cave": {
+  "radius": 32.0
+ }
+}

@@ -1,0 +1,939 @@
+{
+  "unitsPerMeter": 74,
+  "scalingFormulas": {
+    "enemyHp": "baseHp * level.foes * (1 + gateIndex * 0.13) * (playerCount > 1 ? 1.35 : 1)",
+    "rareEnemy": {
+      "hpMult": 5,
+      "sizeMult": 1.4,
+      "coinMult": 4,
+      "dropsRareChest": true
+    },
+    "eliteEnemy": {
+      "coinMult": 3
+    },
+    "wellHp": "165 * wellHpScale * level.foes * (1 + gateIndex * 0.16) * (playerCount > 1 ? 1.4 : 1)",
+    "bossHp": "2050 * (0.75 + gateIndex * 0.64) * (playerCount > 1 ? 1.6 : 1) * (realm.health || 1) * level.health * (hasTwist('tyrant') ? 1.3 : 1)"
+  },
+  "archetypes": [
+    {
+      "id": "wraith",
+      "displayName": "Wraith",
+      "hp": 26,
+      "speedWebUnits": 262,
+      "speedMetersPerSec": 3.541,
+      "sizeScale": 1,
+      "reachWebUnits": 68,
+      "reachMeters": 0.919,
+      "damageLives": 0.8,
+      "damageHp": 16,
+      "preferredDistanceWebUnits": 0,
+      "preferredDistanceMeters": 0,
+      "xpReward": 10,
+      "coinReward": 4,
+      "modelPath": "Models/Characters/ganfaul.glb"
+    },
+    {
+      "id": "imp",
+      "displayName": "Imp",
+      "hp": 11,
+      "speedWebUnits": 345,
+      "speedMetersPerSec": 4.662,
+      "sizeScale": 0.62,
+      "reachWebUnits": 54,
+      "reachMeters": 0.73,
+      "damageLives": 0.4,
+      "damageHp": 8,
+      "preferredDistanceWebUnits": 0,
+      "preferredDistanceMeters": 0,
+      "xpReward": 4,
+      "coinReward": 2,
+      "modelPath": "Models/Heroes_Procedural/imp.glb"
+    },
+    {
+      "id": "seer",
+      "displayName": "Dark Seer",
+      "hp": 22,
+      "speedWebUnits": 215,
+      "speedMetersPerSec": 2.905,
+      "sizeScale": 1,
+      "reachWebUnits": 60,
+      "reachMeters": 0.811,
+      "damageLives": 0.6,
+      "damageHp": 12,
+      "preferredDistanceWebUnits": 620,
+      "preferredDistanceMeters": 8.378,
+      "xpReward": 13,
+      "coinReward": 6,
+      "modelPath": "Models/Characters/skeleton.glb"
+    },
+    {
+      "id": "brute",
+      "displayName": "Brute",
+      "hp": 95,
+      "speedWebUnits": 165,
+      "speedMetersPerSec": 2.23,
+      "sizeScale": 1.75,
+      "reachWebUnits": 105,
+      "reachMeters": 1.419,
+      "damageLives": 1.2,
+      "damageHp": 24,
+      "preferredDistanceWebUnits": 0,
+      "preferredDistanceMeters": 0,
+      "xpReward": 26,
+      "coinReward": 10,
+      "modelPath": "Models/Characters/maw.glb"
+    },
+    {
+      "id": "champion",
+      "displayName": "Champion",
+      "hp": 560,
+      "speedWebUnits": 235,
+      "speedMetersPerSec": 3.176,
+      "sizeScale": 2.5,
+      "reachWebUnits": 135,
+      "reachMeters": 1.824,
+      "damageLives": 1.2,
+      "damageHp": 24,
+      "preferredDistanceWebUnits": 0,
+      "preferredDistanceMeters": 0,
+      "xpReward": 110,
+      "coinReward": 45,
+      "modelPath": "Models/Characters/warrok.glb"
+    },
+    {
+      "id": "wolf",
+      "displayName": "Gloom Wolf",
+      "hp": 24,
+      "speedWebUnits": 300,
+      "speedMetersPerSec": 4.054,
+      "sizeScale": 1.05,
+      "reachWebUnits": 72,
+      "reachMeters": 0.973,
+      "damageLives": 0.6,
+      "damageHp": 12,
+      "preferredDistanceWebUnits": 0,
+      "preferredDistanceMeters": 0,
+      "xpReward": 11,
+      "coinReward": 5,
+      "modelPath": "Models/Heroes_Procedural/wolf.glb"
+    },
+    {
+      "id": "spider",
+      "displayName": "Widow Spider",
+      "hp": 18,
+      "speedWebUnits": 275,
+      "speedMetersPerSec": 3.716,
+      "sizeScale": 0.95,
+      "reachWebUnits": 66,
+      "reachMeters": 0.892,
+      "damageLives": 0.5,
+      "damageHp": 10,
+      "preferredDistanceWebUnits": 0,
+      "preferredDistanceMeters": 0,
+      "xpReward": 9,
+      "coinReward": 4,
+      "modelPath": "Models/Beasts/spider.glb"
+    },
+    {
+      "id": "drake",
+      "displayName": "Drake",
+      "hp": 20,
+      "speedWebUnits": 250,
+      "speedMetersPerSec": 3.378,
+      "sizeScale": 1,
+      "reachWebUnits": 60,
+      "reachMeters": 0.811,
+      "damageLives": 0.6,
+      "damageHp": 12,
+      "preferredDistanceWebUnits": 480,
+      "preferredDistanceMeters": 6.486,
+      "xpReward": 14,
+      "coinReward": 7,
+      "modelPath": "Models/Beasts/dragon.glb"
+    },
+    {
+      "id": "golem",
+      "displayName": "Stone Golem",
+      "hp": 130,
+      "speedWebUnits": 140,
+      "speedMetersPerSec": 1.892,
+      "sizeScale": 1.55,
+      "reachWebUnits": 112,
+      "reachMeters": 1.514,
+      "damageLives": 1.3,
+      "damageHp": 26,
+      "preferredDistanceWebUnits": 0,
+      "preferredDistanceMeters": 0,
+      "xpReward": 34,
+      "coinReward": 14,
+      "modelPath": "Models/Heroes_Procedural/golem.glb"
+    }
+  ],
+  "bossBreathTypes": {
+    "fire": {
+      "style": 0,
+      "len": 1180,
+      "cone": 0.25,
+      "warn": 0.78,
+      "dur": 3.4,
+      "sweep": 0.62,
+      "hurt": 0.9
+    },
+    "lightning": {
+      "style": 1,
+      "len": 1140,
+      "cone": 0.23,
+      "warn": 0.76,
+      "dur": 2.8,
+      "sweep": 0.54,
+      "hurt": 0.9
+    },
+    "venom": {
+      "style": 2,
+      "len": 1080,
+      "cone": 0.27,
+      "warn": 0.78,
+      "dur": 2.9,
+      "sweep": 0.52,
+      "hurt": 0.9
+    },
+    "hellfire": {
+      "style": 3,
+      "len": 1100,
+      "cone": 0.25,
+      "warn": 0.76,
+      "dur": 2.8,
+      "sweep": 0.54,
+      "hurt": 0.9
+    }
+  },
+  "bosses": [
+    {
+      "gateNumber": 1,
+      "id": "janus",
+      "name": "Janus",
+      "shadowName": "The Deceiver",
+      "healthMultiplier": 1,
+      "hasTwinIllusion": false,
+      "breathType": null,
+      "moves": [
+        "volley",
+        "ring",
+        "slam"
+      ],
+      "special": {
+        "id": "swap",
+        "name": "Two Doors",
+        "durationSec": 2.4,
+        "description": "Swaps positions with its flickering double and fires aimed spreads from both faces."
+      },
+      "movementStyle": {
+        "move": "blink",
+        "min": 520,
+        "max": 820,
+        "speed": 240,
+        "hover": 0,
+        "step": 3.4
+      },
+      "colors": {
+        "colour": "#ffd257",
+        "dark": "#a86bff",
+        "mist": [
+          "#120a2e",
+          "#5a2a8c",
+          "#ffb840"
+        ],
+        "note": 45
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/janus.glb",
+      "bossLook": {
+        "bodyId": "ganfaul",
+        "skinnedBodyModelPath": "Models/Characters/ganfaul.glb",
+        "keepProceduralHead": true,
+        "tintHex": null,
+        "headAttachNote": "Shrink Mixamo neck/head bone scale to 0.02 and parent the custom procedural head mesh from proceduralModelPath to the neck bone (+0.08m Y)."
+      },
+      "portraitLight": "Textures/Portraits/janus-light.png",
+      "portraitShadow": "Textures/Portraits/janus-shadow.png",
+      "portraitPrime": "Textures/Portraits/janus-prime.png"
+    },
+    {
+      "gateNumber": 2,
+      "id": "jormungandr",
+      "name": "Jormungandr",
+      "shadowName": "The Consumer",
+      "healthMultiplier": 1,
+      "hasTwinIllusion": false,
+      "breathType": "venom",
+      "moves": [
+        "charge",
+        "breath",
+        "ring",
+        "rain"
+      ],
+      "special": {
+        "id": "wall",
+        "name": "Venom Tide",
+        "durationSec": 2.6,
+        "description": "Fires advancing horizontal walls of venom bolts with a single safe gap."
+      },
+      "movementStyle": {
+        "move": "glide",
+        "min": 480,
+        "max": 720,
+        "speed": 265,
+        "hover": 0,
+        "step": 0
+      },
+      "colors": {
+        "colour": "#5dffb0",
+        "dark": "#3fdc1e",
+        "mist": [
+          "#03201c",
+          "#0c6b58",
+          "#a8ff5a"
+        ],
+        "note": 43
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/jormungandr.glb",
+      "bossLook": null,
+      "portraitLight": "Textures/Portraits/jormungandr-light.png",
+      "portraitShadow": "Textures/Portraits/jormungandr-shadow.png",
+      "portraitPrime": "Textures/Portraits/jormungandr-prime.png"
+    },
+    {
+      "gateNumber": 3,
+      "id": "anubis",
+      "name": "Anubis",
+      "shadowName": "The False Arbiter",
+      "healthMultiplier": 1,
+      "hasTwinIllusion": false,
+      "breathType": null,
+      "moves": [
+        "rain",
+        "volley",
+        "slam"
+      ],
+      "special": {
+        "id": "halves",
+        "name": "The Scales Fall",
+        "durationSec": 2.9,
+        "description": "Marks two alternating half-arenas with delayed ground blasts."
+      },
+      "movementStyle": {
+        "move": "stalk",
+        "min": 440,
+        "max": 680,
+        "speed": 185,
+        "hover": 0,
+        "step": 0
+      },
+      "colors": {
+        "colour": "#ffe27a",
+        "dark": "#a05cff",
+        "mist": [
+          "#141004",
+          "#6e5413",
+          "#3ad6d0"
+        ],
+        "note": 40
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/anubis.glb",
+      "bossLook": {
+        "bodyId": "warrok",
+        "skinnedBodyModelPath": "Models/Characters/warrok.glb",
+        "keepProceduralHead": true,
+        "tintHex": "#b9a6e8",
+        "headAttachNote": "Shrink Mixamo neck/head bone scale to 0.02 and parent the custom procedural head mesh from proceduralModelPath to the neck bone (+0.08m Y)."
+      },
+      "portraitLight": "Textures/Portraits/anubis-light.png",
+      "portraitShadow": "Textures/Portraits/anubis-shadow.png",
+      "portraitPrime": "Textures/Portraits/anubis-prime.png"
+    },
+    {
+      "gateNumber": 4,
+      "id": "apep",
+      "name": "Apep",
+      "shadowName": "The Annihilator",
+      "healthMultiplier": 1,
+      "hasTwinIllusion": false,
+      "breathType": "fire",
+      "moves": [
+        "spiral",
+        "charge",
+        "slam"
+      ],
+      "special": {
+        "id": "sweep",
+        "name": "Sun Eater",
+        "durationSec": 3.4,
+        "description": "Sweeps a wide roaring flame cone across the arena."
+      },
+      "movementStyle": {
+        "move": "slither",
+        "min": 430,
+        "max": 680,
+        "speed": 275,
+        "hover": 0,
+        "step": 0
+      },
+      "colors": {
+        "colour": "#ff9a1f",
+        "dark": "#ff2a14",
+        "mist": [
+          "#100202",
+          "#2a0705",
+          "#ff6a2a"
+        ],
+        "note": 38
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/apep.glb",
+      "bossLook": null,
+      "portraitLight": "Textures/Portraits/apep-light.png",
+      "portraitShadow": "Textures/Portraits/apep-shadow.png",
+      "portraitPrime": "Textures/Portraits/apep-prime.png"
+    },
+    {
+      "gateNumber": 5,
+      "id": "raven",
+      "name": "Raven",
+      "shadowName": "The Manipulator",
+      "healthMultiplier": 1,
+      "hasTwinIllusion": false,
+      "breathType": null,
+      "moves": [
+        "volley",
+        "summon",
+        "rain"
+      ],
+      "special": {
+        "id": "hang",
+        "name": "Feathers Wait",
+        "durationSec": 2.4,
+        "description": "Summons hovering feather bolts around the player that launch inward."
+      },
+      "movementStyle": {
+        "move": "hover",
+        "min": 500,
+        "max": 800,
+        "speed": 280,
+        "hover": 105,
+        "step": 0
+      },
+      "colors": {
+        "colour": "#ffcf8a",
+        "dark": "#ff4058",
+        "mist": [
+          "#07060f",
+          "#2b1d4d",
+          "#8f6bd0"
+        ],
+        "note": 42
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/raven.glb",
+      "bossLook": {
+        "bodyId": "ganfaul",
+        "skinnedBodyModelPath": "Models/Characters/ganfaul.glb",
+        "keepProceduralHead": true,
+        "tintHex": "#8f86b8",
+        "headAttachNote": "Shrink Mixamo neck/head bone scale to 0.02 and parent the custom procedural head mesh from proceduralModelPath to the neck bone (+0.08m Y)."
+      },
+      "portraitLight": "Textures/Portraits/raven-light.png",
+      "portraitShadow": "Textures/Portraits/raven-shadow.png",
+      "portraitPrime": "Textures/Portraits/raven-prime.png"
+    },
+    {
+      "gateNumber": 6,
+      "id": "ravana",
+      "name": "Ravana",
+      "shadowName": "The Dominator",
+      "healthMultiplier": 0.6,
+      "hasTwinIllusion": false,
+      "breathType": null,
+      "moves": [
+        "ring",
+        "slam",
+        "volley"
+      ],
+      "special": {
+        "id": "fans",
+        "name": "Ten Blades",
+        "durationSec": 3,
+        "description": "Fires rotating double-layered radial fans of ten blades."
+      },
+      "movementStyle": {
+        "move": "stomp",
+        "min": 400,
+        "max": 640,
+        "speed": 235,
+        "hover": 0,
+        "step": 1.4
+      },
+      "colors": {
+        "colour": "#ffc93d",
+        "dark": "#ff5326",
+        "mist": [
+          "#1d0503",
+          "#7d1c0a",
+          "#ffab2e"
+        ],
+        "note": 45
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/ravana.glb",
+      "bossLook": {
+        "bodyId": "warrok",
+        "skinnedBodyModelPath": "Models/Characters/warrok.glb",
+        "keepProceduralHead": true,
+        "tintHex": "#ffb49a",
+        "headAttachNote": "Shrink Mixamo neck/head bone scale to 0.02 and parent the custom procedural head mesh from proceduralModelPath to the neck bone (+0.08m Y)."
+      },
+      "portraitLight": "Textures/Portraits/ravana-light.png",
+      "portraitShadow": "Textures/Portraits/ravana-shadow.png",
+      "portraitPrime": "Textures/Portraits/ravana-prime.png"
+    },
+    {
+      "gateNumber": 7,
+      "id": "vali",
+      "name": "Vali",
+      "shadowName": "The Avenger",
+      "healthMultiplier": 1,
+      "hasTwinIllusion": false,
+      "breathType": null,
+      "moves": [
+        "charge",
+        "slam",
+        "charge"
+      ],
+      "special": {
+        "id": "hammer",
+        "name": "The Hammer Comes Down",
+        "durationSec": 3.3,
+        "description": "Leaps high and slams the ground three times with jumpable shockwaves."
+      },
+      "movementStyle": {
+        "move": "stomp",
+        "min": 410,
+        "max": 650,
+        "speed": 245,
+        "hover": 0,
+        "step": 1.2
+      },
+      "colors": {
+        "colour": "#ff9d3c",
+        "dark": "#ff3b3b",
+        "mist": [
+          "#180804",
+          "#7a2c0c",
+          "#ffd06b"
+        ],
+        "note": 47
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/vali.glb",
+      "bossLook": {
+        "bodyId": "paladin",
+        "skinnedBodyModelPath": "Models/Characters/paladin.glb",
+        "keepProceduralHead": false,
+        "tintHex": "#b8cdf0",
+        "headAttachNote": "Use the full Mixamo skinned body and head directly."
+      },
+      "portraitLight": "Textures/Portraits/vali-light.png",
+      "portraitShadow": "Textures/Portraits/vali-shadow.png",
+      "portraitPrime": "Textures/Portraits/vali-prime.png"
+    },
+    {
+      "gateNumber": 8,
+      "id": "vritra",
+      "name": "Vritra",
+      "shadowName": "The Destroyer",
+      "healthMultiplier": 1,
+      "hasTwinIllusion": false,
+      "breathType": "lightning",
+      "moves": [
+        "rain",
+        "breath",
+        "spiral",
+        "charge"
+      ],
+      "special": {
+        "id": "web",
+        "name": "Lightning Web",
+        "durationSec": 2.6,
+        "description": "Radiates expanding radial spoke patterns of delayed lightning marks."
+      },
+      "movementStyle": {
+        "move": "dragon",
+        "min": 480,
+        "max": 760,
+        "speed": 265,
+        "hover": 240,
+        "step": 4.5
+      },
+      "colors": {
+        "colour": "#6fdcff",
+        "dark": "#5a7bff",
+        "mist": [
+          "#04101f",
+          "#164a7d",
+          "#a6f0ff"
+        ],
+        "note": 44
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/vritra.glb",
+      "bossLook": null,
+      "portraitLight": "Textures/Portraits/vritra-light.png",
+      "portraitShadow": "Textures/Portraits/vritra-shadow.png",
+      "portraitPrime": "Textures/Portraits/vritra-prime.png"
+    },
+    {
+      "gateNumber": 9,
+      "id": "iris",
+      "name": "Iris",
+      "shadowName": "The Illusionist",
+      "healthMultiplier": 0.9,
+      "hasTwinIllusion": true,
+      "breathType": null,
+      "moves": [
+        "volley",
+        "spiral",
+        "ring"
+      ],
+      "special": {
+        "id": "cage",
+        "name": "Prism Cage",
+        "durationSec": 2.8,
+        "description": "Surrounds the player with closing rings of prism bolts with an escape gap."
+      },
+      "movementStyle": {
+        "move": "hover",
+        "min": 560,
+        "max": 880,
+        "speed": 275,
+        "hover": 110,
+        "step": 2.2
+      },
+      "colors": {
+        "colour": "#ffe9a8",
+        "dark": "#b45cff",
+        "mist": [
+          "#1a1030",
+          "#8a4a8f",
+          "#ffd7f0"
+        ],
+        "note": 50
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/iris.glb",
+      "bossLook": {
+        "bodyId": "maria",
+        "skinnedBodyModelPath": "Models/Characters/maria.glb",
+        "keepProceduralHead": false,
+        "tintHex": "#ffc4ec",
+        "headAttachNote": "Use the full Mixamo skinned body and head directly."
+      },
+      "portraitLight": "Textures/Portraits/iris-light.png",
+      "portraitShadow": "Textures/Portraits/iris-shadow.png",
+      "portraitPrime": "Textures/Portraits/iris-prime.png"
+    },
+    {
+      "gateNumber": 10,
+      "id": "iblis",
+      "name": "Iblis",
+      "shadowName": "The Corruptor",
+      "healthMultiplier": 1,
+      "hasTwinIllusion": false,
+      "breathType": "hellfire",
+      "moves": [
+        "summon",
+        "breath",
+        "rain",
+        "volley"
+      ],
+      "special": {
+        "id": "pools",
+        "name": "Hell Opens",
+        "durationSec": 1.8,
+        "description": "Drops lingering burning hellfire pools across the floor."
+      },
+      "movementStyle": {
+        "move": "blink",
+        "min": 450,
+        "max": 740,
+        "speed": 220,
+        "hover": 0,
+        "step": 4
+      },
+      "colors": {
+        "colour": "#e0ff55",
+        "dark": "#c04dff",
+        "mist": [
+          "#160616",
+          "#6a1f5e",
+          "#ff7a3c"
+        ],
+        "note": 39
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/iblis.glb",
+      "bossLook": {
+        "bodyId": "maw",
+        "skinnedBodyModelPath": "Models/Characters/maw.glb",
+        "keepProceduralHead": false,
+        "tintHex": "#ff9a7a",
+        "headAttachNote": "Use the full Mixamo skinned body and head directly."
+      },
+      "portraitLight": "Textures/Portraits/iblis-light.png",
+      "portraitShadow": "Textures/Portraits/iblis-shadow.png",
+      "portraitPrime": "Textures/Portraits/iblis-prime.png"
+    },
+    {
+      "gateNumber": 11,
+      "id": "sigyn",
+      "name": "Sigyn",
+      "shadowName": "The Martyr",
+      "healthMultiplier": 0.8,
+      "hasTwinIllusion": false,
+      "breathType": null,
+      "moves": [
+        "ring",
+        "rain",
+        "volley"
+      ],
+      "special": {
+        "id": "tears",
+        "name": "Falling Tears",
+        "durationSec": 3.2,
+        "description": "Calls down a spiraling cascade of delayed ground strikes."
+      },
+      "movementStyle": {
+        "move": "hover",
+        "min": 540,
+        "max": 840,
+        "speed": 235,
+        "hover": 95,
+        "step": 0
+      },
+      "colors": {
+        "colour": "#ffdf9e",
+        "dark": "#ff5230",
+        "mist": [
+          "#141226",
+          "#4d5090",
+          "#ffd6a0"
+        ],
+        "note": 48
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/sigyn.glb",
+      "bossLook": {
+        "bodyId": "maria",
+        "skinnedBodyModelPath": "Models/Characters/maria.glb",
+        "keepProceduralHead": false,
+        "tintHex": "#8fe0cc",
+        "headAttachNote": "Use the full Mixamo skinned body and head directly."
+      },
+      "portraitLight": "Textures/Portraits/sigyn-light.png",
+      "portraitShadow": "Textures/Portraits/sigyn-shadow.png",
+      "portraitPrime": "Textures/Portraits/sigyn-prime.png"
+    },
+    {
+      "gateNumber": 12,
+      "id": "set",
+      "name": "Set",
+      "shadowName": "The Betrayer",
+      "healthMultiplier": 1,
+      "hasTwinIllusion": false,
+      "breathType": null,
+      "moves": [
+        "charge",
+        "summon",
+        "spiral"
+      ],
+      "special": {
+        "id": "chase",
+        "name": "Beneath the Sand",
+        "durationSec": 3.2,
+        "description": "Burrows a chasing ground trail beneath the player."
+      },
+      "movementStyle": {
+        "move": "burrow",
+        "min": 440,
+        "max": 720,
+        "speed": 255,
+        "hover": 0,
+        "step": 5.2
+      },
+      "colors": {
+        "colour": "#ffbe45",
+        "dark": "#8f5bff",
+        "mist": [
+          "#1a0e04",
+          "#7d4a12",
+          "#38c6d6"
+        ],
+        "note": 41
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/set.glb",
+      "bossLook": {
+        "bodyId": "demon",
+        "skinnedBodyModelPath": "Models/Characters/demon.glb",
+        "keepProceduralHead": true,
+        "tintHex": "#ffb080",
+        "headAttachNote": "Shrink Mixamo neck/head bone scale to 0.02 and parent the custom procedural head mesh from proceduralModelPath to the neck bone (+0.08m Y)."
+      },
+      "portraitLight": "Textures/Portraits/set-light.png",
+      "portraitShadow": "Textures/Portraits/set-shadow.png",
+      "portraitPrime": "Textures/Portraits/set-prime.png"
+    },
+    {
+      "gateNumber": 13,
+      "id": "horus",
+      "name": "Odin",
+      "shadowName": "The Blinded King",
+      "healthMultiplier": 0.9,
+      "hasTwinIllusion": false,
+      "breathType": null,
+      "moves": [
+        "volley",
+        "rain",
+        "spiral"
+      ],
+      "special": {
+        "id": "dive",
+        "name": "Raven Dive",
+        "durationSec": 3.6,
+        "description": "Repeated high dives creating shockwaves and radial bolt bursts."
+      },
+      "movementStyle": {
+        "move": "swoop",
+        "min": 500,
+        "max": 840,
+        "speed": 295,
+        "hover": 220,
+        "step": 4.2
+      },
+      "colors": {
+        "colour": "#9fd4ff",
+        "dark": "#ffb03a",
+        "mist": [
+          "#050d26",
+          "#20489a",
+          "#ffe08a"
+        ],
+        "note": 52
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/horus.glb",
+      "bossLook": {
+        "bodyId": "paladin",
+        "skinnedBodyModelPath": "Models/Characters/paladin.glb",
+        "keepProceduralHead": true,
+        "tintHex": "#ffe3a0",
+        "headAttachNote": "Shrink Mixamo neck/head bone scale to 0.02 and parent the custom procedural head mesh from proceduralModelPath to the neck bone (+0.08m Y)."
+      },
+      "portraitLight": "Textures/Portraits/horus-light.png",
+      "portraitShadow": "Textures/Portraits/horus-shadow.png",
+      "portraitPrime": "Textures/Portraits/horus-prime.png"
+    },
+    {
+      "gateNumber": 14,
+      "id": "morrigan",
+      "name": "Hecate",
+      "shadowName": "The Doom Caller",
+      "healthMultiplier": 1,
+      "hasTwinIllusion": false,
+      "breathType": null,
+      "moves": [
+        "summon",
+        "spiral",
+        "charge"
+      ],
+      "special": {
+        "id": "murder",
+        "name": "The Night Flock",
+        "durationSec": 3,
+        "description": "Sends sweeping lines of crows across the arena with safe gaps."
+      },
+      "movementStyle": {
+        "move": "hover",
+        "min": 460,
+        "max": 740,
+        "speed": 285,
+        "hover": 100,
+        "step": 3.6
+      },
+      "colors": {
+        "colour": "#ff8fb0",
+        "dark": "#d0214f",
+        "mist": [
+          "#0f0408",
+          "#5e1230",
+          "#c9a0ff"
+        ],
+        "note": 38
+      },
+      "bossCoinReward": 150,
+      "bossXpReward": 300,
+      "proceduralModelPath": "Models/Heroes_Procedural/morrigan.glb",
+      "bossLook": {
+        "bodyId": "maria",
+        "skinnedBodyModelPath": "Models/Characters/maria.glb",
+        "keepProceduralHead": false,
+        "tintHex": "#a0526e",
+        "headAttachNote": "Use the full Mixamo skinned body and head directly."
+      },
+      "portraitLight": "Textures/Portraits/morrigan-light.png",
+      "portraitShadow": "Textures/Portraits/morrigan-shadow.png",
+      "portraitPrime": "Textures/Portraits/morrigan-prime.png"
+    }
+  ],
+  "guardianSpecialAbilities": {
+    "ring": {
+      "cooldownSec": 4.8,
+      "projectileCount": 10,
+      "speedWebUnits": 430,
+      "damageLives": 0.55
+    },
+    "rain": {
+      "cooldownSec": 4.8,
+      "markCount": 3,
+      "radiusWebUnits": 135,
+      "delaySec": 1.05
+    },
+    "shockwave": {
+      "cooldownSec": 4.8,
+      "maxRadiusWebUnits": 980,
+      "jumpable": true,
+      "hasSafeGap": true
+    },
+    "summon": {
+      "cooldownSec": 4,
+      "maxActiveShadows": 14,
+      "summons": [
+        "wraith",
+        "seer"
+      ]
+    }
+  }
+}

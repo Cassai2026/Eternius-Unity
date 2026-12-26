@@ -1,0 +1,554 @@
+{
+ "levelNumber": 14,
+ "id": "morrigan",
+ "placeName": "The Last Crossroads",
+ "gateTitle": "The Final Gate",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "forest",
+  "edge": "forest",
+  "sky": "forest",
+  "weather": "leaves",
+  "flora": "ferns",
+  "landmark": "lm_morrigan",
+  "banner": "#b81d48",
+  "torches": true,
+  "low": "#1c131c",
+  "high": "#462c3c",
+  "path": "#3b2b2c",
+  "moss": "#384a32",
+  "fog": "#2a1450",
+  "fogDensity": 0.00015,
+  "sun": "#e4d0ff",
+  "sunInt": 2.1,
+  "hemiSky": "#a870a0",
+  "hemiGround": "#140810",
+  "sunDir": [
+   -1100,
+   1400,
+   -1400
+  ]
+ },
+ "colors": {
+  "colour": "#ff8fb0",
+  "dark": "#d0214f",
+  "mist": [
+   "#0f0408",
+   "#5e1230",
+   "#c9a0ff"
+  ],
+  "note": 38
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "start": {
+  "posMeters": [
+   -1.352,
+   0,
+   -3.715
+  ],
+  "yawDeg": 20.0
+ },
+ "bossCourt": {
+  "posMeters": [
+   20.915,
+   8.0,
+   84.207
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    -1.352,
+    0,
+    -3.715
+   ],
+   [
+    -0.0,
+    0,
+    0.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Tripo/et_weapon_eternius_last_blade.glb",
+   "posMeters": [
+    -1000.0,
+    13,
+    3.75
+   ],
+   "rotYDeg": 90,
+   "targetHeightMeters": 6.88
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Props/gothic_statue.glb",
+   "posMeters": [
+    -996.5,
+    13,
+    3.0
+   ],
+   "rotYDeg": 20,
+   "targetHeightMeters": 3.12
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Props/gothic_statue.glb",
+   "posMeters": [
+    -1003.75,
+    13,
+    4.0
+   ],
+   "rotYDeg": -20,
+   "targetHeightMeters": 3.12
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Packs/KayKitDungeon/sword_shield_gold.gltf.glb",
+   "posMeters": [
+    -998.0,
+    13,
+    3.5
+   ],
+   "rotYDeg": 180,
+   "targetHeightMeters": 1.25
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    4.023,
+    4.0,
+    26.595
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    16.772,
+    8.0,
+    60.659
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    1.176,
+    0.0,
+    -3.23
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -2.32,
+    4.0,
+    28.295
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    28.059,
+    6.4,
+    37.476
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    -997.0,
+    13,
+    1.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -996.0,
+    13,
+    -0.5
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -1000.0,
+    13,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "First Crossroads",
+   "kind": "wells",
+   "opensBarrierIndex": 0,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [
+    {
+     "posMeters": [
+      3.237,
+      0.0,
+      0.868
+     ]
+    },
+    {
+     "posMeters": [
+      -1.922,
+      0.0,
+      2.745
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "wraith",
+      "wolf",
+      "treant_thin"
+     ],
+     "posMeters": [
+      0.176,
+      0.0,
+      0.485
+     ]
+    },
+    {
+     "size": 3,
+     "kinds": [
+      "wolf",
+      "treant_thin",
+      "spider"
+     ],
+     "posMeters": [
+      2.654,
+      0.0,
+      -0.232
+     ]
+    }
+   ],
+   "clearMessage": "First Crossroads is done. The next gate opens."
+  },
+  {
+   "index": 1,
+   "name": "Crow Barrows",
+   "kind": "guardians",
+   "opensBarrierIndex": 1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Crow Barrows Guard I",
+     "kind": "drake",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      5.079,
+      4.0,
+      36.874
+     ]
+    },
+    {
+     "name": "Crow Barrows Guard II",
+     "kind": "brute",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      -1.187,
+      4.0,
+      36.449
+     ]
+    },
+    {
+     "name": "Crow Barrows Guard III",
+     "kind": "golem",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      6.968,
+      4.0,
+      30.772
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "wolf",
+      "treant_thin",
+      "spider"
+     ],
+     "posMeters": [
+      2.572,
+      4.0,
+      33.866
+     ]
+    },
+    {
+     "size": 3,
+     "kinds": [
+      "treant_thin",
+      "spider",
+      "wraith"
+     ],
+     "posMeters": [
+      7.288,
+      4.0,
+      32.938
+     ]
+    }
+   ],
+   "clearMessage": "Crow Barrows is done. The next gate opens."
+  },
+  {
+   "index": 2,
+   "name": "Three Torches Wood",
+   "kind": "lights",
+   "opensBarrierIndex": 2,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      18.897,
+      8.0,
+      63.307
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      12.447,
+      8.0,
+      65.035
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "treant_thin",
+      "spider",
+      "wraith"
+     ],
+     "posMeters": [
+      15.73,
+      8.0,
+      64.387
+     ]
+    },
+    {
+     "size": 3,
+     "kinds": [
+      "spider",
+      "wraith",
+      "wolf"
+     ],
+     "posMeters": [
+      18.26,
+      8.0,
+      63.889
+     ]
+    }
+   ],
+   "clearMessage": "Three Torches Wood is done. The next gate opens."
+  },
+  {
+   "index": 3,
+   "name": "Moon Altar",
+   "kind": "altar",
+   "opensBarrierIndex": -1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      26.025,
+      8.0,
+      83.359
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "spider",
+      "wraith",
+      "wolf"
+     ],
+     "posMeters": [
+      21.113,
+      8.0,
+      84.979
+     ]
+    }
+   ],
+   "clearMessage": "The seal breaks. The last keeper wakes."
+  }
+ ],
+ "journey": {
+  "model": "Models/Journey/void.glb",
+  "walk": "Models/Journey/void_walk.glb",
+  "wider": 1.25,
+  "tint": [
+   0.613,
+   0.551,
+   0.696
+  ],
+  "fog": "#2a1450",
+  "fogDensity": 0.006,
+  "sun": "#e4d0ff",
+  "sky": "#c4b0ec",
+  "glow": "#c070ff",
+  "element": "Shadow",
+  "exposure": 0.4,
+  "arenaLight": 1.7,
+  "court": [
+   -66.93,
+   269.46,
+   8.0
+  ],
+  "hide": null,
+  "stairs": [
+   [
+    -87.92,
+    130.51,
+    -86.1,
+    140.85,
+    4.0,
+    2.42
+   ]
+  ],
+  "lamps": [],
+  "gates": [
+   [
+    -5.43,
+    14.92,
+    -20.0,
+    13,
+    0.0
+   ],
+   [
+    -15.04,
+    133.78,
+    -15.0,
+    13,
+    4.0
+   ],
+   [
+    -54.02,
+    219.78,
+    -15.0,
+    13,
+    8.0
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_arena_throne_hall.glb",
+   "posMeters": [
+    -1000.0,
+    13,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.36,
+   "arena": true,
+   "wall": "stone"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    33.637,
+    4.0,
+    38.459
+   ],
+   "toPosMeters": [
+    -1000.0,
+    13,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Blade Vault"
+  },
+  {
+   "posMeters": [
+    -1003.0,
+    13,
+    2.25
+   ],
+   "toPosMeters": [
+    33.329,
+    4.0,
+    35.399
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ]
+}

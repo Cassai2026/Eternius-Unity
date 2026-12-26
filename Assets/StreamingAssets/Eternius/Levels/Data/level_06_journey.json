@@ -1,0 +1,697 @@
+{
+ "levelNumber": 6,
+ "id": "ravana",
+ "placeName": "The Palace of Ten Crowns",
+ "gateTitle": "The Throne of Ten Crowns",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "palace",
+  "edge": "palace",
+  "sky": "palace",
+  "weather": "embers",
+  "flora": "grass",
+  "landmark": "lm_ravana",
+  "banner": "#d92b1e",
+  "torches": true,
+  "low": "#561a10",
+  "high": "#b8743c",
+  "path": "#c4944e",
+  "moss": "#6e4620",
+  "fog": "#3a2238",
+  "fogDensity": 0.00011,
+  "sun": "#ffd8b0",
+  "sunInt": 3,
+  "hemiSky": "#ffaa60",
+  "hemiGround": "#2e0a04",
+  "sunDir": [
+   -1300,
+   1450,
+   -1200
+  ]
+ },
+ "colors": {
+  "colour": "#ffc93d",
+  "dark": "#ff5326",
+  "mist": [
+   "#1d0503",
+   "#7d1c0a",
+   "#ffab2e"
+  ],
+  "note": 45
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "start": {
+  "posMeters": [
+   2.555,
+   0,
+   -18.181
+  ],
+  "yawDeg": -8.0
+ },
+ "bossCourt": {
+  "posMeters": [
+   -35.989,
+   12.0,
+   -10.707
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    2.555,
+    0,
+    -18.181
+   ],
+   [
+    -0.0,
+    0,
+    0.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/tomb_v0.glb",
+   "posMeters": [
+    -1000.0,
+    11,
+    3.75
+   ],
+   "rotYDeg": 180,
+   "targetHeightMeters": 2.19
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Props/gothic_statue.glb",
+   "posMeters": [
+    -997.0,
+    11,
+    4.0
+   ],
+   "rotYDeg": 15,
+   "targetHeightMeters": 3.44
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Scenery/tomb_v1.glb",
+   "posMeters": [
+    -996.0,
+    11,
+    1.0
+   ],
+   "rotYDeg": 90,
+   "targetHeightMeters": 1.25
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Scenery/tomb_v1.glb",
+   "posMeters": [
+    -1004.5,
+    11,
+    0.5
+   ],
+   "rotYDeg": 270,
+   "targetHeightMeters": 1.25
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/crystal_v1.glb",
+   "posMeters": [
+    -1002.5,
+    11,
+    4.75
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 2.5
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    -8.848,
+    4.0,
+    31.597
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -58.015,
+    8.0,
+    4.796
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    2.555,
+    0.0,
+    -2.3
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -9.535,
+    4.0,
+    25.066
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    3.952,
+    6.4,
+    47.079
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    -997.0,
+    11,
+    1.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -996.0,
+    11,
+    -0.5
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -1000.0,
+    11,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "Royal Approach",
+   "kind": "lights",
+   "opensBarrierIndex": 0,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      3.266,
+      0.0,
+      0.754
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      -3.347,
+      0.0,
+      -0.175
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "brute",
+      "seer",
+      "drake"
+     ],
+     "posMeters": [
+      -0.072,
+      0.0,
+      0.511
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "seer",
+      "drake",
+      "golem"
+     ],
+     "posMeters": [
+      2.452,
+      0.0,
+      1.041
+     ]
+    }
+   ],
+   "clearMessage": "The royal way is cleared! The Pavilion Gardens open."
+  },
+  {
+   "index": 1,
+   "name": "Pavilion Gardens",
+   "kind": "wells",
+   "opensBarrierIndex": 1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1.25,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      -14.738,
+      4.0,
+      35.171
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      -16.039,
+      4.0,
+      22.794
+     ]
+    }
+   ],
+   "wells": [
+    {
+     "posMeters": [
+      -17.875,
+      4.0,
+      34.389
+     ]
+    },
+    {
+     "posMeters": [
+      -18.945,
+      4.0,
+      24.212
+     ]
+    },
+    {
+     "posMeters": [
+      -11.364,
+      4.0,
+      33.72
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "seer",
+      "drake",
+      "golem"
+     ],
+     "posMeters": [
+      -15.803,
+      4.0,
+      29.026
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "drake",
+      "golem",
+      "brute"
+     ],
+     "posMeters": [
+      -15.623,
+      4.0,
+      33.83
+     ]
+    }
+   ],
+   "clearMessage": "The gardens are reclaimed! The Hall of Ten Braziers opens."
+  },
+  {
+   "index": 2,
+   "name": "Hall of Ten Braziers",
+   "kind": "guardians",
+   "opensBarrierIndex": 2,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      -53.529,
+      8.0,
+      18.855
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      -47.199,
+      8.0,
+      16.798
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Vajra Crusher",
+     "kind": "brute",
+     "hpMult": 3.6,
+     "sizeMult": 1.32,
+     "power": "shockwave",
+     "posMeters": [
+      -52.444,
+      8.0,
+      17.737
+     ]
+    },
+    {
+     "name": "Crimson Weaver",
+     "kind": "spider",
+     "hpMult": 3.6,
+     "sizeMult": 1.32,
+     "power": "ring",
+     "posMeters": [
+      -48.218,
+      8.0,
+      16.573
+     ]
+    },
+    {
+     "name": "Gilded Drake",
+     "kind": "drake",
+     "hpMult": 3.6,
+     "sizeMult": 1.32,
+     "power": "rain",
+     "posMeters": [
+      -53.872,
+      8.0,
+      19.38
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "drake",
+      "golem",
+      "brute"
+     ],
+     "posMeters": [
+      -49.078,
+      10.4,
+      21.785
+     ]
+    }
+   ],
+   "clearMessage": "The three guardians fall! The Imperial Courtyard opens."
+  },
+  {
+   "index": 3,
+   "name": "Imperial Courtyard",
+   "kind": "champion",
+   "opensBarrierIndex": 3,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      -58.355,
+      8.0,
+      1.417
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      -52.004,
+      8.0,
+      3.481
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Marshal Dashanana",
+     "kind": "champion",
+     "hpMult": 1.25,
+     "sizeMult": 1,
+     "power": "rain",
+     "posMeters": [
+      -55.36,
+      8.0,
+      0.15
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "golem",
+      "brute",
+      "seer"
+     ],
+     "posMeters": [
+      -55.111,
+      8.0,
+      2.237
+     ]
+    }
+   ],
+   "clearMessage": "Dashanana yields! The Throne Court opens."
+  },
+  {
+   "index": 4,
+   "name": "Throne Court",
+   "kind": "altar",
+   "opensBarrierIndex": -1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      -35.576,
+      12.0,
+      -15.87
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "brute",
+      "seer",
+      "drake"
+     ],
+     "posMeters": [
+      -35.192,
+      12.0,
+      -10.713
+     ]
+    }
+   ],
+   "clearMessage": "Ten crowns stir! Ravana rises before the Great Gate."
+  }
+ ],
+ "journey": {
+  "model": "Models/Journey/throne_hall.glb",
+  "walk": "Models/Journey/throne_hall_walk.glb",
+  "wider": 1.25,
+  "tint": [
+   0.63,
+   0.6,
+   0.63
+  ],
+  "fog": "#3a2238",
+  "fogDensity": 0.006,
+  "sun": "#ffd8b0",
+  "sky": "#dcc4d8",
+  "glow": "#ffb050",
+  "element": "Fire",
+  "exposure": 0.4,
+  "arenaLight": 1.6,
+  "court": [
+   115.17,
+   -34.26,
+   12.0
+  ],
+  "hide": null,
+  "stairs": [
+   [
+    164.82,
+    78.05,
+    172.86,
+    84.8,
+    8.0,
+    2.42
+   ],
+   [
+    148.35,
+    64.23,
+    140.31,
+    57.48,
+    8.0,
+    2.42
+   ],
+   [
+    -5.04,
+    158.26,
+    2.38,
+    165.68,
+    4.0,
+    2.42
+   ]
+  ],
+  "lamps": [
+   [
+    6.82,
+    -64.43,
+    0
+   ],
+   [
+    -20.68,
+    -50.68,
+    0
+   ],
+   [
+    3.1,
+    -29.74,
+    0
+   ],
+   [
+    -10.65,
+    -20.99,
+    0
+   ]
+  ],
+  "gates": [
+   [
+    2.21,
+    15.72,
+    8.0,
+    13,
+    0.0
+   ],
+   [
+    76.72,
+    95.63,
+    84.0,
+    13,
+    4.0
+   ],
+   [
+    163.92,
+    48.55,
+    162.0,
+    13,
+    8.0
+   ],
+   [
+    171.96,
+    -6.37,
+    198.0,
+    13,
+    8.0
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_arena_frozen_lake.glb",
+   "posMeters": [
+    -1000.0,
+    11,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.39,
+   "arena": true,
+   "wall": "ice",
+   "tint": "#aab6c8"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    8.026,
+    4.0,
+    51.014
+   ],
+   "toPosMeters": [
+    -1000.0,
+    11,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Frozen Crypt"
+  },
+  {
+   "posMeters": [
+    -1003.0,
+    11,
+    2.25
+   ],
+   "toPosMeters": [
+    9.482,
+    4.0,
+    48.304
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ]
+}

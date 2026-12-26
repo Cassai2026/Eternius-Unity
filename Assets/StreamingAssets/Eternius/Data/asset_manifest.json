@@ -1,0 +1,1395 @@
+{
+  "unitsPerMeter": 74.0,
+  "textures": {
+    "surfaces": 15,
+    "skies": 14,
+    "portraits": 57
+  },
+  "models": {
+    "characters": [
+      {
+        "id": "demon",
+        "path": "Models/Characters/demon.glb",
+        "bytes": 4084020,
+        "triangles": 16318,
+        "bones": 79,
+        "clips": [
+          "idle",
+          "jump",
+          "slash",
+          "death",
+          "run",
+          "walk",
+          "back",
+          "left",
+          "right",
+          "cast"
+        ],
+        "heightMeters": 2.22
+      },
+      {
+        "id": "ganfaul",
+        "path": "Models/Characters/ganfaul.glb",
+        "bytes": 2844160,
+        "triangles": 13802,
+        "bones": 99,
+        "clips": [
+          "idle",
+          "jump",
+          "slash",
+          "death",
+          "run",
+          "walk",
+          "back",
+          "left",
+          "right",
+          "cast"
+        ],
+        "heightMeters": 2.12
+      },
+      {
+        "id": "maria",
+        "path": "Models/Characters/maria.glb",
+        "bytes": 4495396,
+        "triangles": 14566,
+        "bones": 65,
+        "clips": [
+          "idle",
+          "jump",
+          "slash",
+          "death",
+          "run",
+          "walk",
+          "back",
+          "left",
+          "right",
+          "cast"
+        ],
+        "heightMeters": 1.75
+      },
+      {
+        "id": "maw",
+        "path": "Models/Characters/maw.glb",
+        "bytes": 4447124,
+        "triangles": 13910,
+        "bones": 64,
+        "clips": [
+          "idle",
+          "jump",
+          "slash",
+          "death",
+          "run",
+          "walk",
+          "back",
+          "left",
+          "right",
+          "cast"
+        ],
+        "heightMeters": 2.38
+      },
+      {
+        "id": "paladin",
+        "path": "Models/Characters/paladin.glb",
+        "bytes": 4090024,
+        "triangles": 14990,
+        "bones": 69,
+        "clips": [
+          "idle",
+          "jump",
+          "slash",
+          "death",
+          "run",
+          "walk",
+          "back",
+          "left",
+          "right",
+          "cast"
+        ],
+        "heightMeters": 1.73
+      },
+      {
+        "id": "skeleton",
+        "path": "Models/Characters/skeleton.glb",
+        "bytes": 5060700,
+        "triangles": 12486,
+        "bones": 73,
+        "clips": [
+          "idle",
+          "jump",
+          "slash",
+          "death",
+          "run",
+          "walk",
+          "back",
+          "left",
+          "right",
+          "cast"
+        ],
+        "heightMeters": 2.06
+      },
+      {
+        "id": "warrok",
+        "path": "Models/Characters/warrok.glb",
+        "bytes": 4015160,
+        "triangles": 12626,
+        "bones": 81,
+        "clips": [
+          "idle",
+          "jump",
+          "slash",
+          "death",
+          "run",
+          "walk",
+          "back",
+          "left",
+          "right",
+          "cast"
+        ],
+        "heightMeters": 2.38
+      }
+    ],
+    "beasts": [
+      {
+        "id": "dragon",
+        "path": "Models/Beasts/dragon.glb",
+        "bytes": 5379056,
+        "triangles": 19542,
+        "nodes": 229,
+        "clips": [
+          "flying"
+        ]
+      },
+      {
+        "id": "spider",
+        "path": "Models/Beasts/spider.glb",
+        "bytes": 3823980,
+        "triangles": 20588,
+        "nodes": 174,
+        "clips": [
+          "walk",
+          "walk back",
+          "large walk",
+          "walk tight",
+          "run",
+          "attack",
+          "die",
+          "idle"
+        ]
+      }
+    ],
+    "village": [
+      {
+        "id": "cottage",
+        "path": "Models/Village/cottage.glb",
+        "triangles": 1709,
+        "bytes": 1670700,
+        "boundsWeb": [
+          -151.7,
+          151.7,
+          -225.7,
+          225.7
+        ]
+      },
+      {
+        "id": "manor",
+        "path": "Models/Village/manor.glb",
+        "triangles": 2154,
+        "bytes": 1693088,
+        "boundsWeb": [
+          -225.7,
+          225.7,
+          -151.7,
+          159.1
+        ]
+      },
+      {
+        "id": "smithy",
+        "path": "Models/Village/smithy.glb",
+        "triangles": 1733,
+        "bytes": 1670924,
+        "boundsWeb": [
+          -225.7,
+          225.7,
+          -151.7,
+          151.7
+        ]
+      },
+      {
+        "id": "tower",
+        "path": "Models/Village/tower.glb",
+        "triangles": 1784,
+        "bytes": 1447184,
+        "boundsWeb": [
+          -151.7,
+          151.7,
+          -151.7,
+          151.7
+        ]
+      },
+      {
+        "id": "temple",
+        "path": "Models/Village/temple.glb",
+        "triangles": 2143,
+        "bytes": 1689640,
+        "boundsWeb": [
+          -225.7,
+          225.7,
+          -225.7,
+          225.7
+        ]
+      },
+      {
+        "id": "well",
+        "path": "Models/Village/well.glb",
+        "triangles": 370,
+        "bytes": 1397968,
+        "boundsWeb": [
+          -75.5,
+          75.5,
+          -75.5,
+          75.5
+        ]
+      }
+    ],
+    "props": [
+      {
+        "id": "dead_tree_trunk",
+        "path": "Models/Props/dead_tree_trunk.glb",
+        "triangles": 3000,
+        "bytes": 416516,
+        "normalizedSize": [
+          1.0,
+          0.0952,
+          0.091
+        ]
+      },
+      {
+        "id": "gothic_statue",
+        "path": "Models/Props/gothic_statue.glb",
+        "triangles": 6000,
+        "bytes": 780268,
+        "normalizedSize": [
+          0.8492,
+          1.0,
+          0.8988
+        ]
+      },
+      {
+        "id": "horse_statue_01",
+        "path": "Models/Props/horse_statue_01.glb",
+        "triangles": 4400,
+        "bytes": 373424,
+        "normalizedSize": [
+          0.7409,
+          1.0,
+          0.49
+        ]
+      },
+      {
+        "id": "namaqualand_boulder_03",
+        "path": "Models/Props/namaqualand_boulder_03.glb",
+        "triangles": 2200,
+        "bytes": 505004,
+        "normalizedSize": [
+          0.7852,
+          0.4806,
+          1.0
+        ]
+      },
+      {
+        "id": "rock_07",
+        "path": "Models/Props/rock_07.glb",
+        "triangles": 1399,
+        "bytes": 382556,
+        "normalizedSize": [
+          0.5273,
+          0.4487,
+          1.0
+        ]
+      },
+      {
+        "id": "rock_09",
+        "path": "Models/Props/rock_09.glb",
+        "triangles": 1399,
+        "bytes": 349628,
+        "normalizedSize": [
+          0.5117,
+          0.2273,
+          1.0
+        ]
+      },
+      {
+        "id": "rock_face_01",
+        "path": "Models/Props/rock_face_01.glb",
+        "triangles": 2598,
+        "bytes": 515968,
+        "normalizedSize": [
+          1.0,
+          0.7195,
+          0.7726
+        ]
+      },
+      {
+        "id": "rock_face_02",
+        "path": "Models/Props/rock_face_02.glb",
+        "triangles": 2599,
+        "bytes": 556908,
+        "normalizedSize": [
+          1.0,
+          0.9118,
+          0.7844
+        ]
+      },
+      {
+        "id": "stone_fire_pit",
+        "path": "Models/Props/stone_fire_pit.glb",
+        "triangles": 2998,
+        "bytes": 464384,
+        "normalizedSize": [
+          1.0,
+          0.2681,
+          0.9895
+        ]
+      },
+      {
+        "id": "tree_stump_01",
+        "path": "Models/Props/tree_stump_01.glb",
+        "triangles": 2500,
+        "bytes": 544956,
+        "normalizedSize": [
+          0.8964,
+          0.3601,
+          1.0
+        ]
+      },
+      {
+        "id": "wooden_barrels_01",
+        "path": "Models/Props/wooden_barrels_01.glb",
+        "triangles": 1181,
+        "bytes": 340512,
+        "normalizedSize": [
+          1.0,
+          0.2155,
+          0.7532
+        ]
+      }
+    ],
+    "scenery": [
+      {
+        "id": "anvil_v0",
+        "type": "anvil",
+        "variant": 0,
+        "path": "Models/Scenery/anvil_v0.glb",
+        "triangles": 116,
+        "bytes": 13292
+      },
+      {
+        "id": "anvil_v1",
+        "type": "anvil",
+        "variant": 1,
+        "path": "Models/Scenery/anvil_v1.glb",
+        "triangles": 104,
+        "bytes": 12136
+      },
+      {
+        "id": "anvil_v2",
+        "type": "anvil",
+        "variant": 2,
+        "path": "Models/Scenery/anvil_v2.glb",
+        "triangles": 120,
+        "bytes": 13696
+      },
+      {
+        "id": "arch_v0",
+        "type": "arch",
+        "variant": 0,
+        "path": "Models/Scenery/arch_v0.glb",
+        "triangles": 696,
+        "bytes": 71660
+      },
+      {
+        "id": "arch_v1",
+        "type": "arch",
+        "variant": 1,
+        "path": "Models/Scenery/arch_v1.glb",
+        "triangles": 840,
+        "bytes": 84600
+      },
+      {
+        "id": "arch_v2",
+        "type": "arch",
+        "variant": 2,
+        "path": "Models/Scenery/arch_v2.glb",
+        "triangles": 396,
+        "bytes": 42856
+      },
+      {
+        "id": "banner_v0",
+        "type": "banner",
+        "variant": 0,
+        "path": "Models/Scenery/banner_v0.glb",
+        "triangles": 116,
+        "bytes": 14164
+      },
+      {
+        "id": "brazier_v0",
+        "type": "brazier",
+        "variant": 0,
+        "path": "Models/Scenery/brazier_v0.glb",
+        "triangles": 812,
+        "bytes": 80132
+      },
+      {
+        "id": "brazier_v1",
+        "type": "brazier",
+        "variant": 1,
+        "path": "Models/Scenery/brazier_v1.glb",
+        "triangles": 652,
+        "bytes": 64764
+      },
+      {
+        "id": "brazier_v2",
+        "type": "brazier",
+        "variant": 2,
+        "path": "Models/Scenery/brazier_v2.glb",
+        "triangles": 300,
+        "bytes": 30984
+      },
+      {
+        "id": "broken_v0",
+        "type": "broken",
+        "variant": 0,
+        "path": "Models/Scenery/broken_v0.glb",
+        "triangles": 156,
+        "bytes": 17144
+      },
+      {
+        "id": "broken_v1",
+        "type": "broken",
+        "variant": 1,
+        "path": "Models/Scenery/broken_v1.glb",
+        "triangles": 120,
+        "bytes": 13704
+      },
+      {
+        "id": "broken_v2",
+        "type": "broken",
+        "variant": 2,
+        "path": "Models/Scenery/broken_v2.glb",
+        "triangles": 72,
+        "bytes": 9060
+      },
+      {
+        "id": "cairn_v0",
+        "type": "cairn",
+        "variant": 0,
+        "path": "Models/Scenery/cairn_v0.glb",
+        "triangles": 1772,
+        "bytes": 172304
+      },
+      {
+        "id": "cairn_v1",
+        "type": "cairn",
+        "variant": 1,
+        "path": "Models/Scenery/cairn_v1.glb",
+        "triangles": 1756,
+        "bytes": 170776
+      },
+      {
+        "id": "campfire_v0",
+        "type": "campfire",
+        "variant": 0,
+        "path": "Models/Scenery/campfire_v0.glb",
+        "triangles": 2120,
+        "bytes": 206640
+      },
+      {
+        "id": "coil_v0",
+        "type": "coil",
+        "variant": 0,
+        "path": "Models/Scenery/coil_v0.glb",
+        "triangles": 1580,
+        "bytes": 153876
+      },
+      {
+        "id": "coil_v1",
+        "type": "coil",
+        "variant": 1,
+        "path": "Models/Scenery/coil_v1.glb",
+        "triangles": 856,
+        "bytes": 84368
+      },
+      {
+        "id": "coil_v2",
+        "type": "coil",
+        "variant": 2,
+        "path": "Models/Scenery/coil_v2.glb",
+        "triangles": 316,
+        "bytes": 32516
+      },
+      {
+        "id": "column_v0",
+        "type": "column",
+        "variant": 0,
+        "path": "Models/Scenery/column_v0.glb",
+        "triangles": 336,
+        "bytes": 35320
+      },
+      {
+        "id": "column_v1",
+        "type": "column",
+        "variant": 1,
+        "path": "Models/Scenery/column_v1.glb",
+        "triangles": 390,
+        "bytes": 42296
+      },
+      {
+        "id": "column_v2",
+        "type": "column",
+        "variant": 2,
+        "path": "Models/Scenery/column_v2.glb",
+        "triangles": 340,
+        "bytes": 36596
+      },
+      {
+        "id": "crystal_v0",
+        "type": "crystal",
+        "variant": 0,
+        "path": "Models/Scenery/crystal_v0.glb",
+        "triangles": 210,
+        "bytes": 22352
+      },
+      {
+        "id": "crystal_v1",
+        "type": "crystal",
+        "variant": 1,
+        "path": "Models/Scenery/crystal_v1.glb",
+        "triangles": 168,
+        "bytes": 18312
+      },
+      {
+        "id": "crystal_v2",
+        "type": "crystal",
+        "variant": 2,
+        "path": "Models/Scenery/crystal_v2.glb",
+        "triangles": 210,
+        "bytes": 22348
+      },
+      {
+        "id": "far_pyramid_v0",
+        "type": "far_pyramid",
+        "variant": 0,
+        "path": "Models/Scenery/far_pyramid_v0.glb",
+        "triangles": 24,
+        "bytes": 4476
+      },
+      {
+        "id": "far_pyramid_v1",
+        "type": "far_pyramid",
+        "variant": 1,
+        "path": "Models/Scenery/far_pyramid_v1.glb",
+        "triangles": 36,
+        "bytes": 5584
+      },
+      {
+        "id": "far_seastack_v0",
+        "type": "far_seastack",
+        "variant": 0,
+        "path": "Models/Scenery/far_seastack_v0.glb",
+        "triangles": 66,
+        "bytes": 7636
+      },
+      {
+        "id": "far_seastack_v1",
+        "type": "far_seastack",
+        "variant": 1,
+        "path": "Models/Scenery/far_seastack_v1.glb",
+        "triangles": 36,
+        "bytes": 4756
+      },
+      {
+        "id": "far_tower_v0",
+        "type": "far_tower",
+        "variant": 0,
+        "path": "Models/Scenery/far_tower_v0.glb",
+        "triangles": 201,
+        "bytes": 23244
+      },
+      {
+        "id": "far_tower_v1",
+        "type": "far_tower",
+        "variant": 1,
+        "path": "Models/Scenery/far_tower_v1.glb",
+        "triangles": 96,
+        "bytes": 13144
+      },
+      {
+        "id": "far_tree_v0",
+        "type": "far_tree",
+        "variant": 0,
+        "path": "Models/Scenery/far_tree_v0.glb",
+        "triangles": 112,
+        "bytes": 12916
+      },
+      {
+        "id": "far_tree_v1",
+        "type": "far_tree",
+        "variant": 1,
+        "path": "Models/Scenery/far_tree_v1.glb",
+        "triangles": 96,
+        "bytes": 11380
+      },
+      {
+        "id": "far_wall_v0",
+        "type": "far_wall",
+        "variant": 0,
+        "path": "Models/Scenery/far_wall_v0.glb",
+        "triangles": 228,
+        "bytes": 25844
+      },
+      {
+        "id": "lanternPost_v0",
+        "type": "lanternPost",
+        "variant": 0,
+        "path": "Models/Scenery/lanternPost_v0.glb",
+        "triangles": 110,
+        "bytes": 15408
+      },
+      {
+        "id": "lanternPost_v1",
+        "type": "lanternPost",
+        "variant": 1,
+        "path": "Models/Scenery/lanternPost_v1.glb",
+        "triangles": 128,
+        "bytes": 17148
+      },
+      {
+        "id": "lm_anubis_v0",
+        "type": "lm_anubis",
+        "variant": 0,
+        "path": "Models/Scenery/lm_anubis_v0.glb",
+        "triangles": 504,
+        "bytes": 54148
+      },
+      {
+        "id": "lm_apep_v0",
+        "type": "lm_apep",
+        "variant": 0,
+        "path": "Models/Scenery/lm_apep_v0.glb",
+        "triangles": 1616,
+        "bytes": 157336
+      },
+      {
+        "id": "lm_horus_v0",
+        "type": "lm_horus",
+        "variant": 0,
+        "path": "Models/Scenery/lm_horus_v0.glb",
+        "triangles": 1472,
+        "bytes": 147080
+      },
+      {
+        "id": "lm_iblis_v0",
+        "type": "lm_iblis",
+        "variant": 0,
+        "path": "Models/Scenery/lm_iblis_v0.glb",
+        "triangles": 1238,
+        "bytes": 121032
+      },
+      {
+        "id": "lm_iris_v0",
+        "type": "lm_iris",
+        "variant": 0,
+        "path": "Models/Scenery/lm_iris_v0.glb",
+        "triangles": 628,
+        "bytes": 64252
+      },
+      {
+        "id": "lm_janus_v0",
+        "type": "lm_janus",
+        "variant": 0,
+        "path": "Models/Scenery/lm_janus_v0.glb",
+        "triangles": 2008,
+        "bytes": 199448
+      },
+      {
+        "id": "lm_jormungandr_v0",
+        "type": "lm_jormungandr",
+        "variant": 0,
+        "path": "Models/Scenery/lm_jormungandr_v0.glb",
+        "triangles": 3344,
+        "bytes": 323248
+      },
+      {
+        "id": "lm_morrigan_v0",
+        "type": "lm_morrigan",
+        "variant": 0,
+        "path": "Models/Scenery/lm_morrigan_v0.glb",
+        "triangles": 11232,
+        "bytes": 1081400
+      },
+      {
+        "id": "lm_ravana_v0",
+        "type": "lm_ravana",
+        "variant": 0,
+        "path": "Models/Scenery/lm_ravana_v0.glb",
+        "triangles": 1258,
+        "bytes": 125656
+      },
+      {
+        "id": "lm_raven_v0",
+        "type": "lm_raven",
+        "variant": 0,
+        "path": "Models/Scenery/lm_raven_v0.glb",
+        "triangles": 1492,
+        "bytes": 148116
+      },
+      {
+        "id": "lm_set_v0",
+        "type": "lm_set",
+        "variant": 0,
+        "path": "Models/Scenery/lm_set_v0.glb",
+        "triangles": 204,
+        "bytes": 23540
+      },
+      {
+        "id": "lm_sigyn_v0",
+        "type": "lm_sigyn",
+        "variant": 0,
+        "path": "Models/Scenery/lm_sigyn_v0.glb",
+        "triangles": 872,
+        "bytes": 89464
+      },
+      {
+        "id": "lm_vali_v0",
+        "type": "lm_vali",
+        "variant": 0,
+        "path": "Models/Scenery/lm_vali_v0.glb",
+        "triangles": 298,
+        "bytes": 35272
+      },
+      {
+        "id": "lm_vritra_v0",
+        "type": "lm_vritra",
+        "variant": 0,
+        "path": "Models/Scenery/lm_vritra_v0.glb",
+        "triangles": 1330,
+        "bytes": 129880
+      },
+      {
+        "id": "obelisk_v0",
+        "type": "obelisk",
+        "variant": 0,
+        "path": "Models/Scenery/obelisk_v0.glb",
+        "triangles": 96,
+        "bytes": 12236
+      },
+      {
+        "id": "obelisk_v1",
+        "type": "obelisk",
+        "variant": 1,
+        "path": "Models/Scenery/obelisk_v1.glb",
+        "triangles": 84,
+        "bytes": 11112
+      },
+      {
+        "id": "obelisk_v2",
+        "type": "obelisk",
+        "variant": 2,
+        "path": "Models/Scenery/obelisk_v2.glb",
+        "triangles": 48,
+        "bytes": 7664
+      },
+      {
+        "id": "pavilion_v0",
+        "type": "pavilion",
+        "variant": 0,
+        "path": "Models/Scenery/pavilion_v0.glb",
+        "triangles": 1228,
+        "bytes": 123608
+      },
+      {
+        "id": "pavilion_v1",
+        "type": "pavilion",
+        "variant": 1,
+        "path": "Models/Scenery/pavilion_v1.glb",
+        "triangles": 1320,
+        "bytes": 132456
+      },
+      {
+        "id": "pine_v0",
+        "type": "pine",
+        "variant": 0,
+        "path": "Models/Scenery/pine_v0.glb",
+        "triangles": 408,
+        "bytes": 41352
+      },
+      {
+        "id": "pine_v1",
+        "type": "pine",
+        "variant": 1,
+        "path": "Models/Scenery/pine_v1.glb",
+        "triangles": 552,
+        "bytes": 55180
+      },
+      {
+        "id": "pine_v2",
+        "type": "pine",
+        "variant": 2,
+        "path": "Models/Scenery/pine_v2.glb",
+        "triangles": 338,
+        "bytes": 34632
+      },
+      {
+        "id": "pyramid_v0",
+        "type": "pyramid",
+        "variant": 0,
+        "path": "Models/Scenery/pyramid_v0.glb",
+        "triangles": 324,
+        "bytes": 35044
+      },
+      {
+        "id": "pyramid_v1",
+        "type": "pyramid",
+        "variant": 1,
+        "path": "Models/Scenery/pyramid_v1.glb",
+        "triangles": 204,
+        "bytes": 24408
+      },
+      {
+        "id": "pyramid_v2",
+        "type": "pyramid",
+        "variant": 2,
+        "path": "Models/Scenery/pyramid_v2.glb",
+        "triangles": 96,
+        "bytes": 12268
+      },
+      {
+        "id": "rubble_v0",
+        "type": "rubble",
+        "variant": 0,
+        "path": "Models/Scenery/rubble_v0.glb",
+        "triangles": 414,
+        "bytes": 41036
+      },
+      {
+        "id": "rubble_v1",
+        "type": "rubble",
+        "variant": 1,
+        "path": "Models/Scenery/rubble_v1.glb",
+        "triangles": 192,
+        "bytes": 19720
+      },
+      {
+        "id": "rubble_v2",
+        "type": "rubble",
+        "variant": 2,
+        "path": "Models/Scenery/rubble_v2.glb",
+        "triangles": 372,
+        "bytes": 37900
+      },
+      {
+        "id": "shelf_v0",
+        "type": "shelf",
+        "variant": 0,
+        "path": "Models/Scenery/shelf_v0.glb",
+        "triangles": 876,
+        "bytes": 88028
+      },
+      {
+        "id": "shelf_v1",
+        "type": "shelf",
+        "variant": 1,
+        "path": "Models/Scenery/shelf_v1.glb",
+        "triangles": 300,
+        "bytes": 33628
+      },
+      {
+        "id": "shelf_v2",
+        "type": "shelf",
+        "variant": 2,
+        "path": "Models/Scenery/shelf_v2.glb",
+        "triangles": 144,
+        "bytes": 17752
+      },
+      {
+        "id": "spike_v0",
+        "type": "spike",
+        "variant": 0,
+        "path": "Models/Scenery/spike_v0.glb",
+        "triangles": 880,
+        "bytes": 86668
+      },
+      {
+        "id": "spike_v1",
+        "type": "spike",
+        "variant": 1,
+        "path": "Models/Scenery/spike_v1.glb",
+        "triangles": 588,
+        "bytes": 58640
+      },
+      {
+        "id": "spike_v2",
+        "type": "spike",
+        "variant": 2,
+        "path": "Models/Scenery/spike_v2.glb",
+        "triangles": 572,
+        "bytes": 57100
+      },
+      {
+        "id": "stone_v0",
+        "type": "stone",
+        "variant": 0,
+        "path": "Models/Scenery/stone_v0.glb",
+        "triangles": 984,
+        "bytes": 96656
+      },
+      {
+        "id": "stone_v1",
+        "type": "stone",
+        "variant": 1,
+        "path": "Models/Scenery/stone_v1.glb",
+        "triangles": 856,
+        "bytes": 84372
+      },
+      {
+        "id": "stone_v2",
+        "type": "stone",
+        "variant": 2,
+        "path": "Models/Scenery/stone_v2.glb",
+        "triangles": 1598,
+        "bytes": 155600
+      },
+      {
+        "id": "sword_v0",
+        "type": "sword",
+        "variant": 0,
+        "path": "Models/Scenery/sword_v0.glb",
+        "triangles": 1548,
+        "bytes": 150804
+      },
+      {
+        "id": "sword_v1",
+        "type": "sword",
+        "variant": 1,
+        "path": "Models/Scenery/sword_v1.glb",
+        "triangles": 1552,
+        "bytes": 151188
+      },
+      {
+        "id": "sword_v2",
+        "type": "sword",
+        "variant": 2,
+        "path": "Models/Scenery/sword_v2.glb",
+        "triangles": 1688,
+        "bytes": 164240
+      },
+      {
+        "id": "throne_v0",
+        "type": "throne",
+        "variant": 0,
+        "path": "Models/Scenery/throne_v0.glb",
+        "triangles": 228,
+        "bytes": 26744
+      },
+      {
+        "id": "throne_v1",
+        "type": "throne",
+        "variant": 1,
+        "path": "Models/Scenery/throne_v1.glb",
+        "triangles": 376,
+        "bytes": 39120
+      },
+      {
+        "id": "throne_v2",
+        "type": "throne",
+        "variant": 2,
+        "path": "Models/Scenery/throne_v2.glb",
+        "triangles": 446,
+        "bytes": 48572
+      },
+      {
+        "id": "tomb_v0",
+        "type": "tomb",
+        "variant": 0,
+        "path": "Models/Scenery/tomb_v0.glb",
+        "triangles": 420,
+        "bytes": 45172
+      },
+      {
+        "id": "tomb_v1",
+        "type": "tomb",
+        "variant": 1,
+        "path": "Models/Scenery/tomb_v1.glb",
+        "triangles": 450,
+        "bytes": 48024
+      },
+      {
+        "id": "torch_v0",
+        "type": "torch",
+        "variant": 0,
+        "path": "Models/Scenery/torch_v0.glb",
+        "triangles": 916,
+        "bytes": 90112
+      },
+      {
+        "id": "tree_v0",
+        "type": "tree",
+        "variant": 0,
+        "path": "Models/Scenery/tree_v0.glb",
+        "triangles": 7196,
+        "bytes": 693012
+      },
+      {
+        "id": "tree_v1",
+        "type": "tree",
+        "variant": 1,
+        "path": "Models/Scenery/tree_v1.glb",
+        "triangles": 7196,
+        "bytes": 693012
+      },
+      {
+        "id": "tree_v2",
+        "type": "tree",
+        "variant": 2,
+        "path": "Models/Scenery/tree_v2.glb",
+        "triangles": 7196,
+        "bytes": 693016
+      },
+      {
+        "id": "wall_v0",
+        "type": "wall",
+        "variant": 0,
+        "path": "Models/Scenery/wall_v0.glb",
+        "triangles": 588,
+        "bytes": 61292
+      },
+      {
+        "id": "wall_v1",
+        "type": "wall",
+        "variant": 1,
+        "path": "Models/Scenery/wall_v1.glb",
+        "triangles": 316,
+        "bytes": 34268
+      },
+      {
+        "id": "wall_v2",
+        "type": "wall",
+        "variant": 2,
+        "path": "Models/Scenery/wall_v2.glb",
+        "triangles": 532,
+        "bytes": 55028
+      }
+    ],
+    "heroesProcedural": [
+      {
+        "id": "anubis",
+        "path": "Models/Heroes_Procedural/anubis.glb",
+        "triangles": 58745,
+        "bytes": 5668020
+      },
+      {
+        "id": "apep",
+        "path": "Models/Heroes_Procedural/apep.glb",
+        "triangles": 23175,
+        "bytes": 2248724
+      },
+      {
+        "id": "drake",
+        "path": "Models/Heroes_Procedural/drake.glb",
+        "triangles": 2748,
+        "bytes": 270964
+      },
+      {
+        "id": "golem",
+        "path": "Models/Heroes_Procedural/golem.glb",
+        "triangles": 2504,
+        "bytes": 247628
+      },
+      {
+        "id": "horus",
+        "path": "Models/Heroes_Procedural/horus.glb",
+        "triangles": 76373,
+        "bytes": 7373340
+      },
+      {
+        "id": "iblis",
+        "path": "Models/Heroes_Procedural/iblis.glb",
+        "triangles": 63285,
+        "bytes": 6104896
+      },
+      {
+        "id": "imp",
+        "path": "Models/Heroes_Procedural/imp.glb",
+        "triangles": 3894,
+        "bytes": 390932
+      },
+      {
+        "id": "iris",
+        "path": "Models/Heroes_Procedural/iris.glb",
+        "triangles": 67987,
+        "bytes": 6571872
+      },
+      {
+        "id": "janus",
+        "path": "Models/Heroes_Procedural/janus.glb",
+        "triangles": 70970,
+        "bytes": 6839528
+      },
+      {
+        "id": "jormungandr",
+        "path": "Models/Heroes_Procedural/jormungandr.glb",
+        "triangles": 19371,
+        "bytes": 1875764
+      },
+      {
+        "id": "lilieth",
+        "path": "Models/Heroes_Procedural/lilieth.glb",
+        "triangles": 65703,
+        "bytes": 6334760
+      },
+      {
+        "id": "morrigan",
+        "path": "Models/Heroes_Procedural/morrigan.glb",
+        "triangles": 67319,
+        "bytes": 6496456
+      },
+      {
+        "id": "prime",
+        "path": "Models/Heroes_Procedural/prime.glb",
+        "triangles": 75739,
+        "bytes": 7318100
+      },
+      {
+        "id": "ravana",
+        "path": "Models/Heroes_Procedural/ravana.glb",
+        "triangles": 87436,
+        "bytes": 8426260
+      },
+      {
+        "id": "raven",
+        "path": "Models/Heroes_Procedural/raven.glb",
+        "triangles": 57276,
+        "bytes": 5523864
+      },
+      {
+        "id": "set",
+        "path": "Models/Heroes_Procedural/set.glb",
+        "triangles": 58745,
+        "bytes": 5668028
+      },
+      {
+        "id": "sigyn",
+        "path": "Models/Heroes_Procedural/sigyn.glb",
+        "triangles": 68611,
+        "bytes": 6620748
+      },
+      {
+        "id": "spider",
+        "path": "Models/Heroes_Procedural/spider.glb",
+        "triangles": 12012,
+        "bytes": 1166716
+      },
+      {
+        "id": "spirit_pet",
+        "path": "Models/Heroes_Procedural/spirit_pet.glb",
+        "triangles": 568,
+        "bytes": 60648
+      },
+      {
+        "id": "vali",
+        "path": "Models/Heroes_Procedural/vali.glb",
+        "triangles": 58137,
+        "bytes": 5611500
+      },
+      {
+        "id": "vritra",
+        "path": "Models/Heroes_Procedural/vritra.glb",
+        "triangles": 32507,
+        "bytes": 3151420
+      },
+      {
+        "id": "wolf",
+        "path": "Models/Heroes_Procedural/wolf.glb",
+        "triangles": 4998,
+        "bytes": 493852
+      }
+    ]
+  },
+  "levels": [
+    {
+      "slug": "level_01_janus",
+      "levelNumber": 1,
+      "id": "janus",
+      "placeName": "The Road to the Two-Faced Gate",
+      "stages": 4,
+      "gates": 3,
+      "levelMeshGlb": "Levels/Meshes/level_01_janus.glb",
+      "heightmapPng": "Levels/Heightmaps/level_01_janus_heightmap.png",
+      "layoutJson": "Levels/Data/level_01_janus.json",
+      "bytes": 289256
+    },
+    {
+      "slug": "level_02_jormungandr",
+      "levelNumber": 2,
+      "id": "jormungandr",
+      "placeName": "The Drowned Road",
+      "stages": 4,
+      "gates": 3,
+      "levelMeshGlb": "Levels/Meshes/level_02_jormungandr.glb",
+      "heightmapPng": "Levels/Heightmaps/level_02_jormungandr_heightmap.png",
+      "layoutJson": "Levels/Data/level_02_jormungandr.json",
+      "bytes": 296956
+    },
+    {
+      "slug": "level_03_anubis",
+      "levelNumber": 3,
+      "id": "anubis",
+      "placeName": "The Sunlit Necropolis",
+      "stages": 4,
+      "gates": 3,
+      "levelMeshGlb": "Levels/Meshes/level_03_anubis.glb",
+      "heightmapPng": "Levels/Heightmaps/level_03_anubis_heightmap.png",
+      "layoutJson": "Levels/Data/level_03_anubis.json",
+      "bytes": 267004
+    },
+    {
+      "slug": "level_04_apep",
+      "levelNumber": 4,
+      "id": "apep",
+      "placeName": "The Crumbling Cavern",
+      "stages": 5,
+      "gates": 4,
+      "levelMeshGlb": "Levels/Meshes/level_04_apep.glb",
+      "heightmapPng": "Levels/Heightmaps/level_04_apep_heightmap.png",
+      "layoutJson": "Levels/Data/level_04_apep.json",
+      "bytes": 264712
+    },
+    {
+      "slug": "level_05_raven",
+      "levelNumber": 5,
+      "id": "raven",
+      "placeName": "The Endless Shadow Archive",
+      "stages": 5,
+      "gates": 4,
+      "levelMeshGlb": "Levels/Meshes/level_05_raven.glb",
+      "heightmapPng": "Levels/Heightmaps/level_05_raven_heightmap.png",
+      "layoutJson": "Levels/Data/level_05_raven.json",
+      "bytes": 274348
+    },
+    {
+      "slug": "level_06_ravana",
+      "levelNumber": 6,
+      "id": "ravana",
+      "placeName": "The Palace of Ten Crowns",
+      "stages": 5,
+      "gates": 4,
+      "levelMeshGlb": "Levels/Meshes/level_06_ravana.glb",
+      "heightmapPng": "Levels/Heightmaps/level_06_ravana_heightmap.png",
+      "layoutJson": "Levels/Data/level_06_ravana.json",
+      "bytes": 267300
+    },
+    {
+      "slug": "level_07_vali",
+      "levelNumber": 7,
+      "id": "vali",
+      "placeName": "The Frozen Mountain Forge",
+      "stages": 6,
+      "gates": 5,
+      "levelMeshGlb": "Levels/Meshes/level_07_vali.glb",
+      "heightmapPng": "Levels/Heightmaps/level_07_vali_heightmap.png",
+      "layoutJson": "Levels/Data/level_07_vali.json",
+      "bytes": 273792
+    },
+    {
+      "slug": "level_08_vritra",
+      "levelNumber": 8,
+      "id": "vritra",
+      "placeName": "The Storm Stair",
+      "stages": 4,
+      "gates": 3,
+      "levelMeshGlb": "Levels/Meshes/level_08_vritra.glb",
+      "heightmapPng": "Levels/Heightmaps/level_08_vritra_heightmap.png",
+      "layoutJson": "Levels/Data/level_08_vritra.json",
+      "bytes": 287452
+    },
+    {
+      "slug": "level_09_iris",
+      "levelNumber": 9,
+      "id": "iris",
+      "placeName": "The Broken Bow",
+      "stages": 4,
+      "gates": 3,
+      "levelMeshGlb": "Levels/Meshes/level_09_iris.glb",
+      "heightmapPng": "Levels/Heightmaps/level_09_iris_heightmap.png",
+      "layoutJson": "Levels/Data/level_09_iris.json",
+      "bytes": 289104
+    },
+    {
+      "slug": "level_10_iblis",
+      "levelNumber": 10,
+      "id": "iblis",
+      "placeName": "The Cinder Court",
+      "stages": 4,
+      "gates": 3,
+      "levelMeshGlb": "Levels/Meshes/level_10_iblis.glb",
+      "heightmapPng": "Levels/Heightmaps/level_10_iblis_heightmap.png",
+      "layoutJson": "Levels/Data/level_10_iblis.json",
+      "bytes": 295452
+    },
+    {
+      "slug": "level_11_sigyn",
+      "levelNumber": 11,
+      "id": "sigyn",
+      "placeName": "The Weeping Road",
+      "stages": 4,
+      "gates": 3,
+      "levelMeshGlb": "Levels/Meshes/level_11_sigyn.glb",
+      "heightmapPng": "Levels/Heightmaps/level_11_sigyn_heightmap.png",
+      "layoutJson": "Levels/Data/level_11_sigyn.json",
+      "bytes": 296892
+    },
+    {
+      "slug": "level_12_set",
+      "levelNumber": 12,
+      "id": "set",
+      "placeName": "The Buried Road",
+      "stages": 4,
+      "gates": 3,
+      "levelMeshGlb": "Levels/Meshes/level_12_set.glb",
+      "heightmapPng": "Levels/Heightmaps/level_12_set_heightmap.png",
+      "layoutJson": "Levels/Data/level_12_set.json",
+      "bytes": 287184
+    },
+    {
+      "slug": "level_13_horus",
+      "levelNumber": 13,
+      "id": "horus",
+      "placeName": "The Watcher's Road",
+      "stages": 4,
+      "gates": 3,
+      "levelMeshGlb": "Levels/Meshes/level_13_horus.glb",
+      "heightmapPng": "Levels/Heightmaps/level_13_horus_heightmap.png",
+      "layoutJson": "Levels/Data/level_13_horus.json",
+      "bytes": 288812
+    },
+    {
+      "slug": "level_14_morrigan",
+      "levelNumber": 14,
+      "id": "morrigan",
+      "placeName": "The Last Crossroads",
+      "stages": 4,
+      "gates": 3,
+      "levelMeshGlb": "Levels/Meshes/level_14_morrigan.glb",
+      "heightmapPng": "Levels/Heightmaps/level_14_morrigan_heightmap.png",
+      "layoutJson": "Levels/Data/level_14_morrigan.json",
+      "bytes": 289620
+    }
+  ],
+  "dataFiles": [
+    "Data/enemies.json",
+    "Data/heroes_and_abilities.json",
+    "Data/items_and_shop.json",
+    "Data/levels_catalog.json",
+    "Data/asset_manifest.json"
+  ]
+}

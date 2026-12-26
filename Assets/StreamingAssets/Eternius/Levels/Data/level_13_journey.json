@@ -1,0 +1,576 @@
+{
+ "levelNumber": 13,
+ "id": "horus",
+ "placeName": "The Watcher's Road",
+ "gateTitle": "The Unknown Gate",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "solar",
+  "edge": "dunes",
+  "sky": "nebula",
+  "weather": "sunmotes",
+  "flora": "grass",
+  "landmark": "lm_horus",
+  "banner": "#ffe08a",
+  "torches": true,
+  "low": "#3d4a66",
+  "high": "#b4a684",
+  "path": "#d4be88",
+  "moss": "#5e7488",
+  "fog": "#3c4254",
+  "fogDensity": 0.0001,
+  "sun": "#fff6e0",
+  "sunInt": 3.1,
+  "hemiSky": "#9ed0ff",
+  "hemiGround": "#1c2848",
+  "sunDir": [
+   -1100,
+   2100,
+   -1200
+  ]
+ },
+ "colors": {
+  "colour": "#9fd4ff",
+  "dark": "#ffb03a",
+  "mist": [
+   "#050d26",
+   "#20489a",
+   "#ffe08a"
+  ],
+  "note": 52
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "start": {
+  "posMeters": [
+   1.023,
+   0,
+   -3.818
+  ],
+  "yawDeg": -15.0
+ },
+ "bossCourt": {
+  "posMeters": [
+   -23.442,
+   8.0,
+   80.703
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    1.023,
+    0,
+    -3.818
+   ],
+   [
+    -0.0,
+    0,
+    0.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Tripo/et_wall_tower.glb",
+   "posMeters": [
+    -1000.0,
+    20,
+    3.75
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 5.0
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Packs/KayKitDungeon/banner_shield_yellow.gltf.glb",
+   "posMeters": [
+    -1002.5,
+    20,
+    4.0
+   ],
+   "rotYDeg": -180,
+   "targetHeightMeters": 2.19
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Scenery/campfire_v0.glb",
+   "posMeters": [
+    -1002.5,
+    20,
+    -0.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 0.62
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Packs/KayKitDungeon/crates_stacked.gltf.glb",
+   "posMeters": [
+    -1004.0,
+    20,
+    2.0
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 1.38
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/sword_v1.glb",
+   "posMeters": [
+    -995.75,
+    20,
+    0.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 1.56
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/sword_v2.glb",
+   "posMeters": [
+    -995.5,
+    20,
+    -1.0
+   ],
+   "rotYDeg": -40,
+   "targetHeightMeters": 1.56
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    -12.054,
+    4.0,
+    24.006
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -21.546,
+    8.0,
+    59.354
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    2.816,
+    0.0,
+    -1.972
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -18.596,
+    4.0,
+    23.433
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    4.198,
+    6.4,
+    46.182
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    -1004.5,
+    20,
+    -2.5
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -995.5,
+    20,
+    -2.5
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -1000.0,
+    20,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "Raven Street",
+   "kind": "guardians",
+   "opensBarrierIndex": 0,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Raven Street Guard I",
+     "kind": "wolf",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      0.225,
+      0.0,
+      2.568
+     ]
+    },
+    {
+     "name": "Raven Street Guard II",
+     "kind": "wolf",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      -2.573,
+      0.0,
+      0.689
+     ]
+    },
+    {
+     "name": "Raven Street Guard III",
+     "kind": "golem",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      2.74,
+      0.0,
+      0.24
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "wolf",
+      "golem",
+      "seer"
+     ],
+     "posMeters": [
+      -0.133,
+      0.0,
+      0.498
+     ]
+    },
+    {
+     "size": 3,
+     "kinds": [
+      "golem",
+      "seer",
+      "wolf"
+     ],
+     "posMeters": [
+      2.307,
+      0.0,
+      1.332
+     ]
+    }
+   ],
+   "clearMessage": "Raven Street is done. The next gate opens."
+  },
+  {
+   "index": 1,
+   "name": "Watcher's Graves",
+   "kind": "lights",
+   "opensBarrierIndex": 1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      -9.67,
+      4.0,
+      30.469
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      -22.067,
+      4.0,
+      29.384
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "golem",
+      "seer",
+      "wolf"
+     ],
+     "posMeters": [
+      -15.904,
+      4.0,
+      30.342
+     ]
+    },
+    {
+     "size": 3,
+     "kinds": [
+      "seer",
+      "wolf",
+      "golem"
+     ],
+     "posMeters": [
+      -11.155,
+      4.0,
+      31.082
+     ]
+    }
+   ],
+   "clearMessage": "Watcher's Graves is done. The next gate opens."
+  },
+  {
+   "index": 2,
+   "name": "Hanged Wood",
+   "kind": "wells",
+   "opensBarrierIndex": 2,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [
+    {
+     "posMeters": [
+      -20.772,
+      8.0,
+      64.092
+     ]
+    },
+    {
+     "posMeters": [
+      -26.263,
+      8.0,
+      64.092
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "seer",
+      "wolf",
+      "golem"
+     ],
+     "posMeters": [
+      -23.517,
+      8.0,
+      62.686
+     ]
+    },
+    {
+     "size": 3,
+     "kinds": [
+      "wolf",
+      "golem",
+      "seer"
+     ],
+     "posMeters": [
+      -20.944,
+      8.0,
+      62.859
+     ]
+    }
+   ],
+   "clearMessage": "Hanged Wood is done. The next gate opens."
+  },
+  {
+   "index": 3,
+   "name": "Eye Altar",
+   "kind": "altar",
+   "opensBarrierIndex": -1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      -18.278,
+      8.0,
+      81.113
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "wolf",
+      "golem",
+      "seer"
+     ],
+     "posMeters": [
+      -23.436,
+      8.0,
+      81.5
+     ]
+    }
+   ],
+   "clearMessage": "The seal breaks. The keeper wakes."
+  }
+ ],
+ "journey": {
+  "model": "Models/Journey/gods_chessboard.glb",
+  "walk": "Models/Journey/gods_chessboard_walk.glb",
+  "wider": 1.25,
+  "tint": [
+   0.616,
+   0.616,
+   0.628
+  ],
+  "fog": "#3c4254",
+  "fogDensity": 0.0055,
+  "sun": "#fff6e0",
+  "sky": "#d8dcea",
+  "glow": "#b8d4ff",
+  "element": "Light",
+  "exposure": 0.25,
+  "arenaLight": 0,
+  "court": [
+   75.01,
+   258.25,
+   8.0
+  ],
+  "hide": null,
+  "stairs": [
+   [
+    -6.52,
+    156.02,
+    0.23,
+    164.06,
+    4.0,
+    2.42
+   ]
+  ],
+  "lamps": [],
+  "gates": [
+   [
+    4.11,
+    15.33,
+    15.0,
+    13,
+    0.0
+   ],
+   [
+    53.19,
+    123.29,
+    5.0,
+    13,
+    4.0
+   ],
+   [
+    75.25,
+    214.82,
+    0.0,
+    13,
+    8.0
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_terrain_boss_arena.glb",
+   "posMeters": [
+    -1000.0,
+    20,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.39,
+   "arena": true,
+   "wall": "fire"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    8.537,
+    4.0,
+    49.823
+   ],
+   "toPosMeters": [
+    -1000.0,
+    20,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Lost Warcamp"
+  },
+  {
+   "posMeters": [
+    -997.0,
+    20,
+    2.25
+   ],
+   "toPosMeters": [
+    9.8,
+    4.0,
+    47.019
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "levelNumber": 19,
+ "id": "vali",
+ "placeName": "The Frozen Forge",
+ "gateTitle": "The Hammer Comes Down",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "snow",
+  "edge": "snowpeaks",
+  "sky": "snow",
+  "weather": "snow",
+  "flora": "snowtuft",
+  "landmark": null,
+  "banner": "#ff8c2c",
+  "torches": false,
+  "low": "#8b98ac",
+  "high": "#dce6f2",
+  "path": "#5a4d48",
+  "moss": "#42525e",
+  "fog": "#8cb2d8",
+  "fogDensity": 0.00012,
+  "sun": "#e8f2ff",
+  "sunInt": 2.7,
+  "hemiSky": "#d4e8ff",
+  "hemiGround": "#4a382c",
+  "sunDir": [
+   -1100,
+   1500,
+   -1400
+  ]
+ },
+ "colors": {
+  "colour": "#9ad4ff",
+  "dark": "#ff9d3c",
+  "mist": [
+   "#180804",
+   "#7a2c0c",
+   "#ffd06b"
+  ],
+  "note": 47
+ },
+ "terrain": {
+  "worldSizeMeters": 100.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 32.0
+ },
+ "start": {
+  "posMeters": [
+   0.0,
+   0,
+   -21.0
+  ],
+  "yawDeg": 0
+ },
+ "bossCourt": {
+  "posMeters": [
+   0.0,
+   0,
+   6.0
+  ],
+  "radiusMeters": 6
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    0.0,
+    0,
+    -21.0
+   ],
+   [
+    0.0,
+    0,
+    -15.0
+   ]
+  ],
+  [
+   [
+    0.0,
+    0,
+    -15.0
+   ],
+   [
+    0.0,
+    0,
+    0.0
+   ]
+  ],
+  [
+   [
+    0.0,
+    0,
+    0.0
+   ],
+   [
+    0.0,
+    0,
+    6.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    12.0,
+    0,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -12.0,
+    0,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "Guardians of the Frozen Forge",
+   "kind": "guardians",
+   "opensBarrierIndex": -1,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "holdCircle": null,
+   "packs": [],
+   "clearMessage": "The ice shatters.",
+   "guardians": [
+    {
+     "name": "Glacier Warden",
+     "kind": "golem",
+     "body": "frost_golem",
+     "tint": null,
+     "hpMult": 2.9,
+     "sizeMult": 1.15,
+     "power": "shockwave",
+     "posMeters": [
+      5.5,
+      0,
+      3.5
+     ]
+    },
+    {
+     "name": "Rime Sentinel",
+     "kind": "golem",
+     "body": "frost_golem",
+     "tint": null,
+     "hpMult": 2.9,
+     "sizeMult": 1.15,
+     "power": "shockwave",
+     "posMeters": [
+      -5.5,
+      0,
+      3.5
+     ]
+    }
+   ]
+  }
+ ],
+ "cave": {
+  "radius": 32.0,
+  "style": "forge",
+  "entryWidth": 5.0,
+  "entryLength": 14.0
+ }
+}

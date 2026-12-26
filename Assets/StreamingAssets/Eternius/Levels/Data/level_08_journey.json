@@ -1,0 +1,591 @@
+{
+ "levelNumber": 8,
+ "id": "vritra",
+ "placeName": "The Storm Stair",
+ "gateTitle": "The Eye of the Storm",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "storm",
+  "edge": "peaks",
+  "sky": "storm",
+  "weather": "rain",
+  "flora": "deadgrass",
+  "landmark": "lm_vritra",
+  "banner": "#6fdcff",
+  "torches": false,
+  "low": "#1a2538",
+  "high": "#4b5e78",
+  "path": "#35455a",
+  "moss": "#2b4d5a",
+  "fog": "#26324e",
+  "fogDensity": 0.00014,
+  "sun": "#dfe6ff",
+  "sunInt": 2.2,
+  "hemiSky": "#76b8e8",
+  "hemiGround": "#0c1828",
+  "sunDir": [
+   -1000,
+   1900,
+   -1200
+  ]
+ },
+ "colors": {
+  "colour": "#6fdcff",
+  "dark": "#5a7bff",
+  "mist": [
+   "#04101f",
+   "#164a7d",
+   "#a6f0ff"
+  ],
+  "note": 44
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "start": {
+  "posMeters": [
+   2.555,
+   0,
+   -18.181
+  ],
+  "yawDeg": -8.0
+ },
+ "bossCourt": {
+  "posMeters": [
+   -32.177,
+   12.0,
+   -10.66
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    2.555,
+    0,
+    -18.181
+   ],
+   [
+    -0.0,
+    0,
+    0.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/lm_anubis_v0.glb",
+   "posMeters": [
+    -1000.0,
+    15,
+    3.75
+   ],
+   "rotYDeg": 180,
+   "targetHeightMeters": 4.38
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/obelisk_v0.glb",
+   "posMeters": [
+    -996.5,
+    15,
+    3.0
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 3.75
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/obelisk_v1.glb",
+   "posMeters": [
+    -1004.0,
+    15,
+    4.25
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 3.75
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Scenery/torch_v0.glb",
+   "posMeters": [
+    -998.0,
+    15,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 1.25
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Scenery/brazier_v2.glb",
+   "posMeters": [
+    -1004.0,
+    15,
+    -0.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 1.25
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    -8.848,
+    4.0,
+    31.597
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -50.6,
+    8.0,
+    27.685
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    2.555,
+    0.0,
+    -2.3
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -9.535,
+    4.0,
+    25.066
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    3.952,
+    6.4,
+    47.079
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    -998.0,
+    15,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -1002.0,
+    15,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -1000.0,
+    15,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "Storm Walk",
+   "kind": "wells",
+   "opensBarrierIndex": 0,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [
+    {
+     "posMeters": [
+      2.451,
+      0.0,
+      2.286
+     ]
+    },
+    {
+     "posMeters": [
+      -2.986,
+      0.0,
+      1.522
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "drake",
+      "golem",
+      "brute"
+     ],
+     "posMeters": [
+      -0.072,
+      0.0,
+      0.511
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "golem",
+      "brute",
+      "drake"
+     ],
+     "posMeters": [
+      2.452,
+      0.0,
+      1.041
+     ]
+    }
+   ],
+   "clearMessage": "Storm Walk is done. The next gate opens."
+  },
+  {
+   "index": 1,
+   "name": "Broken Court",
+   "kind": "lights",
+   "opensBarrierIndex": 1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      -14.738,
+      4.0,
+      35.171
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      -16.039,
+      4.0,
+      22.794
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "golem",
+      "brute",
+      "drake"
+     ],
+     "posMeters": [
+      -15.803,
+      4.0,
+      29.026
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "brute",
+      "drake",
+      "golem"
+     ],
+     "posMeters": [
+      -15.623,
+      4.0,
+      33.83
+     ]
+    }
+   ],
+   "clearMessage": "Broken Court is done. The next gate opens."
+  },
+  {
+   "index": 2,
+   "name": "Thunder Field",
+   "kind": "guardians",
+   "opensBarrierIndex": 2,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Thunder Field Guard I",
+     "kind": "drake",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      -52.444,
+      8.0,
+      17.737
+     ]
+    },
+    {
+     "name": "Thunder Field Guard II",
+     "kind": "golem",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      -48.218,
+      8.0,
+      16.573
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "brute",
+      "drake",
+      "golem"
+     ],
+     "posMeters": [
+      -49.078,
+      10.4,
+      21.785
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "drake",
+      "golem",
+      "brute"
+     ],
+     "posMeters": [
+      -53.27,
+      8.0,
+      18.527
+     ]
+    }
+   ],
+   "clearMessage": "Thunder Field is done. The next gate opens."
+  },
+  {
+   "index": 3,
+   "name": "Sky Altar",
+   "kind": "altar",
+   "opensBarrierIndex": -1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      -31.731,
+      12.0,
+      -15.82
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "drake",
+      "golem",
+      "brute"
+     ],
+     "posMeters": [
+      -31.38,
+      12.0,
+      -10.661
+     ]
+    }
+   ],
+   "clearMessage": "The seal breaks. Vritra wakes."
+  }
+ ],
+ "journey": {
+  "model": "Models/Journey/storm_peak.glb",
+  "walk": "Models/Journey/storm_peak_walk.glb",
+  "wider": 1.25,
+  "tint": [
+   0.585,
+   0.598,
+   0.677
+  ],
+  "fog": "#26324e",
+  "fogDensity": 0.006,
+  "sun": "#dfe6ff",
+  "sky": "#c0cce8",
+  "glow": "#ffd070",
+  "element": "Storm",
+  "exposure": 0.4,
+  "arenaLight": 1.2,
+  "court": [
+   102.97,
+   -34.11,
+   12.0
+  ],
+  "hide": null,
+  "stairs": [
+   [
+    164.82,
+    78.05,
+    172.86,
+    84.8,
+    8.0,
+    2.42
+   ],
+   [
+    148.35,
+    64.23,
+    140.31,
+    57.48,
+    8.0,
+    2.42
+   ],
+   [
+    -5.04,
+    158.26,
+    2.38,
+    165.68,
+    4.0,
+    2.42
+   ]
+  ],
+  "lamps": [
+   [
+    6.82,
+    -64.43,
+    0
+   ],
+   [
+    -20.68,
+    -50.68,
+    0
+   ],
+   [
+    3.1,
+    -29.74,
+    0
+   ],
+   [
+    -10.65,
+    -20.99,
+    0
+   ]
+  ],
+  "gates": [
+   [
+    2.21,
+    15.72,
+    8.0,
+    13,
+    0.0
+   ],
+   [
+    76.72,
+    95.63,
+    84.0,
+    13,
+    4.0
+   ],
+   [
+    163.92,
+    48.55,
+    162.0,
+    13,
+    8.0
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_arena_desert_temple.glb",
+   "posMeters": [
+    -1000.0,
+    15,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.33,
+   "arena": true,
+   "wall": "stone",
+   "tint": "#bca690"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    8.026,
+    4.0,
+    51.014
+   ],
+   "toPosMeters": [
+    -1000.0,
+    15,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Buried Tomb"
+  },
+  {
+   "posMeters": [
+    -1003.0,
+    15,
+    2.25
+   ],
+   "toPosMeters": [
+    9.482,
+    4.0,
+    48.304
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ]
+}

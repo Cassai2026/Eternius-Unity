@@ -1,0 +1,554 @@
+{
+ "levelNumber": 11,
+ "id": "sigyn",
+ "placeName": "The Weeping Road",
+ "gateTitle": "The Bowl of Tears",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "moss",
+  "edge": "highland",
+  "liquid": "tarn",
+  "sky": "twilight",
+  "weather": "fireflies",
+  "flora": "moss",
+  "landmark": "lm_sigyn",
+  "banner": "#ffdf9e",
+  "torches": true,
+  "low": "#243038",
+  "high": "#5d6e6c",
+  "path": "#6e6a64",
+  "moss": "#427050",
+  "fog": "#1f4a3c",
+  "fogDensity": 0.00013,
+  "sun": "#f4ffd8",
+  "sunInt": 2.4,
+  "hemiSky": "#a8b4e4",
+  "hemiGround": "#1a2230",
+  "sunDir": [
+   -1200,
+   1650,
+   -1300
+  ]
+ },
+ "colors": {
+  "colour": "#ffdf9e",
+  "dark": "#ff5230",
+  "mist": [
+   "#141226",
+   "#4d5090",
+   "#ffd6a0"
+  ],
+  "note": 48
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "start": {
+  "posMeters": [
+   1.671,
+   0,
+   -3.583
+  ],
+  "yawDeg": -25.0
+ },
+ "bossCourt": {
+  "posMeters": [
+   0.673,
+   8.0,
+   86.918
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    1.671,
+    0,
+    -3.583
+   ],
+   [
+    -0.0,
+    0,
+    0.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Packs/QuaterniusNature/TwistedTree_1.gltf",
+   "posMeters": [
+    -1000.0,
+    11,
+    3.75
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 5.62
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Props/rock_07.glb",
+   "posMeters": [
+    -1004.0,
+    11,
+    2.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 1.56
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Scenery/cairn_v0.glb",
+   "posMeters": [
+    -995.75,
+    11,
+    4.0
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 1.25
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Props/tree_stump_01.glb",
+   "posMeters": [
+    -1004.0,
+    11,
+    -0.5
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 0.75
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/sword_v0.glb",
+   "posMeters": [
+    -995.5,
+    11,
+    0.0
+   ],
+   "rotYDeg": -20,
+   "targetHeightMeters": 1.56
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    -7.779,
+    4.0,
+    26.069
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    4.802,
+    8.0,
+    62.058
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    3.115,
+    0.0,
+    -1.453
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -13.73,
+    4.0,
+    28.844
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -34.385,
+    6.4,
+    30.332
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    -997.5,
+    11,
+    1.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -996.0,
+    11,
+    -2.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -1000.0,
+    11,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "Cold Village",
+   "kind": "lights",
+   "opensBarrierIndex": 0,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      2.903,
+      0.0,
+      1.676
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      -3.149,
+      0.0,
+      -1.146
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "wolf",
+      "spider",
+      "treant_stump"
+     ],
+     "posMeters": [
+      -0.218,
+      0.0,
+      0.467
+     ]
+    },
+    {
+     "size": 3,
+     "kinds": [
+      "spider",
+      "treant_stump",
+      "seer"
+     ],
+     "posMeters": [
+      2.041,
+      0.0,
+      1.712
+     ]
+    }
+   ],
+   "clearMessage": "Cold Village is done. The next gate opens."
+  },
+  {
+   "index": 1,
+   "name": "Stone Hall",
+   "kind": "guardians",
+   "opensBarrierIndex": 1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Stone Hall Guard I",
+     "kind": "golem",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      -4.954,
+      4.0,
+      36.008
+     ]
+    },
+    {
+     "name": "Stone Hall Guard II",
+     "kind": "seer",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      -11.199,
+      4.0,
+      36.677
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "spider",
+      "treant_stump",
+      "seer"
+     ],
+     "posMeters": [
+      -7.945,
+      4.0,
+      33.481
+     ]
+    },
+    {
+     "size": 3,
+     "kinds": [
+      "treant_stump",
+      "seer",
+      "wolf"
+     ],
+     "posMeters": [
+      -3.462,
+      4.0,
+      31.748
+     ]
+    }
+   ],
+   "clearMessage": "Stone Hall is done. The next gate opens."
+  },
+  {
+   "index": 2,
+   "name": "Weeping Grove",
+   "kind": "wells",
+   "opensBarrierIndex": 2,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [
+    {
+     "posMeters": [
+      5.16,
+      8.0,
+      64.467
+     ]
+    },
+    {
+     "posMeters": [
+      -0.313,
+      8.0,
+      63.913
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "treant_stump",
+      "seer",
+      "wolf"
+     ],
+     "posMeters": [
+      2.547,
+      8.0,
+      65.205
+     ]
+    },
+    {
+     "size": 3,
+     "kinds": [
+      "seer",
+      "wolf",
+      "spider"
+     ],
+     "posMeters": [
+      5.096,
+      8.0,
+      65.603
+     ]
+    }
+   ],
+   "clearMessage": "Weeping Grove is done. The next gate opens."
+  },
+  {
+   "index": 3,
+   "name": "Bowl Altar",
+   "kind": "altar",
+   "opensBarrierIndex": -1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      5.437,
+      8.0,
+      87.749
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "seer",
+      "wolf",
+      "spider"
+     ],
+     "posMeters": [
+      0.609,
+      8.0,
+      87.659
+     ]
+    }
+   ],
+   "clearMessage": "The seal breaks. Sigyn wakes."
+  }
+ ],
+ "journey": {
+  "model": "Models/Journey/sleeping_titan.glb",
+  "walk": "Models/Journey/sleeping_titan_walk.glb",
+  "wider": 1.25,
+  "tint": [
+   0.609,
+   0.649,
+   0.602
+  ],
+  "fog": "#1f4a3c",
+  "fogDensity": 0.006,
+  "sun": "#f4ffd8",
+  "sky": "#c4e6d4",
+  "glow": "#6affb0",
+  "element": "Root",
+  "exposure": 0.35,
+  "arenaLight": 0,
+  "court": [
+   -2.15,
+   278.14,
+   8.0
+  ],
+  "hide": null,
+  "stairs": [
+   [
+    110.97,
+    107.77,
+    111.88,
+    118.23,
+    4.0,
+    2.42
+   ]
+  ],
+  "lamps": [],
+  "gates": [
+   [
+    6.71,
+    14.39,
+    25.0,
+    13,
+    0.0
+   ],
+   [
+    14.31,
+    130.98,
+    -25.0,
+    13,
+    4.0
+   ],
+   [
+    -6.91,
+    222.83,
+    5.0,
+    13,
+    8.0
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_terrain_floating_island.glb",
+   "posMeters": [
+    -1000.0,
+    11,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.39,
+   "arena": true,
+   "tint": "#8c9684"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    -40.028,
+    4.0,
+    29.839
+   ],
+   "toPosMeters": [
+    -1000.0,
+    11,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Fallen Island"
+  },
+  {
+   "posMeters": [
+    -997.0,
+    11,
+    2.25
+   ],
+   "toPosMeters": [
+    -39.454,
+    4.0,
+    32.861
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ]
+}

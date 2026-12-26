@@ -1,0 +1,610 @@
+{
+ "levelNumber": 3,
+ "id": "anubis",
+ "placeName": "The Sunlit Necropolis",
+ "gateTitle": "The Scales of the Dead",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "sand",
+  "edge": "dunes",
+  "sky": "desert",
+  "weather": "sand",
+  "flora": "scrub",
+  "landmark": "lm_anubis",
+  "banner": "#3ad6d0",
+  "torches": true,
+  "low": "#8a6830",
+  "high": "#d8b468",
+  "path": "#9c7e48",
+  "moss": "#5e6a42",
+  "fog": "#6a4a2a",
+  "fogDensity": 0.00011,
+  "sun": "#ffe2b0",
+  "sunInt": 3.1,
+  "hemiSky": "#96dcd4",
+  "hemiGround": "#3b2910",
+  "sunDir": [
+   -1400,
+   1550,
+   -1100
+  ]
+ },
+ "colors": {
+  "colour": "#ffe27a",
+  "dark": "#a05cff",
+  "mist": [
+   "#141004",
+   "#6e5413",
+   "#3ad6d0"
+  ],
+  "note": 40
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "start": {
+  "posMeters": [
+   -1.352,
+   0,
+   -3.715
+  ],
+  "yawDeg": 20.0
+ },
+ "bossCourt": {
+  "posMeters": [
+   10.5,
+   12.0,
+   118.259
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    -1.352,
+    0,
+    -3.715
+   ],
+   [
+    -0.0,
+    0,
+    0.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Tripo/et_crystal_spire.glb",
+   "posMeters": [
+    -1000.0,
+    9,
+    3.75
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 4.38
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/crystal_v0.glb",
+   "posMeters": [
+    -1004.0,
+    9,
+    2.0
+   ],
+   "rotYDeg": -40,
+   "targetHeightMeters": 1.88
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/crystal_v1.glb",
+   "posMeters": [
+    -996.0,
+    9,
+    1.5
+   ],
+   "rotYDeg": -200,
+   "targetHeightMeters": 2.19
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/crystal_v2.glb",
+   "posMeters": [
+    -1002.5,
+    9,
+    4.0
+   ],
+   "rotYDeg": -90,
+   "targetHeightMeters": 2.5
+  },
+  {
+   "name": "sight_secret_small",
+   "modelPath": "Models/Scenery/crystal_v0.glb",
+   "posMeters": [
+    -995.5,
+    9,
+    -2.0
+   ],
+   "rotYDeg": -10,
+   "targetHeightMeters": 1.25
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    2.476,
+    4.0,
+    26.252
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    3.162,
+    8.0,
+    62.554
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    1.176,
+    0.0,
+    -3.23
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -3.867,
+    4.0,
+    27.952
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -24.466,
+    6.4,
+    25.831
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    -997.5,
+    9,
+    1.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -996.0,
+    9,
+    -2.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -1000.0,
+    9,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "Caravan Outpost",
+   "kind": "lights",
+   "opensBarrierIndex": 0,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      3.237,
+      0.0,
+      -0.867
+     ]
+    },
+    {
+     "kind": "dark",
+     "posMeters": [
+      -3.038,
+      0.0,
+      1.416
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "seer",
+      "spider",
+      "imp"
+     ],
+     "posMeters": [
+      0.176,
+      0.0,
+      0.485
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "spider",
+      "imp",
+      "brute"
+     ],
+     "posMeters": [
+      2.654,
+      0.0,
+      -0.232
+     ]
+    }
+   ],
+   "clearMessage": "Scales balanced! The gate to Obelisk Valley opens."
+  },
+  {
+   "index": 1,
+   "name": "Obelisk Valley",
+   "kind": "wells",
+   "opensBarrierIndex": 1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1.1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      6.928,
+      4.0,
+      31.51
+     ]
+    },
+    {
+     "kind": "dark",
+     "posMeters": [
+      -5.093,
+      4.0,
+      34.731
+     ]
+    }
+   ],
+   "wells": [
+    {
+     "posMeters": [
+      6.646,
+      4.0,
+      34.731
+     ]
+    },
+    {
+     "posMeters": [
+      -3.238,
+      4.0,
+      37.38
+     ]
+    },
+    {
+     "posMeters": [
+      4.967,
+      4.0,
+      28.405
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "spider",
+      "imp",
+      "brute"
+     ],
+     "posMeters": [
+      1.025,
+      4.0,
+      33.523
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "imp",
+      "brute",
+      "seer"
+     ],
+     "posMeters": [
+      5.741,
+      4.0,
+      32.595
+     ]
+    }
+   ],
+   "clearMessage": "The obelisks fall silent! The Pyramid Tombs open."
+  },
+  {
+   "index": 2,
+   "name": "Pyramid Tombs",
+   "kind": "guardians",
+   "opensBarrierIndex": 2,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      6.398,
+      8.0,
+      71.276
+     ]
+    },
+    {
+     "kind": "dark",
+     "posMeters": [
+      0.143,
+      8.0,
+      73.553
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Khem the Weigher",
+     "kind": "brute",
+     "hpMult": 3.4,
+     "sizeMult": 1.32,
+     "power": "ring",
+     "posMeters": [
+      5.352,
+      8.0,
+      72.431
+     ]
+    },
+    {
+     "name": "Sands of Duat",
+     "kind": "drake",
+     "hpMult": 3.6,
+     "sizeMult": 1.32,
+     "power": "rain",
+     "posMeters": [
+      1.17,
+      8.0,
+      73.742
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "imp",
+      "brute",
+      "seer"
+     ],
+     "posMeters": [
+      1.847,
+      10.4,
+      68.503
+     ]
+    },
+    {
+     "size": 2,
+     "kinds": [
+      "brute",
+      "seer",
+      "spider"
+     ],
+     "posMeters": [
+      6.15,
+      8.0,
+      71.613
+     ]
+    }
+   ],
+   "clearMessage": "The wardens fall! The Sanctum of the Scales opens."
+  },
+  {
+   "index": 3,
+   "name": "Sanctum of the Scales",
+   "kind": "altar",
+   "opensBarrierIndex": -1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      15.658,
+      12.0,
+      117.787
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 2,
+     "kinds": [
+      "brute",
+      "seer",
+      "spider"
+     ],
+     "posMeters": [
+      10.642,
+      12.0,
+      119.044
+     ]
+    }
+   ],
+   "clearMessage": "The scales tip! Anubis rises before the Great Gate."
+  }
+ ],
+ "journey": {
+  "model": "Models/Journey/desert_temple.glb",
+  "walk": "Models/Journey/desert_temple_walk.glb",
+  "wider": 1.25,
+  "tint": [
+   0.693,
+   0.616,
+   0.551
+  ],
+  "fog": "#6a4a2a",
+  "fogDensity": 0.0055,
+  "sun": "#ffe2b0",
+  "sky": "#f0d8b4",
+  "glow": "#ffb850",
+  "element": "Sand",
+  "exposure": 0.3,
+  "arenaLight": 0.8,
+  "court": [
+   -33.6,
+   378.43,
+   12.0
+  ],
+  "hide": null,
+  "stairs": [
+   [
+    5.31,
+    218.74,
+    15.77,
+    219.65,
+    8.0,
+    2.42
+   ],
+   [
+    -16.11,
+    216.86,
+    -26.57,
+    215.95,
+    8.0,
+    2.42
+   ],
+   [
+    81.07,
+    93.04,
+    83.79,
+    103.19,
+    4.0,
+    2.42
+   ]
+  ],
+  "lamps": [],
+  "gates": [
+   [
+    -5.43,
+    14.92,
+    -20.0,
+    13,
+    0.0
+   ],
+   [
+    -10.09,
+    132.68,
+    -15.0,
+    13,
+    4.0
+   ],
+   [
+    -13.52,
+    240.12,
+    -20.0,
+    13,
+    8.0
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_arena_deep_cave.glb",
+   "posMeters": [
+    -1000.0,
+    9,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.35,
+   "arena": true,
+   "wall": "void"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    -29.937,
+    4.0,
+    24.365
+   ],
+   "toPosMeters": [
+    -1000.0,
+    9,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Crystal Grotto"
+  },
+  {
+   "posMeters": [
+    -997.0,
+    9,
+    2.25
+   ],
+   "toPosMeters": [
+    -29.896,
+    4.0,
+    27.441
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ]
+}

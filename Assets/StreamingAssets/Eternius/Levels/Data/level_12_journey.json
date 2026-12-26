@@ -1,0 +1,607 @@
+{
+ "levelNumber": 12,
+ "id": "set",
+ "placeName": "The Buried Road",
+ "gateTitle": "The Desert of Betrayal",
+ "unitsPerMeter": 74,
+ "seed": [
+  1.23,
+  4.56,
+  7.89
+ ],
+ "biome": {
+  "kind": "grounded",
+  "ground": "redsand",
+  "edge": "dunes",
+  "sky": "desert",
+  "weather": "redsand",
+  "flora": "scrub",
+  "landmark": "lm_set",
+  "banner": "#ff9b30",
+  "torches": true,
+  "low": "#7d3d1c",
+  "high": "#cf7d3e",
+  "path": "#96592e",
+  "moss": "#524a2c",
+  "fog": "#523420",
+  "fogDensity": 0.00012,
+  "sun": "#ffdcae",
+  "sunInt": 3.1,
+  "hemiSky": "#e09c60",
+  "hemiGround": "#3c1a0a",
+  "sunDir": [
+   -1500,
+   1250,
+   -1000
+  ]
+ },
+ "colors": {
+  "colour": "#ffbe45",
+  "dark": "#8f5bff",
+  "mist": [
+   "#1a0e04",
+   "#7d4a12",
+   "#38c6d6"
+  ],
+  "note": 41
+ },
+ "terrain": {
+  "worldSizeMeters": 240.0,
+  "minHeightMeters": 0.0,
+  "maxHeightMeters": 48.0
+ },
+ "tileSizeMeters": 20.0,
+ "start": {
+  "posMeters": [
+   -2.555,
+   0,
+   -18.181
+  ],
+  "yawDeg": 8.0
+ },
+ "bossCourt": {
+  "posMeters": [
+   32.402,
+   12.0,
+   -10.56
+  ],
+  "radiusMeters": 11
+ },
+ "greatGate": null,
+ "roadSegmentsMeters": [
+  [
+   [
+    -2.555,
+    0,
+    -18.181
+   ],
+   [
+    -0.0,
+    0,
+    0.0
+   ]
+  ]
+ ],
+ "fenceSegmentsMeters": [],
+ "plazas": [],
+ "ponds": [],
+ "barriers": [],
+ "buildings": [],
+ "wells": [],
+ "props": [],
+ "extraModels": [
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Tripo/et_weapon_electric_trident.glb",
+   "posMeters": [
+    -1000.0,
+    0,
+    3.75
+   ],
+   "rotYDeg": 90,
+   "targetHeightMeters": 6.88
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/stone_v0.glb",
+   "posMeters": [
+    -996.5,
+    0,
+    3.0
+   ],
+   "rotYDeg": 0,
+   "targetHeightMeters": 2.5
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/stone_v1.glb",
+   "posMeters": [
+    -1004.0,
+    0,
+    4.5
+   ],
+   "rotYDeg": 30,
+   "targetHeightMeters": 2.5
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/stone_v2.glb",
+   "posMeters": [
+    -995.5,
+    0,
+    0.0
+   ],
+   "rotYDeg": 60,
+   "targetHeightMeters": 2.19
+  },
+  {
+   "name": "sight_secret_rock",
+   "modelPath": "Models/Scenery/stone_v0.glb",
+   "posMeters": [
+    -1004.75,
+    0,
+    0.0
+   ],
+   "rotYDeg": 120,
+   "targetHeightMeters": 2.19
+  }
+ ],
+ "trees": [],
+ "clutter": [],
+ "chests": [
+  {
+   "posMeters": [
+    9.535,
+    4.0,
+    25.066
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    44.378,
+    8.0,
+    25.663
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    1.822,
+    0.0,
+    -2.915
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    8.848,
+    4.0,
+    31.597
+   ],
+   "rotYDeg": 0,
+   "rare": true
+  },
+  {
+   "posMeters": [
+    -3.952,
+    6.4,
+    47.079
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": false
+  },
+  {
+   "posMeters": [
+    -998.0,
+    0,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -1002.0,
+    0,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "rare": false
+  },
+  {
+   "posMeters": [
+    -1000.0,
+    0,
+    1.5
+   ],
+   "rotYDeg": 0,
+   "rare": true,
+   "gear": true
+  }
+ ],
+ "stages": [
+  {
+   "index": 0,
+   "name": "Dune Walk",
+   "kind": "wells",
+   "opensBarrierIndex": 0,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [
+    {
+     "posMeters": [
+      2.986,
+      0.0,
+      1.522
+     ]
+    },
+    {
+     "posMeters": [
+      -2.451,
+      0.0,
+      2.286
+     ]
+    }
+   ],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "seer",
+      "spider",
+      "brute"
+     ],
+     "posMeters": [
+      0.072,
+      0.0,
+      0.511
+     ]
+    },
+    {
+     "size": 3,
+     "kinds": [
+      "spider",
+      "brute",
+      "imp"
+     ],
+     "posMeters": [
+      2.644,
+      0.0,
+      0.325
+     ]
+    }
+   ],
+   "clearMessage": "Dune Walk is done. The next gate opens."
+  },
+  {
+   "index": 1,
+   "name": "Sunken Tombs",
+   "kind": "guardians",
+   "opensBarrierIndex": 1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [],
+   "wells": [],
+   "guardians": [
+    {
+     "name": "Sunken Tombs Guard I",
+     "kind": "spider",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      19.509,
+      4.0,
+      27.763
+     ]
+    },
+    {
+     "name": "Sunken Tombs Guard II",
+     "kind": "spider",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      16.866,
+      4.0,
+      33.461
+     ]
+    },
+    {
+     "name": "Sunken Tombs Guard III",
+     "kind": "brute",
+     "hpMult": 3.2,
+     "sizeMult": 1.32,
+     "power": null,
+     "posMeters": [
+      14.489,
+      4.0,
+      23.813
+     ]
+    }
+   ],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "spider",
+      "brute",
+      "imp"
+     ],
+     "posMeters": [
+      15.803,
+      4.0,
+      29.026
+     ]
+    },
+    {
+     "size": 3,
+     "kinds": [
+      "brute",
+      "imp",
+      "seer"
+     ],
+     "posMeters": [
+      16.626,
+      4.0,
+      24.291
+     ]
+    }
+   ],
+   "clearMessage": "Sunken Tombs is done. The next gate opens."
+  },
+  {
+   "index": 2,
+   "name": "Burning Sands",
+   "kind": "lights",
+   "opensBarrierIndex": 2,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      47.199,
+      8.0,
+      16.798
+     ]
+    },
+    {
+     "kind": "true",
+     "posMeters": [
+      53.529,
+      8.0,
+      18.855
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "brute",
+      "imp",
+      "seer"
+     ],
+     "posMeters": [
+      49.078,
+      10.4,
+      21.785
+     ]
+    },
+    {
+     "size": 3,
+     "kinds": [
+      "imp",
+      "seer",
+      "spider"
+     ],
+     "posMeters": [
+      47.601,
+      8.0,
+      16.686
+     ]
+    }
+   ],
+   "clearMessage": "Burning Sands is done. The next gate opens."
+  },
+  {
+   "index": 3,
+   "name": "Storm Altar",
+   "kind": "altar",
+   "opensBarrierIndex": -1,
+   "crumbleFloorWebUnits": 0,
+   "crumbleFloorMeters": 0,
+   "wellHpScale": 1,
+   "lights": [
+    {
+     "kind": "true",
+     "posMeters": [
+      31.99,
+      12.0,
+      -5.397
+     ]
+    }
+   ],
+   "wells": [],
+   "guardians": [],
+   "holdCircle": null,
+   "packs": [
+    {
+     "size": 3,
+     "kinds": [
+      "imp",
+      "seer",
+      "spider"
+     ],
+     "posMeters": [
+      31.605,
+      12.0,
+      -10.554
+     ]
+    }
+   ],
+   "clearMessage": "The seal breaks. Set wakes."
+  }
+ ],
+ "journey": {
+  "model": "Models/Journey/gods_market.glb",
+  "walk": "Models/Journey/gods_market_walk.glb",
+  "wider": 1.25,
+  "tint": [
+   0.674,
+   0.609,
+   0.577
+  ],
+  "fog": "#523420",
+  "fogDensity": 0.0058,
+  "sun": "#ffdcae",
+  "sky": "#ecd0b4",
+  "glow": "#ff9a40",
+  "element": "Sand",
+  "exposure": 0.3,
+  "arenaLight": 0.68,
+  "court": [
+   -103.69,
+   -33.79,
+   12.0
+  ],
+  "hide": [
+   "rock_autumn_tree",
+   "rock_bush",
+   "rock_fallen_log",
+   "rock_tree_stump"
+  ],
+  "stairs": [
+   [
+    -164.82,
+    78.05,
+    -172.86,
+    84.8,
+    8.0,
+    2.42
+   ],
+   [
+    -148.35,
+    64.23,
+    -140.31,
+    57.48,
+    8.0,
+    2.42
+   ],
+   [
+    5.04,
+    158.26,
+    -2.38,
+    165.68,
+    4.0,
+    2.42
+   ]
+  ],
+  "lamps": [
+   [
+    -6.82,
+    -64.43,
+    0
+   ],
+   [
+    20.68,
+    -50.68,
+    0
+   ],
+   [
+    -3.1,
+    -29.74,
+    0
+   ],
+   [
+    10.65,
+    -20.99,
+    0
+   ]
+  ],
+  "gates": [
+   [
+    -2.21,
+    15.72,
+    -8.0,
+    13,
+    0.0
+   ],
+   [
+    -76.72,
+    95.63,
+    -84.0,
+    13,
+    4.0
+   ],
+   [
+    -163.92,
+    48.55,
+    198.0,
+    13,
+    8.0
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "model": "Models/Tripo/et_arena_storm_peak.glb",
+   "posMeters": [
+    -1000.0,
+    0,
+    0.0
+   ],
+   "rotYDeg": 0,
+   "round": 0.375,
+   "arena": true,
+   "wall": "ice"
+  }
+ ],
+ "portals": [
+  {
+   "posMeters": [
+    -8.026,
+    4.0,
+    51.014
+   ],
+   "toPosMeters": [
+    -1000.0,
+    0,
+    -3.5
+   ],
+   "afterStage": -1,
+   "secret": true,
+   "title": "The Storm Shrine"
+  },
+  {
+   "posMeters": [
+    -1003.0,
+    0,
+    2.25
+   ],
+   "toPosMeters": [
+    -5.368,
+    4.0,
+    52.563
+   ],
+   "afterStage": -1,
+   "secret": true
+  }
+ ]
+}
